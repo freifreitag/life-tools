@@ -178,6 +178,15 @@
   .age-inline-note{margin:0 0 10px;padding:10px 12px;border-radius:12px;font-size:12px;line-height:1.5;font-weight:600;border:1px solid transparent}
   .age-inline-note.danger{background:#FFF1F0;border-color:#F6C6C1;color:#9F2D22}
   .age-inline-note.warn{background:#FFF8EA;border-color:#F3DBA4;color:#875A12}
+  .submit-btn{
+    width:100%;margin-top:18px;height:52px;border:0;border-radius:14px;
+    background:var(--coral);color:#fff;font-family:inherit;font-size:15.5px;font-weight:800;
+    cursor:pointer;letter-spacing:-.01em;
+    box-shadow:0 6px 16px rgba(226,112,90,.24);transition:.15s;
+  }
+  .submit-btn:hover{background:var(--coral-deep)}
+  .submit-btn:active{transform:scale(.99)}
+  #result{scroll-margin-top:14px}
   .prod[data-group="ibu"] .fam{background:#EAF6EC;color:#3D7F52}
   .prod[data-group="dex"] .fam{background:#F6EEF9;color:#7B4C8F}
 
@@ -628,6 +637,7 @@
       <input id="feedTime" type="time" value="20:00" aria-label="마지막으로 해열제를 먹인 시각">
       <button type="button" class="nowbtn" id="nowBtn">지금 먹였어요</button>
     </div>
+    <button type="button" class="submit-btn" id="confirmBtn">용량 · 복용 시각 확인하기</button>
   </form>
 
   <!-- 결과 -->
@@ -1133,6 +1143,13 @@
   document.getElementById('ageSeg').addEventListener('click', function(e){
     var b = e.target.closest('button[data-age]');
     if (b) setAge(b.getAttribute('data-age'));
+  });
+
+  $('confirmBtn').addEventListener('click', function(){
+    render();
+    if (window.mariTrack) window.mariTrack.calc('baby-fever');
+    var r = $('result');
+    if (r && r.scrollIntoView) r.scrollIntoView({ behavior:'smooth', block:'start' });
   });
 
   $('wMinus').addEventListener('click', function(){
