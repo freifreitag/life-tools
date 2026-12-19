@@ -172,6 +172,12 @@
   .prod .fam{display:inline-block;margin-bottom:5px;font-size:9px;font-weight:800;letter-spacing:.03em;
     padding:2px 6px;border-radius:99px;background:#EFE7DF;color:#7C6B5D;line-height:1.3}
   .prod[data-group="apap"] .fam{background:#EAF1FB;color:#3C6BA8}
+  .prod.is-disabled .box{opacity:.42;background:#F5F0EB;border-color:var(--line);box-shadow:none}
+  .prod.is-disabled input:checked + .box{opacity:.65;border-color:#D8B4AC;background:#FAF1EE}
+  .age-inline-note:empty{display:none}
+  .age-inline-note{margin:0 0 10px;padding:10px 12px;border-radius:12px;font-size:12px;line-height:1.5;font-weight:600;border:1px solid transparent}
+  .age-inline-note.danger{background:#FFF1F0;border-color:#F6C6C1;color:#9F2D22}
+  .age-inline-note.warn{background:#FFF8EA;border-color:#F3DBA4;color:#875A12}
   .prod[data-group="ibu"] .fam{background:#EAF6EC;color:#3D7F52}
   .prod[data-group="dex"] .fam{background:#F6EEF9;color:#7B4C8F}
 
@@ -555,6 +561,7 @@
       <span class="t">먹인 해열제</span>
       <span class="sub">병에 적힌 이름</span>
     </div>
+    <div id="ageInlineNote" class="age-inline-note" aria-live="polite"></div>
     <div class="products" id="products">
       <label class="prod" data-group="apap">
         <input type="radio" name="prod" value="tylenol" checked>
@@ -900,6 +907,25 @@
     var btns = document.querySelectorAll('#ageSeg button');
     for (var i=0;i<btns.length;i++){
       btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-age') === age ? 'true' : 'false');
+    }
+    var prods = document.querySelectorAll('#products .prod');
+    for (var j=0;j<prods.length;j++){
+      var grp = prods[j].getAttribute('data-group');
+      var disabled = (age === 'u4') || (age === 'm4to6' && grp !== 'apap');
+      prods[j].classList.toggle('is-disabled', disabled);
+    }
+    var note = $('ageInlineNote');
+    if (note){
+      if (age === 'u4'){
+        note.className = 'age-inline-note danger';
+        note.innerHTML = '🏥 <b>생후 4개월 미만</b>은 해열제를 임의로 먹이지 말고 소아과 진료를 먼저 받아 주세요.';
+      } else if (age === 'm4to6'){
+        note.className = 'age-inline-note warn';
+        note.innerHTML = '⚠️ <b>생후 4~6개월</b>은 아세트아미노펜(타이레놀·챔프 빨강)만 가능해요.';
+      } else {
+        note.className = 'age-inline-note';
+        note.innerHTML = '';
+      }
     }
     render();
   }
