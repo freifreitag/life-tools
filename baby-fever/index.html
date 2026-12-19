@@ -568,7 +568,7 @@
 
     <div class="step" style="margin-top:20px">
       <span class="num">3</span>
-      <span class="t">먹인 해열제</span>
+      <span class="t">먹일(먹인) 해열제</span>
       <span class="sub">병에 적힌 이름</span>
     </div>
     <div id="ageInlineNote" class="age-inline-note" aria-live="polite"></div>
@@ -631,9 +631,14 @@
 
     <div class="step" style="margin-top:20px">
       <span class="num">4</span>
-      <span class="t">마지막으로 먹인 시각</span>
+      <span class="t">해열제를 먹였나요?</span>
+      <span class="sub">복용 시각 기준</span>
     </div>
-    <div class="time-row">
+    <div class="seg" id="givenSeg" role="group" aria-label="해열제 복용 여부" style="grid-template-columns:1fr 1fr">
+      <button type="button" data-given="no" aria-pressed="true">아직 안 먹였어요<small>지금 먹이려고 해요</small></button>
+      <button type="button" data-given="yes" aria-pressed="false">이미 먹였어요<small>먹인 시각 입력</small></button>
+    </div>
+    <div class="time-row" id="timeRowWrap" style="display:none;margin-top:8px">
       <input id="feedTime" type="time" value="20:00" aria-label="마지막으로 해열제를 먹인 시각">
       <button type="button" class="nowbtn" id="nowBtn">지금 먹였어요</button>
     </div>
@@ -872,7 +877,7 @@
   var CROSS_GAP_MIN = 2;   // 아세트아미노펜 ↔ NSAIDs 최소 간격(시간)
   var CROSS_GAP_MAX = 3;   // 권장 간격(시간)
 
-  var state = { age:'o6', weight:10, product:'tylenol', time:'20:00' };
+  var state = { age:'o6', weight:10, product:'tylenol', given:'no', time:'20:00' };
 
   var $ = function(id){ return document.getElementById(id); };
   function pad(n){ return (n<10?'0':'')+n; }
@@ -913,6 +918,17 @@
   }
 
   /* ---------- 화면 반영 ---------- */
+  function setGiven(given){
+    state.given = given;
+    var btns = document.querySelectorAll('#givenSeg button');
+    for (var i=0;i<btns.length;i++){
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-given') === given ? 'true' : 'false');
+    }
+    var wrapEl = $('timeRowWrap');
+    if (wrapEl) wrapEl.style.display = (given === 'yes') ? 'flex' : 'none';
+    render();
+  }
+
   function setAge(age){
     state.age = age;
     var btns = document.querySelectorAll('#ageSeg button');
@@ -1023,11 +1039,13 @@
     var dayMg = w * drug.maxMgKgDay;
     if (drug.hardMaxDay && dayMg > drug.hardMaxDay) dayMg = drug.hardMaxDay;
 
-    var base = baseDate();
+    var base = (state.given === 'no') ? new Date() : baseDate();
     var sameEarliest = addHours(base, drug.gapMin);
     var sameLatest   = addHours(base, drug.gapMax);
-    var futureAhead = (base.getTime() - Date.now()) / 60000 > 5;   // 입력 시각이 현재보다 5분 넘게 미래
-    var relSame = futureAhead ? '' : diffFromNow(sameEarliest);
+    var futureAhead = (state.given === 'yes') && ((base.getTime() - Date.now()) / 60000 > 5);   // 입력 시각이 현재보다 5분 넘게 미래
+    var relSame = (state.given === 'no') ? '(지금 먹였을 때)' : (futureAhead ? '' : diffFromNow(sameEarliest));
+    var sameLabel = (state.given === 'no') ? '지금 먹이면 다음 복용' : '같은 계열 다음 복용';
+    var crossLabel = (state.given === 'no') ? '지금 먹이면 교차 가능' : '다른 계열 교차 가능';
 
     var crossName = (prod.group === 'apap') ? '이부프로펜 또는 덱시부프로펜' : '아세트아미노펜';
     var crossEarliest = addHours(base, CROSS_GAP_MIN);
@@ -1050,12 +1068,12 @@
     if (state.age === 'o6'){
       html += '<div class="res-grid">' +
         '<div class="res-item teal">' +
-          '<span class="k">같은 계열 다음 복용</span>' +
+          '<span class="k">' + sameLabel + '</span>' +
           '<span class="v"><span class="daytag">' + dayTag(sameEarliest) + '</span>' + clock(sameEarliest) + '</span>' +
           '<span class="s">' + drug.gapMin + '시간 후 · 권장 ' + drug.gapMax + '시간(' + clock(sameLatest) + ') ' + relSame + '</span>' +
         '</div>' +
         '<div class="res-item coral">' +
-          '<span class="k">다른 계열 교차 가능</span>' +
+          '<span class="k">' + crossLabel + '</span>' +
           '<span class="v"><span class="daytag">' + dayTag(crossEarliest) + '</span>' + clock(crossEarliest) + '</span>' +
           '<span class="s">' + crossName + ' · ' + CROSS_GAP_MIN + '~' + CROSS_GAP_MAX + '시간(' + clock(crossLatest) + ')</span>' +
         '</div>' +
@@ -1074,7 +1092,7 @@
       /* 4~6개월 : 아세트아미노펜만, 교차 상대 없음 */
       html += '<div class="res-grid">' +
         '<div class="res-item teal">' +
-          '<span class="k">같은 계열 다음 복용</span>' +
+          '<span class="k">' + sameLabel + '</span>' +
           '<span class="v"><span class="daytag">' + dayTag(sameEarliest) + '</span>' + clock(sameEarliest) + '</span>' +
           '<span class="s">' + drug.gapMin + '시간 후 · 권장 ' + drug.gapMax + '시간(' + clock(sameLatest) + ') ' + relSame + '</span>' +
         '</div>' +
@@ -1143,6 +1161,11 @@
   document.getElementById('ageSeg').addEventListener('click', function(e){
     var b = e.target.closest('button[data-age]');
     if (b) setAge(b.getAttribute('data-age'));
+  });
+
+  document.getElementById('givenSeg').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-given]');
+    if (b) setGiven(b.getAttribute('data-given'));
   });
 
   $('confirmBtn').addEventListener('click', function(){
