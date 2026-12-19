@@ -1,0 +1,1230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>육아용품 신품·중고·대여 비용 비교 계산기 | 실사용 순비용·월 환산</title>
+<meta name="description" content="젖병소독기·분유포트·가습기·아기체육관·유모차·카시트를 신품으로 살지, 중고로 살지, 대여할지 실사용 순비용(구매가-되판 가격)과 월 환산 비용으로 비교합니다. 사용 기간만 넣으면 가장 저렴한 선택이 바로 나옵니다.">
+<meta name="keywords" content="육아용품 중고, 유모차 중고 대여, 카시트 대여, 젖병소독기 중고, 분유포트 중고, 아기 가습기 중고, 육아용품 비용 비교, 실사용 비용 계산기, 중고 재판매가, 육아용품 렌탈">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="마리의 오늘">
+<meta name="theme-color" content="#FBF7F2">
+<link rel="canonical" href="https://freifreitag.github.io/life-tools/buy-vs-rent/">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="마리의 오늘 육아 계산기">
+<meta property="og:title" content="육아용품 신품·중고·대여 비용 비교 계산기">
+<meta property="og:description" content="사용 기간만 넣으면 신품·중고·대여의 실사용 순비용과 월 비용이 한눈에. 가장 저렴한 선택까지 바로 계산해요.">
+<meta property="og:url" content="https://freifreitag.github.io/life-tools/buy-vs-rent/">
+<!-- og:image: 1200x630 이미지를 올린 뒤 아래 주석을 풀어 주세요
+<meta property="og:image" content="https://freifreitag.github.io/life-tools/buy-vs-rent/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+-->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="육아용품 신품·중고·대여 비용 비교 계산기">
+<meta name="twitter:description" content="사용 기간만 넣으면 신품·중고·대여의 실사용 순비용과 월 비용이 한눈에.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+
+<style>
+  :root{
+    --ivory:#FBF7F2;
+    --card:#FFFFFF;
+    --ink:#2E2A28;
+    --ink-soft:#4A423D;
+    --muted:#8A807A;
+    --coral:#E2705A;
+    --coral-deep:#C8553F;
+    --coral-soft:#FDEDE8;
+    --teal:#2C8B7A;
+    --teal-soft:#E6F4F0;
+    --amber:#A9761D;
+    --amber-soft:#FFF6E4;
+    --red:#C0392B;
+    --red-soft:#FDECEA;
+    --line:#EEE4DA;
+    --line-strong:#E3D5C8;
+    --shadow:0 8px 24px rgba(78,58,44,.07), 0 2px 6px rgba(78,58,44,.04);
+    --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Roboto,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:0 16px 56px}
+  h1,h2,h3{line-height:1.35;margin:0}
+  p{margin:0}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* header */
+  .site-head{padding:22px 0 14px;text-align:center}
+  .brand{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:12px;font-weight:700;letter-spacing:.04em;
+    color:var(--coral-deep);background:var(--coral-soft);
+    padding:5px 11px;border-radius:999px;
+  }
+  h1{font-size:25px;font-weight:900;letter-spacing:-.02em;margin-top:12px}
+  h1 .accent{color:var(--coral)}
+  .lead{margin-top:8px;font-size:14px;color:var(--muted)}
+
+  /* ad slot */
+  .ad-slot{
+    position:relative;margin:16px 0;padding:14px;
+    border:1px dashed var(--line-strong);border-radius:14px;
+    background:rgba(255,255,255,.5);text-align:center;
+  }
+  .ad-tag{
+    position:absolute;top:6px;left:8px;font-size:9px;font-weight:700;
+    letter-spacing:.12em;color:#B9AAA0;
+  }
+  .ad-inner{min-height:64px;display:flex;align-items:center;justify-content:center;
+    font-size:11px;color:#B9AAA0;letter-spacing:.02em}
+
+  /* card */
+  .card{
+    background:var(--card);border-radius:var(--radius);
+    padding:18px 16px;margin:14px 0;box-shadow:var(--shadow);
+    border:1px solid rgba(238,228,218,.8);
+  }
+  .step{display:flex;align-items:baseline;gap:8px;margin-bottom:12px}
+  .step .num{
+    flex:0 0 auto;width:21px;height:21px;border-radius:50%;
+    background:var(--coral);color:#fff;font-size:11px;font-weight:800;
+    display:inline-flex;align-items:center;justify-content:center;
+    transform:translateY(1px);
+  }
+  .step .t{font-size:15.5px;font-weight:800;letter-spacing:-.01em}
+  .step .sub{margin-left:auto;font-size:11.5px;color:var(--muted);font-weight:500}
+
+  /* presets */
+  .presets{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .preset{
+    appearance:none;border:1.5px solid var(--line);background:#fff;
+    border-radius:14px;padding:11px 10px;text-align:left;cursor:pointer;
+    font-family:inherit;color:var(--ink);transition:.15s;
+    display:flex;align-items:center;gap:8px;
+  }
+  .preset .emo{font-size:19px;line-height:1;flex:0 0 auto}
+  .preset .nm{font-size:12.5px;font-weight:800;letter-spacing:-.01em;line-height:1.35}
+  .preset .ds{display:block;font-size:10.5px;font-weight:500;color:var(--muted);margin-top:1px;line-height:1.3}
+  .preset:hover{border-color:var(--coral);background:var(--coral-soft)}
+  .preset[aria-pressed="true"]{border-color:var(--coral);background:var(--coral-soft);box-shadow:0 0 0 3px rgba(226,112,90,.08)}
+  .preset[aria-pressed="true"] .nm{color:var(--coral-deep)}
+  .preset:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .preset-note{
+    margin-top:10px;padding:9px 11px;border-radius:11px;background:var(--amber-soft);
+    color:#7C5510;font-size:11.5px;line-height:1.55;
+  }
+  .preset-note b{font-weight:800}
+
+  /* fields */
+  .field{margin-top:14px}
+  .field:first-of-type{margin-top:0}
+  .field label.fl{display:block;font-size:12.5px;font-weight:700;color:var(--ink-soft);margin-bottom:6px}
+  .field label.fl .opt{font-weight:500;color:var(--muted);font-size:11px;margin-left:4px}
+  .money-field{position:relative}
+  .money-field input{
+    width:100%;height:50px;border:1.5px solid var(--line-strong);border-radius:13px;
+    background:#fff;text-align:right;padding:0 34px 0 12px;
+    font-family:inherit;font-size:18px;font-weight:800;color:var(--ink);
+    font-variant-numeric:tabular-nums;-webkit-appearance:none;appearance:none;
+  }
+  .money-field .unit{
+    position:absolute;right:13px;top:50%;transform:translateY(-50%);
+    font-size:13px;font-weight:700;color:var(--muted);pointer-events:none;
+  }
+  .money-field input:focus,.pct-field input:focus,.month-field input:focus{
+    outline:none;border-color:var(--coral);box-shadow:0 0 0 3px rgba(226,112,90,.12);
+  }
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .two-col .field{margin-top:0}
+  .pct-field{position:relative}
+  .pct-field input{
+    width:100%;height:50px;border:1.5px solid var(--line-strong);border-radius:13px;
+    background:#fff;text-align:right;padding:0 34px 0 12px;
+    font-family:inherit;font-size:18px;font-weight:800;color:var(--ink);
+    font-variant-numeric:tabular-nums;-webkit-appearance:none;appearance:none;
+  }
+  .pct-field .unit{
+    position:absolute;right:13px;top:50%;transform:translateY(-50%);
+    font-size:13px;font-weight:700;color:var(--muted);pointer-events:none;
+  }
+  .field-hint{margin-top:6px;font-size:11.5px;color:var(--muted);line-height:1.5}
+  .field-hint b{color:var(--coral-deep);font-weight:700}
+  .calc-line{
+    margin-top:10px;padding:9px 11px;border-radius:11px;background:var(--teal-soft);
+    color:#22695B;font-size:11.5px;line-height:1.55;font-variant-numeric:tabular-nums;
+  }
+  .calc-line b{font-weight:800}
+
+  /* months */
+  .month-row{display:flex;align-items:center;gap:10px}
+  .stepbtn{
+    flex:0 0 auto;width:48px;height:50px;border-radius:13px;
+    border:1.5px solid var(--line);background:#fff;color:var(--ink);
+    font-size:21px;font-weight:700;line-height:1;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;transition:.15s;
+    font-family:inherit;
+  }
+  .stepbtn:active{background:var(--coral-soft);border-color:var(--coral)}
+  .month-field{position:relative;flex:1}
+  .month-field input{
+    width:100%;height:50px;border:1.5px solid var(--line-strong);border-radius:13px;
+    background:#fff;text-align:center;padding:0 32px 0 12px;
+    font-family:inherit;font-size:20px;font-weight:800;color:var(--ink);
+    -webkit-appearance:none;appearance:none;
+  }
+  .month-field .unit{
+    position:absolute;right:13px;top:50%;transform:translateY(-50%);
+    font-size:13px;font-weight:700;color:var(--muted);pointer-events:none;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .chip{
+    appearance:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;
+    padding:6px 12px;font-family:inherit;font-size:12px;font-weight:700;color:var(--ink-soft);
+    cursor:pointer;transition:.15s;
+  }
+  .chip[aria-pressed="true"]{border-color:var(--teal);background:var(--teal-soft);color:#22695B}
+
+  /* rent mode */
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px}
+  .seg button{
+    appearance:none;border:1.5px solid var(--line);background:#fff;border-radius:12px;
+    padding:9px 6px;font-family:inherit;font-size:12.5px;font-weight:700;color:var(--ink-soft);
+    cursor:pointer;transition:.15s;line-height:1.3;
+  }
+  .seg button[aria-pressed="true"]{border-color:var(--coral);background:var(--coral-soft);color:var(--coral-deep)}
+  [hidden]{display:none !important}
+
+  /* result */
+  #result{margin:14px 0}
+  .res-hero{
+    background:linear-gradient(160deg,#2C8B7A 0%,#24705F 100%);
+    color:#fff;border-radius:var(--radius);padding:20px 18px 18px;
+    box-shadow:0 10px 26px rgba(36,112,95,.18);
+  }
+  .res-hero .rl{font-size:12px;font-weight:700;letter-spacing:.02em;opacity:.85}
+  .res-hero .best-name{
+    font-size:32px;font-weight:900;letter-spacing:-.03em;line-height:1.15;margin-top:4px;
+  }
+  .res-hero .best-money{
+    font-size:30px;font-weight:900;letter-spacing:-.03em;line-height:1.15;margin-top:2px;
+    font-variant-numeric:tabular-nums;
+  }
+  .res-hero .best-money .unit{font-size:16px;font-weight:800;margin-left:3px;opacity:.9}
+  .res-hero .permonth{margin-top:6px;font-size:13.5px;font-weight:600;opacity:.92;font-variant-numeric:tabular-nums}
+  .res-hero .formula{
+    margin-top:12px;padding-top:11px;border-top:1px solid rgba(255,255,255,.22);
+    font-size:11.5px;opacity:.85;line-height:1.55;
+  }
+  .res-hero .res-tip{
+    margin-top:10px;font-size:12px;font-weight:600;line-height:1.5;
+    background:rgba(255,255,255,.16);border-radius:11px;padding:8px 11px;
+  }
+  .res-hero .res-tip b{font-weight:900}
+
+  .res-grid{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}
+  .res-item{
+    background:#fff;border:1px solid rgba(238,228,218,.9);border-radius:16px;padding:13px;
+    box-shadow:var(--shadow);position:relative;
+  }
+  .res-item .k{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:var(--ink-soft)}
+  .res-item .k .badge{
+    font-size:9.5px;font-weight:800;letter-spacing:.02em;padding:2px 6px;border-radius:5px;
+    background:var(--teal);color:#fff;
+  }
+  .res-item .v{display:block;font-size:22px;font-weight:900;letter-spacing:-.02em;margin-top:4px;
+    font-variant-numeric:tabular-nums;color:var(--ink)}
+  .res-item .v .sm{font-size:12px;font-weight:700;color:var(--muted);margin-left:3px}
+  .res-item .m{display:block;font-size:12.5px;font-weight:700;color:var(--teal);margin-top:2px;
+    font-variant-numeric:tabular-nums}
+  .res-item .s{display:block;font-size:11px;color:var(--muted);margin-top:5px;line-height:1.5;
+    font-variant-numeric:tabular-nums}
+  .res-item.best{border-color:var(--teal);border-width:2px;background:#FAFEFC}
+  .res-item.idle{opacity:.62}
+
+  .banner{
+    display:flex;gap:9px;border-radius:14px;padding:12px 13px;margin-top:10px;
+    font-size:12.5px;line-height:1.55;
+  }
+  .banner .bi{flex:0 0 auto;font-size:14px;line-height:1.5}
+  .banner b{font-weight:800}
+  .banner.info{background:var(--teal-soft);color:#22695B}
+  .banner.warn{background:var(--amber-soft);color:#7C5510}
+  .banner.danger{background:var(--red-soft);color:#8E2B1F}
+  .banner.plain{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+  .banner .bt{display:block;font-weight:800;margin-bottom:2px}
+
+  .solo-card{
+    background:#fff;border-radius:var(--radius);padding:22px 18px;box-shadow:var(--shadow);
+    border:1px solid var(--line);text-align:center;
+  }
+  .solo-card .ico{font-size:30px}
+  .solo-card h3{font-size:17px;font-weight:900;margin-top:6px}
+  .solo-card p{font-size:13px;color:var(--ink-soft);margin-top:8px;text-align:left}
+
+  /* section titles */
+  .sec-title{display:flex;align-items:center;gap:8px;margin:26px 0 10px}
+  .sec-title h2{font-size:17.5px;font-weight:900;letter-spacing:-.02em}
+  .sec-title .bar{width:4px;height:16px;border-radius:2px;background:var(--coral)}
+
+  /* table */
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px;border:1px solid var(--line);background:#fff}
+  table{border-collapse:collapse;width:100%;font-size:12px;min-width:100%}
+  thead th{
+    background:#F7F1EA;color:#6E6055;font-weight:800;font-size:11px;
+    padding:10px 6px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap;
+  }
+  tbody td{
+    padding:10px 6px;text-align:center;border-bottom:1px solid #F6F0EA;vertical-align:middle;
+    font-variant-numeric:tabular-nums;
+  }
+  tbody tr:last-child td{border-bottom:none}
+  tbody td:first-child{font-weight:800;color:var(--ink);background:#fff;white-space:nowrap}
+  tbody td b{display:block;font-size:13px;font-weight:800;color:var(--ink);white-space:nowrap}
+  tbody td b.win{color:var(--teal)}
+  tbody td span{display:block;font-size:10px;color:var(--muted);margin-top:1px;white-space:nowrap}
+  .tbl-note{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.55}
+
+  /* guide cards */
+  .guide{display:grid;gap:8px}
+  .guide .g{
+    background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;
+    box-shadow:var(--shadow);
+  }
+  .guide .g .gt{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:900;letter-spacing:-.01em}
+  .guide .g .gt .emo{font-size:16px}
+  .guide .g p{font-size:12.5px;color:var(--ink-soft);margin-top:6px;line-height:1.6}
+  .guide .g ul{margin:7px 0 0;padding-left:16px;font-size:12px;color:var(--muted);line-height:1.65}
+
+  /* qna */
+  .qna{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden}
+  .qna details{border-bottom:1px solid #F4EDE6}
+  .qna details:last-child{border-bottom:none}
+  .qna summary{
+    list-style:none;cursor:pointer;padding:15px 40px 15px 16px;position:relative;
+    font-size:13.5px;font-weight:700;line-height:1.5;color:var(--ink);
+  }
+  .qna summary::-webkit-details-marker{display:none}
+  .qna summary::after{
+    content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;
+    border-right:2px solid var(--coral);border-bottom:2px solid var(--coral);
+    transform:translateY(-70%) rotate(45deg);transition:.2s;
+  }
+  .qna details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+  .qna .a{padding:0 16px 16px;font-size:12.5px;color:var(--ink-soft);line-height:1.65}
+  .qna .a b{color:var(--coral-deep)}
+
+  /* affiliate */
+  .aff-card{
+    background:#fff;border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);border:1px solid var(--line);
+  }
+  .aff-head{font-size:14.5px;font-weight:900;letter-spacing:-.01em}
+  .aff-head span{font-size:12px;font-weight:500;color:var(--muted);display:block;margin-top:2px;letter-spacing:0}
+  .aff-list{display:grid;gap:8px;margin-top:12px}
+  .aff{
+    display:flex;align-items:center;gap:11px;padding:11px;border-radius:14px;
+    background:#FBF7F2;border:1px solid var(--line);color:inherit;
+  }
+  .aff:hover{text-decoration:none;border-color:var(--coral);background:var(--coral-soft)}
+  .aff .emo{flex:0 0 auto;width:38px;height:38px;border-radius:12px;background:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:19px}
+  .aff .txt{flex:1;min-width:0}
+  .aff .nm{display:block;font-size:13px;font-weight:800;color:var(--ink)}
+  .aff .ds{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+  .aff .go{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--coral-deep);white-space:nowrap}
+  .disclosure{font-size:10.5px;color:var(--muted);margin-top:10px;line-height:1.5}
+
+  /* disclaimer */
+  .notice{
+    margin-top:22px;padding:16px;border-radius:16px;background:#F4EDE6;
+    font-size:11.5px;color:#6E6055;line-height:1.65;
+  }
+  .notice b{color:#4A3E33}
+  .notice ul{margin:8px 0 0;padding-left:16px}
+  .notice li{margin:3px 0}
+  .foot{text-align:center;font-size:11px;color:#B0A49A;margin-top:24px;line-height:1.7}
+
+  @media (max-width:359px){
+    h1{font-size:22px}
+    .presets{grid-template-columns:1fr}
+    .res-hero .best-name{font-size:27px}
+    .res-hero .best-money{font-size:26px}
+    thead th{padding:9px 3px;font-size:10.5px}
+    tbody td{padding:9px 3px}
+    tbody td b{font-size:12px}
+  }
+  @media (min-width:560px){
+    .presets{grid-template-columns:repeat(3,1fr)}
+    .res-grid{grid-template-columns:repeat(3,1fr)}
+    .guide{grid-template-columns:repeat(3,1fr)}
+    .res-item .v{font-size:19px}
+  }
+  @media (min-width:600px){
+    h1{font-size:29px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  /* 포털 하단 내비게이션: 좁은 화면에서 구분선 대신 간격으로 나눔 */
+  @media (max-width:480px){
+    nav[aria-label="포털 정보"]{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .9rem}
+    nav[aria-label="포털 정보"] span[aria-hidden="true"]{display:none}
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebApplication",
+      "name":"육아용품 신품·중고·대여 실사용 비용 비교 계산기",
+      "url":"https://freifreitag.github.io/life-tools/buy-vs-rent/",
+      "applicationCategory":"UtilitiesApplication",
+      "operatingSystem":"All",
+      "browserRequirements":"JavaScript",
+      "inLanguage":"ko",
+      "isAccessibleForFree":true,
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},
+      "description":"젖병소독기·분유포트·아기 가습기·원목교구·유모차·카시트를 신품 구매, 중고 구매, 대여 중 어떤 방법으로 쓰는 것이 가장 저렴한지 사용 예상 기간과 가격을 넣어 실사용 순비용(구매가-되판 가격)과 월 환산 비용으로 비교합니다.",
+      "featureList":["품목별 예시 프리셋 6종(값 수정 가능)","신품 실사용 순비용과 월 환산","중고 실사용 순비용과 월 환산","대여 총비용과 월 환산","가장 저렴한 선택 추천","기간별 총비용 비교표"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"신품 예상 중고 판매가(잔존율)는 어떻게 잡아야 하나요?","acceptedAnswer":{"@type":"Answer","text":"같은 품목이 실제로 거래된 가격을 3건 이상 보고 잡는 것이 가장 정확합니다. 상태·구성품·보증 기간이 남았는지에 따라 같은 모델도 가격 차이가 크므로, 판매를 예상하는 시점(예: 12개월 뒤)의 매물을 기준으로 보세요. 이 계산기의 프리셋 값은 계산을 바로 해 볼 수 있게 넣어 둔 예시일 뿐 실제 시세가 아닙니다."}},
+        {"@type":"Question","name":"중고로 사서 다시 팔면 정말 돈이 덜 드나요?","acceptedAnswer":{"@type":"Answer","text":"실사용 순비용은 '산 가격 - 판 가격'이므로, 되팔지 못하면 구매가 전액이 비용이 됩니다. 인기 브랜드·상태 좋은 매물은 되팔기 쉽지만, 거래 시간과 택배비, 흠집 분쟁 가능성까지 감안해야 합니다. 계산 결과는 판매가 성사됐다는 가정의 숫자입니다."}},
+        {"@type":"Question","name":"대여는 어떤 품목이 유리한가요?","acceptedAnswer":{"@type":"Answer","text":"6개월 안팎으로 짧게 쓰거나, 보관 공간이 부족하거나, 정비·세척 부담이 큰 품목이 유리합니다. 유모차·카시트처럼 브랜드 신품 가격이 높고 중고 매물 상태를 가늠하기 어려운 품목도 대여 수요가 많습니다. 반대로 2년 이상 오래 쓸 계획이면 총 대여료가 구매가를 넘는 경우가 많습니다."}},
+        {"@type":"Question","name":"카시트를 중고로 사거나 대여해도 안전한가요?","acceptedAnswer":{"@type":"Answer","text":"사고 이력이 있는 카시트는 겉이 멀쩡해도 충격을 흡수하는 부분이 손상됐을 수 있습니다. 중고·대여 모두 제조일, 사고 이력, 리콜 여부, KC 인증 표시를 확인하고, 제조사가 권장하는 사용기한(제조일 기준 6~10년)이 지난 제품은 피하세요. 확인이 어려우면 신품이 안전합니다."}},
+        {"@type":"Question","name":"위생이 걱정되는 품목은 어떻게 비교하나요?","acceptedAnswer":{"@type":"Answer","text":"젖병소독기·분유포트·가습기처럼 물이나 입에 닿는 품목은 중고 구매 시 필터·패킹·물탱크 같은 소모품 교체비를 총비용에 넣어 비교하세요. 소모품 가격까지 더하면 중고가 신품보다 비싸지는 경우도 있습니다."}},
+        {"@type":"Question","name":"배송비와 왕복 택배비도 넣어야 하나요?","acceptedAnswer":{"@type":"Answer","text":"넣는 것이 정확합니다. 대여는 왕복 배송비가 붙는 경우가 많고, 중고 거래도 택배로 주고받으면 판매 시 배송비를 부담하는 경우가 있습니다. 계산기 입력란에 왕복 배송비를 따로 넣으면 대여 총비용에 더해집니다."}}
+      ]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"마리의 오늘 육아 계산기","item":"https://freifreitag.github.io/life-tools/"},
+        {"@type":"ListItem","position":2,"name":"육아용품 신품·중고·대여 비용 비교 계산기","item":"https://freifreitag.github.io/life-tools/buy-vs-rent/"}
+      ]
+    }
+  ]
+}
+</script>
+<!-- GA4-EVENTS v1 -->
+<!-- ================================================================
+     Google Analytics 4 (GA4) 공통 스니펫 — 페이지마다 같은 블록이 들어 있습니다
+     ▶ 사용법: 아래 두 곳의 G-XXXXXXXXXX 를 실제 측정 ID로 바꿔 주세요.
+              (Google Analytics > 관리 > 데이터 스트림 > 웹 > 측정 ID)
+              ① gtag.js 주소의 ?id= 값
+              ② gtag('config', ...) 의 첫 번째 인자
+     ▶ 커스텀 이벤트
+        tool_open       페이지를 연 순간 1회 (body 태그의 data-tool="슬러그")
+        calculate_click 계산 실행 ([data-track-calc] 안의 클릭·변경)
+        affiliate_click 제휴·최저가 링크 클릭 (<a data-aff="링크id">)
+        preset_click    프리셋 버튼 클릭 ([data-preset])
+        tool_click      허브의 도구 카드 클릭 ([data-tool-link])
+        prompt_copy     프롬프트 복사 (pickle-ideas)
+     ▶ 확인: 주소 끝에 ?ga_debug=1 을 붙이면 콘솔에 이벤트가 찍힙니다.
+        window.widgetTrackCheck() 로도 같은 목록을 볼 수 있습니다.
+     ================================================================ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  // ▼ ② 여기의 측정 ID도 ①과 같은 값으로 바꿔 주세요
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<script>
+/* 커스텀 이벤트 트래커 (ga4-events v1) — 측정 실패가 화면 동작을 막지 않습니다 */
+(function () {
+  'use strict';
+  var DEBUG = /[?&]ga_debug=1/.test(location.search);
+  var sent = [];
+  var lastCalc = 0;
+
+  function toolName() {
+    return (document.body && document.body.getAttribute('data-tool')) || 'unknown';
+  }
+
+  function send(name, params) {
+    var payload = params || {};
+    if (!payload.tool_name) payload.tool_name = toolName();
+    payload.page_path = location.pathname;
+    try {
+      if (typeof window.gtag === 'function') window.gtag('event', name, payload);
+    } catch (err) { /* 측정 실패는 무시 */ }
+    try { sent.push({ event: name, params: payload }); } catch (err) {}
+    if (DEBUG && window.console) console.log('[GA4]', name, payload);
+  }
+
+  function closest(el, sel) {
+    while (el && el.nodeType === 1) {
+      if (el.matches && el.matches(sel)) return el;
+      el = el.parentElement;
+    }
+    return null;
+  }
+
+  function countCalc(slug, trigger) {
+    var now = Date.now();
+    if (now - lastCalc < 1200) return;   /* 같은 조작으로 여러 번 찍히지 않게 */
+    lastCalc = now;
+    send('calculate_click', { calc_tool: slug || toolName(), trigger: trigger });
+  }
+
+  window.mariTrack = {
+    event: send,
+    calc: function (slug) { countCalc(slug, 'page-script'); },
+    check: function () { return sent; }
+  };
+  window.widgetTrackCheck = window.mariTrack.check;   /* 예전 이름 호환 */
+
+  function start() {
+    send('tool_open');
+
+    document.addEventListener('click', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'click');
+
+      var preset = closest(e.target, '[data-preset]');
+      if (preset) send('preset_click', { preset: preset.getAttribute('data-preset') });
+
+      var aff = closest(e.target, 'a[data-aff]');
+      if (aff) send('affiliate_click', { link_id: aff.getAttribute('data-aff'), link_url: aff.getAttribute('href') || '' });
+
+      var toolLink = closest(e.target, '[data-tool-link]');
+      if (toolLink) send('tool_click', { target_tool: toolLink.getAttribute('data-tool-link') });
+    }, true);
+
+    document.addEventListener('change', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'change');
+    }, true);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
+})();
+</script>
+</head>
+<body data-tool="buy-vs-rent">
+<!-- 포털 상단 내비게이션 (projects/web-portal 공통) -->
+<nav aria-label="포털" style="background:#FFFFFF;border-bottom:1px solid #E9E1D7;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;"><div style="max-width:1020px;margin:0 auto;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;"><a href="../" style="display:inline-flex;align-items:center;gap:7px;padding:10px 2px;color:#0F2C52;font-size:13.5px;font-weight:700;text-decoration:none;letter-spacing:-.01em;line-height:1.3;"><span aria-hidden="true" style="font-size:15px;">&#8592;</span> 생활 계산기 홈</a><span style="color:#9A918A;font-size:12px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;">무료 계산기 6종</span></div></nav>
+<div class="wrap">
+
+  <header class="site-head">
+    <span class="brand">🍼 마리의 오늘 · 육아 계산기</span>
+    <h1>육아용품 <span class="accent">신품·중고·대여</span><br>실사용 비용 비교</h1>
+    <p class="lead">쓰는 기간만 넣으면 가장 저렴한 방법이 바로 나와요</p>
+  </header>
+
+  <noscript>
+    <div class="notice" style="margin-top:0">
+      이 계산기는 자바스크립트로 동작해요. 스크립트를 켜면 입력한 가격으로 신품·중고·대여의
+      실사용 순비용과 월 환산 비용이 바로 나옵니다. 아래 <b>‘계산 방식’</b> 설명만으로도
+      직접 계산해 볼 수 있어요.
+    </div>
+  </noscript>
+
+  <!-- ================================================================
+       Google AdSense Slot — 상단
+       사용법: 아래 .ad-inner 안의 placeholder 문구를 지우고 애드센스 광고 코드
+       (<ins class="adsbygoogle" …></ins><script>…</script>)를 붙여 넣으세요.
+       광고 코드가 들어가면 "광고 영역" 안내 문구는 지워 주세요.
+       ================================================================ -->
+  <div class="ad-slot" data-ad-slot="bvr-top" aria-hidden="true">
+    <span class="ad-tag">AD</span>
+    <div class="ad-inner" data-ad-placeholder>광고 영역 · Google AdSense</div>
+  </div>
+
+  <!-- 프리셋 -->
+  <section class="card" data-track-calc="buy-vs-rent" aria-labelledby="h-preset">
+    <div class="step">
+      <span class="num">1</span>
+      <span class="t" id="h-preset">품목 프리셋</span>
+      <span class="sub">값은 골라서 수정</span>
+    </div>
+    <div class="presets" id="presets" role="group" aria-label="품목 프리셋 선택">
+      <button type="button" class="preset" data-preset="sterilizer" aria-pressed="false">
+        <span class="emo" aria-hidden="true">🍼</span>
+        <span><span class="nm">젖병소독기</span><span class="ds">UV · 12개월</span></span>
+      </button>
+      <button type="button" class="preset" data-preset="formula-pot" aria-pressed="false">
+        <span class="emo" aria-hidden="true">☕</span>
+        <span><span class="nm">분유포트</span><span class="ds">12개월</span></span>
+      </button>
+      <button type="button" class="preset" data-preset="humidifier" aria-pressed="false">
+        <span class="emo" aria-hidden="true">💧</span>
+        <span><span class="nm">아기 가습기</span><span class="ds">12개월</span></span>
+      </button>
+      <button type="button" class="preset" data-preset="gym" aria-pressed="false">
+        <span class="emo" aria-hidden="true">🪵</span>
+        <span><span class="nm">원목교구·아기체육관</span><span class="ds">6개월</span></span>
+      </button>
+      <button type="button" class="preset" data-preset="stroller" aria-pressed="false">
+        <span class="emo" aria-hidden="true">🚼</span>
+        <span><span class="nm">유모차</span><span class="ds">24개월</span></span>
+      </button>
+      <button type="button" class="preset" data-preset="carseat" aria-pressed="false">
+        <span class="emo" aria-hidden="true">🚗</span>
+        <span><span class="nm">카시트</span><span class="ds">24개월</span></span>
+      </button>
+    </div>
+    <p class="preset-note">
+      <b>프리셋 값은 예시입니다.</b> 실제 시세·대여료가 아니에요. 품목을 고른 뒤 아래 칸에서
+      직접 확인한 가격으로 바꿔 주세요.
+    </p>
+  </section>
+
+  <!-- 입력 -->
+  <form class="card" id="calc" autocomplete="off" onsubmit="return false" data-track-calc="buy-vs-rent">
+    <div class="step">
+      <span class="num">2</span>
+      <span class="t">사용 예상 기간</span>
+      <span class="sub">몇 개월 쓸까요</span>
+    </div>
+    <div class="month-row">
+      <button type="button" class="stepbtn" id="mMinus" aria-label="사용 기간 1개월 줄이기">−</button>
+      <div class="month-field">
+        <input id="months" type="number" inputmode="numeric" step="1" min="1" max="120" value="12" aria-label="사용 예상 기간(개월)">
+        <span class="unit">개월</span>
+      </div>
+      <button type="button" class="stepbtn" id="mPlus" aria-label="사용 기간 1개월 늘리기">＋</button>
+    </div>
+    <div class="chips" id="monthChips" role="group" aria-label="사용 기간 빠른 선택">
+      <button type="button" class="chip" data-months="6" aria-pressed="false">6개월</button>
+      <button type="button" class="chip" data-months="12" aria-pressed="true">12개월</button>
+      <button type="button" class="chip" data-months="18" aria-pressed="false">18개월</button>
+      <button type="button" class="chip" data-months="24" aria-pressed="false">24개월</button>
+      <button type="button" class="chip" data-months="36" aria-pressed="false">36개월</button>
+    </div>
+
+    <div class="step" style="margin-top:22px">
+      <span class="num">3</span>
+      <span class="t">신품으로 살 때</span>
+      <span class="sub">사고 → 되팔기</span>
+    </div>
+    <div class="field">
+      <label class="fl" for="newPrice">신품 구매가</label>
+      <div class="money-field">
+        <input id="newPrice" type="text" inputmode="numeric" value="250,000" aria-label="신품 구매가(원)">
+        <span class="unit">원</span>
+      </div>
+    </div>
+    <div class="two-col" style="margin-top:10px">
+      <div class="field">
+        <label class="fl" for="newRate">사용 후 잔존율</label>
+        <div class="pct-field">
+          <input id="newRate" type="number" inputmode="decimal" step="1" min="0" max="100" value="55" aria-label="신품 사용 후 예상 잔존율(퍼센트)">
+          <span class="unit">%</span>
+        </div>
+      </div>
+      <div class="field">
+        <label class="fl" for="newResale">예상 중고 판매가</label>
+        <div class="money-field">
+          <input id="newResale" type="text" inputmode="numeric" value="137,500" aria-label="신품 사용 후 예상 중고 판매가(원)">
+          <span class="unit">원</span>
+        </div>
+      </div>
+    </div>
+    <p class="field-hint">잔존율과 판매가는 서로 연결돼요. 한쪽을 바꾸면 다른 쪽이 자동으로 다시 계산됩니다.</p>
+    <div class="calc-line" id="newLine">신품 250,000원 − 되판 137,500원 = <b>112,500원</b></div>
+
+    <div class="step" style="margin-top:22px">
+      <span class="num">4</span>
+      <span class="t">중고로 살 때</span>
+      <span class="sub">사고 → 되팔기</span>
+    </div>
+    <div class="two-col">
+      <div class="field">
+        <label class="fl" for="usedPrice">중고 구매가</label>
+        <div class="money-field">
+          <input id="usedPrice" type="text" inputmode="numeric" value="120,000" aria-label="중고 구매가(원)">
+          <span class="unit">원</span>
+        </div>
+      </div>
+      <div class="field">
+        <label class="fl" for="usedResale">사용 후 재판매가</label>
+        <div class="money-field">
+          <input id="usedResale" type="text" inputmode="numeric" value="70,000" aria-label="중고 사용 후 재판매가(원)">
+          <span class="unit">원</span>
+        </div>
+      </div>
+    </div>
+    <div class="calc-line" id="usedLine">중고 120,000원 − 되팔 70,000원 = <b>50,000원</b></div>
+
+    <div class="step" style="margin-top:22px">
+      <span class="num">5</span>
+      <span class="t">대여할 때</span>
+      <span class="sub">반납하면 끝</span>
+    </div>
+    <div class="seg" id="rentMode" role="group" aria-label="대여 요금 입력 방식">
+      <button type="button" data-mode="monthly" aria-pressed="true">월 요금으로 넣기</button>
+      <button type="button" data-mode="total" aria-pressed="false">총 대여비로 넣기</button>
+    </div>
+    <div class="field" id="rentMonthlyField">
+      <label class="fl" for="rentMonthly">대여 월 요금</label>
+      <div class="money-field">
+        <input id="rentMonthly" type="text" inputmode="numeric" value="20,000" aria-label="대여 월 요금(원)">
+        <span class="unit">원</span>
+      </div>
+    </div>
+    <div class="field" id="rentTotalField" hidden>
+      <label class="fl" for="rentTotal">총 대여비 <span class="opt">기간 전체 금액</span></label>
+      <div class="money-field">
+        <input id="rentTotal" type="text" inputmode="numeric" value="0" aria-label="기간 전체 대여비(원)">
+        <span class="unit">원</span>
+      </div>
+    </div>
+    <div class="field">
+      <label class="fl" for="rentShip">왕복 배송비 <span class="opt">없으면 0원</span></label>
+      <div class="money-field">
+        <input id="rentShip" type="text" inputmode="numeric" value="6,000" aria-label="대여 왕복 배송비(원)">
+        <span class="unit">원</span>
+      </div>
+    </div>
+    <p class="field-hint">대여 상품이 거의 없는 품목은 월 요금을 <b>0원</b>으로 두면 대여는 비교에서 빠집니다.</p>
+    <div class="calc-line" id="rentLine">20,000원 × 12개월 + 배송비 6,000원 = <b>246,000원</b></div>
+  </form>
+
+  <!-- 결과 -->
+  <section id="result" aria-live="polite" aria-atomic="false"><!-- JS가 채웁니다 --></section>
+
+  <!-- ================================================================
+       Google AdSense Slot — 결과 하단
+       사용법: 위 슬롯과 동일하게 광고 코드로 교체하세요.
+       ================================================================ -->
+  <div class="ad-slot" data-ad-slot="bvr-bottom" aria-hidden="true">
+    <span class="ad-tag">AD</span>
+    <div class="ad-inner" data-ad-placeholder>광고 영역 · Google AdSense</div>
+  </div>
+
+  <!-- 기간별 비교 표 -->
+  <div class="sec-title"><span class="bar"></span><h2>기간별 월 환산 비용 비교</h2></div>
+  <div class="card" style="padding:14px">
+    <div class="tbl-wrap">
+      <table id="termTable">
+        <thead>
+          <tr>
+            <th>사용 기간</th>
+            <th>신품<br><span style="font-weight:600">월 환산</span></th>
+            <th>중고<br><span style="font-weight:600">월 환산</span></th>
+            <th>대여<br><span style="font-weight:600">월 환산</span></th>
+          </tr>
+        </thead>
+        <tbody><!-- JS가 채웁니다 --></tbody>
+      </table>
+    </div>
+    <p class="tbl-note">
+      위 칸에 넣은 가격·잔존율이 그대로 유지된다고 가정한 참고값이에요. 대여는 ‘월 요금 + 왕복 배송비’로 계산하고, 총 대여비로 넣은 경우에는 그 총액을 지금 넣은 개월 수로 나눠 기간별로 환산합니다.
+      실제로는 오래 쓸수록 신품·중고의 잔존율이 더 떨어지고, 대여료는 장기 요금이 따로 있는 경우가 많아요.
+    </p>
+  </div>
+
+  <!-- 판단 가이드 -->
+  <div class="sec-title"><span class="bar"></span><h2>이럴 땐 이 방법이 맞아요</h2></div>
+  <div class="guide">
+    <div class="g">
+      <div class="gt"><span class="emo" aria-hidden="true">🛍️</span>신품이 유리할 때</div>
+      <p>2년 이상 길게 쓰거나 둘째에게 물려줄 계획이면 되판 가격을 크게 잡지 않아도 총비용이 낮아져요.</p>
+      <ul>
+        <li>AS·보증이 필요할 때</li>
+        <li>입에 닿거나 피부에 닿는 위생 품목</li>
+        <li>첫째라 상태 기준을 모를 때</li>
+      </ul>
+    </div>
+    <div class="g">
+      <div class="gt"><span class="emo" aria-hidden="true">♻️</span>중고가 유리할 때</div>
+      <p>1년 안팎으로 쓰고 되팔 계획이 분명할 때 순비용이 가장 낮게 나와요. 인기 브랜드는 매물도 금방 나옵니다.</p>
+      <ul>
+        <li>단종·한정판이 아니라 흔한 모델</li>
+        <li>구성품·설명서가 남은 매물</li>
+        <li>직거래로 상태를 직접 볼 수 있을 때</li>
+      </ul>
+    </div>
+    <div class="g">
+      <div class="gt"><span class="emo" aria-hidden="true">📦</span>대여가 유리할 때</div>
+      <p>6개월 안쪽으로 짧게 쓰거나, 보관 공간·정비 부담이 클 때 대여가 편하고 총비용도 낮아요.</p>
+      <ul>
+        <li>여행·외출용 보조 유모차</li>
+        <li>바운서·아기체육관처럼 금방 지나는 품목</li>
+        <li>파손 변상 조건을 미리 확인한 경우</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 계산 방식 -->
+  <div class="sec-title"><span class="bar"></span><h2>계산 방식은 이렇게 했어요</h2></div>
+  <div class="card" style="padding:16px">
+    <p style="font-size:12.5px;color:var(--ink-soft);line-height:1.7">
+      <b>신품 순비용 = 신품 구매가 − 사용 후 중고 판매가</b><br>
+      <b>중고 순비용 = 중고 구매가 − 사용 후 재판매가</b><br>
+      <b>대여 총비용 = (월 요금 × 사용 개월) + 왕복 배송비</b> · 총 대여비로 넣으면 총액 + 왕복 배송비<br>
+      <b>월 환산 비용 = 총비용 ÷ 사용 개월</b>
+    </p>
+    <p style="font-size:12px;color:var(--muted);line-height:1.65;margin-top:10px">
+      세 가지 중 <b style="color:var(--teal)">총비용이 가장 낮은 쪽</b>을 추천으로 표시하고, 다음으로 저렴한 선택과의 차액도 같이 보여 드려요.
+      구매가가 0원인 항목은 비교에서 빠지고, 실제로 되팔지 못하면 순비용은 구매가 전액이 됩니다.
+    </p>
+  </div>
+
+  <!-- Q&A -->
+  <div class="sec-title"><span class="bar"></span><h2>사기 전에 자주 묻는 것</h2></div>
+  <div class="qna">
+    <details open>
+      <summary>잔존율(예상 중고 판매가)은 어떻게 잡아야 하나요?</summary>
+      <div class="a">같은 품목이 <b>실제로 거래된 가격</b>을 3건 이상 보고 잡는 것이 가장 정확해요. 같은 모델도 상태·구성품·보증 기간이 남았는지에 따라 가격 차이가 커요. 되팔 시점(예: 12개월 뒤)의 매물을 기준으로 보세요. 이 계산기의 프리셋 값은 계산을 바로 해 볼 수 있게 넣어 둔 <b>예시</b>일 뿐 실제 시세가 아니에요.</div>
+    </details>
+    <details>
+      <summary>중고로 사서 다시 팔면 정말 돈이 덜 드나요?</summary>
+      <div class="a">순비용은 ‘산 가격 − 판 가격’이라서, <b>되팔지 못하면 구매가 전액이 비용</b>이 돼요. 인기 브랜드·상태 좋은 매물은 되팔기 쉽지만 거래 시간, 택배비, 흠집 분쟁 가능성도 감안해야 해요. 계산 결과는 판매가 성사됐다는 가정의 숫자예요.</div>
+    </details>
+    <details>
+      <summary>대여는 어떤 품목이 유리한가요?</summary>
+      <div class="a"><b>6개월 안팎으로 짧게</b> 쓰거나, 보관 공간이 부족하거나, 정비·세척 부담이 큰 품목이 유리해요. 유모차·카시트처럼 신품 가격이 높고 중고 상태를 가늠하기 어려운 품목도 대여 수요가 많아요. 반대로 2년 이상 오래 쓸 계획이면 총 대여료가 구매가를 넘는 경우가 많아요.</div>
+    </details>
+    <details>
+      <summary>카시트를 중고로 사거나 대여해도 안전한가요?</summary>
+      <div class="a">사고 이력이 있는 카시트는 겉이 멀쩡해도 충격을 흡수하는 부분이 손상됐을 수 있어요. 중고·대여 모두 <b>제조일, 사고 이력, 리콜 여부, KC 인증 표시</b>를 확인하고, 제조사가 권장하는 사용기한(제조일 기준 6~10년)이 지난 제품은 피하세요. 확인이 어려우면 신품이 안전해요.</div>
+    </details>
+    <details>
+      <summary>위생이 걱정되는 품목은 어떻게 비교하나요?</summary>
+      <div class="a">젖병소독기·분유포트·가습기처럼 물이나 입에 닿는 품목은 중고로 살 때 <b>필터·패킹·물탱크 같은 소모품 교체비</b>를 총비용에 넣으세요. 소모품값까지 더하면 중고가 신품보다 비싸지는 경우도 있어요.</div>
+    </details>
+    <details>
+      <summary>배송비와 왕복 택배비도 넣어야 하나요?</summary>
+      <div class="a">넣는 것이 정확해요. 대여는 왕복 배송비가 붙는 경우가 많고, 중고 거래도 택배로 주고받으면 판매 시 배송비를 부담하는 경우가 있어요. 계산기 입력란에 <b>왕복 배송비</b>를 따로 넣으면 대여 총비용에 더해집니다.</div>
+    </details>
+  </div>
+
+  <!-- 제휴 배너 -->
+  <div class="sec-title"><span class="bar"></span><h2>가격 확인하러 가기</h2></div>
+  <div class="aff-card">
+    <div class="aff-head">같은 품목, 어디가 싼지 비교해 보세요<span>아래 링크는 제휴·최저가 확인용 자리입니다</span></div>
+    <div class="aff-list">
+      <!-- 제휴 링크: 쿠팡 파트너스 / 보리보리 / 컬리 링크로 href와 문구를 교체하세요 -->
+      <a class="aff" href="#" data-aff="new-lowest" rel="nofollow sponsored noopener">
+        <span class="emo" aria-hidden="true">🛍️</span>
+        <span class="txt">
+          <span class="nm">신품 최저가 확인</span>
+          <span class="ds">같은 모델 판매처 가격 비교</span>
+        </span>
+        <span class="go">최저가 보기 →</span>
+      </a>
+      <a class="aff" href="#" data-aff="used-market" rel="nofollow sponsored noopener">
+        <span class="emo" aria-hidden="true">♻️</span>
+        <span class="txt">
+          <span class="nm">중고 시세 보기</span>
+          <span class="ds">실제 거래된 가격으로 잔존율 잡기</span>
+        </span>
+        <span class="go">시세 보기 →</span>
+      </a>
+      <a class="aff" href="#" data-aff="rental" rel="nofollow sponsored noopener">
+        <span class="emo" aria-hidden="true">📦</span>
+        <span class="txt">
+          <span class="nm">대여 요금 확인</span>
+          <span class="ds">기간별 요금·왕복 배송비 비교</span>
+        </span>
+        <span class="go">요금 보기 →</span>
+      </a>
+    </div>
+    <p class="disclosure">이 페이지는 제휴 마케팅 링크를 포함할 수 있으며, 구매·대여 시 일정 수수료를 받을 수 있습니다. 상품 가격·정보는 판매처 기준입니다.</p>
+  </div>
+
+  <!-- 고지 -->
+  <div class="notice">
+    <b>⚠️ 계산 전에 꼭 읽어 주세요</b>
+    <ul>
+      <li>이 계산기는 입력한 가격을 빼고 더하는 <b>참고용 도구</b>입니다. 프리셋 값은 예시이며 실제 시세·대여료가 아닙니다.</li>
+      <li>중고 판매가·재판매가는 <b>실제로 팔렸을 때</b>만 그 금액이 됩니다. 팔리지 않으면 구매가 전액이 비용이에요.</li>
+      <li>대여는 <b>파손·분실 변상금, 연체료, 위생 상태</b>가 추가 비용이 될 수 있어요. 계약 전에 변상 기준을 확인하세요.</li>
+      <li>카시트·유모차는 <b>사고 이력·제조일·리콜 여부·KC 인증</b>을 확인하고, 제조사 권장 사용기한이 지난 제품은 사용하지 마세요.</li>
+      <li>중고 거래는 <b>시간·위생·AS 차이</b>가 있어요. 금액 차이가 몇 천 원이라면 그 차이보다 거래에 드는 시간이 더 클 수 있습니다.</li>
+    </ul>
+  </div>
+
+  <p class="foot">
+    자료 기준일 2026-12 · 프리셋 값은 예시(직접 수정)<br>
+    마리의 오늘 · 육아 계산기 4호
+  </p>
+<!-- 포털 하단 내비게이션 (projects/web-portal 공통) -->
+<nav aria-label="포털 정보" style="margin:1.7rem auto 0;padding-top:1rem;border-top:1px solid #E9E1D7;text-align:center;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:.82rem;line-height:2;color:#8A807A;letter-spacing:-.01em;">
+  <a href="../" style="color:#0F2C52;font-weight:700;text-decoration:none;white-space:nowrap;">&#8592; 생활 계산기 홈</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../about.html" style="color:#5F574F;text-decoration:none;white-space:nowrap;">사이트 소개</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../privacy.html" style="color:#5F574F;text-decoration:none;white-space:nowrap;">개인정보처리방침</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../#disclaimer" style="color:#5F574F;text-decoration:none;white-space:nowrap;">면책 고지</a>
+</nav>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 프리셋 예시 값 ----------
+     ※ 실제 시세가 아닌 '예시 기본값'입니다. 사용자가 반드시 수정할 수 있습니다. */
+  var PRESETS = {
+    'sterilizer':  { name:'젖병소독기',    months:12, newPrice:250000, newRate:55, usedPrice:120000, usedResale:70000, rentMonthly:15000, rentShip:6000, rentMode:'monthly' },
+    'formula-pot': { name:'분유포트',      months:12, newPrice:80000,  newRate:50, usedPrice:40000,  usedResale:20000, rentMonthly:10000, rentShip:6000, rentMode:'monthly' },
+    'humidifier':  { name:'아기 가습기',    months:12, newPrice:60000,  newRate:40, usedPrice:30000,  usedResale:15000, rentMonthly:10000, rentShip:6000, rentMode:'monthly' },
+    'gym':         { name:'원목교구·아기체육관', months:6, newPrice:70000, newRate:45, usedPrice:35000, usedResale:20000, rentMonthly:12000, rentShip:6000, rentMode:'monthly' },
+    'stroller':    { name:'유모차',        months:24, newPrice:600000, newRate:50, usedPrice:250000, usedResale:180000, rentMonthly:50000, rentShip:0,   rentMode:'monthly' },
+    'carseat':     { name:'카시트',        months:24, newPrice:400000, newRate:45, usedPrice:180000, usedResale:120000, rentMonthly:40000, rentShip:6000, rentMode:'monthly' }
+  };
+
+  var state = {
+    preset:'sterilizer',
+    months:12,
+    newPrice:250000,
+    newRate:55,
+    newResale:137500,
+    usedPrice:120000,
+    usedResale:70000,
+    rentMode:'monthly',
+    rentMonthly:20000,
+    rentTotal:0,
+    rentShip:6000
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  function digits(s){ return String(s == null ? '' : s).replace(/[^\d]/g, ''); }
+  function won(n){ return Math.round(n).toLocaleString('ko-KR'); }
+  function wonText(n){ return won(n) + '원'; }
+  function clamp(v, lo, hi){ return Math.min(hi, Math.max(lo, v)); }
+
+  /* ---------- 금액 입력 ---------- */
+  function setMoney(id, val){
+    var el = $(id);
+    if (!el) return;
+    el.value = won(Math.max(0, Math.round(val)));
+  }
+  function getMoney(id){
+    var el = $(id);
+    if (!el) return 0;
+    var d = digits(el.value);
+    return d ? parseInt(d, 10) : 0;
+  }
+  function bindMoney(id){
+    var el = $(id);
+    if (!el) return;
+    el.addEventListener('input', function(){
+      var caretEnd = el.selectionStart === el.value.length;
+      var raw = digits(el.value);
+      el.value = raw ? won(parseInt(raw, 10)) : '';
+      if (caretEnd) { try { el.setSelectionRange(el.value.length, el.value.length); } catch(e){} }
+      onMoneyChange(id);
+    });
+    el.addEventListener('blur', function(){
+      if (digits(el.value) === '') { el.value = '0'; onMoneyChange(id); }
+    });
+  }
+
+  function onMoneyChange(id){
+    if (id === 'newPrice'){
+      state.newPrice = getMoney('newPrice');
+      syncResaleFromRate();          /* 잔존율을 기준으로 판매가 다시 계산 */
+    } else if (id === 'newResale'){
+      state.newResale = Math.max(0, getMoney('newResale'));
+      syncRateFromResale();          /* 판매가 → 잔존율 역산 */
+    } else if (id === 'usedPrice'){
+      state.usedPrice = getMoney('usedPrice');
+    } else if (id === 'usedResale'){
+      state.usedResale = Math.max(0, getMoney('usedResale'));
+    } else if (id === 'rentMonthly'){
+      state.rentMonthly = getMoney('rentMonthly');
+    } else if (id === 'rentTotal'){
+      state.rentTotal = getMoney('rentTotal');
+    } else if (id === 'rentShip'){
+      state.rentShip = getMoney('rentShip');
+    }
+    render();
+  }
+
+  function syncResaleFromRate(){
+    var rate = state.newRate;
+    state.newResale = Math.round(state.newPrice * rate / 100);
+    setMoney('newResale', state.newResale);
+  }
+  function syncRateFromResale(){
+    if (state.newPrice > 0){
+      state.newRate = Math.round(state.newResale / state.newPrice * 1000) / 10;
+    } else {
+      state.newRate = 0;
+    }
+    $('newRate').value = String(state.newRate);
+  }
+
+  /* ---------- 계산 ---------- */
+  function buildOptions(){
+    var m = state.months;
+    var newNet = Math.max(0, state.newPrice - state.newResale);
+    var usedNet = Math.max(0, state.usedPrice - state.usedResale);
+    var rentTotal = (state.rentMode === 'monthly')
+      ? state.rentMonthly * m + state.rentShip
+      : state.rentTotal + state.rentShip;
+
+    var opts = [
+      { key:'new', label:'신품', emoji:'🛍️', valid: state.newPrice > 0, total: newNet,
+        detail:'신품 ' + wonText(state.newPrice) + ' − 되판 ' + wonText(state.newResale) },
+      { key:'used', label:'중고', emoji:'♻️', valid: state.usedPrice > 0, total: usedNet,
+        detail:'중고 ' + wonText(state.usedPrice) + ' − 되판 ' + wonText(state.usedResale) },
+      { key:'rent', label:'대여', emoji:'📦', valid: rentTotal > 0, total: rentTotal,
+        detail: (state.rentMode === 'monthly')
+          ? wonText(state.rentMonthly) + ' × ' + m + '개월 + 배송 ' + wonText(state.rentShip)
+          : '총 대여비 ' + wonText(state.rentTotal) + ' + 배송 ' + wonText(state.rentShip) }
+    ];
+    opts.forEach(function(o){
+      o.monthly = m > 0 ? Math.round(o.total / m) : 0;
+    });
+    return { list: opts, months: m };
+  }
+
+  function banner(type, icon, title, body){
+    return '<div class="banner ' + type + '"><span class="bi">' + icon + '</span><span>' +
+           (title ? '<span class="bt">' + title + '</span>' : '') + body + '</span></div>';
+  }
+
+  /* ---------- 렌더 ---------- */
+  function render(){
+    var m = state.months;
+    /* 입력칸 옆 계산 줄 */
+    $('newLine').innerHTML = '신품 ' + wonText(state.newPrice) + ' − 되판 ' + wonText(state.newResale) +
+                             ' = <b>' + wonText(Math.max(0, state.newPrice - state.newResale)) + '</b>';
+    $('usedLine').innerHTML = '중고 ' + wonText(state.usedPrice) + ' − 되팔 ' + wonText(state.usedResale) +
+                              ' = <b>' + wonText(Math.max(0, state.usedPrice - state.usedResale)) + '</b>';
+    var rentTotal = (state.rentMode === 'monthly')
+      ? state.rentMonthly * m + state.rentShip
+      : state.rentTotal + state.rentShip;
+    $('rentLine').innerHTML = (state.rentMode === 'monthly')
+      ? wonText(state.rentMonthly) + ' × ' + m + '개월 + 배송비 ' + wonText(state.rentShip) + ' = <b>' + wonText(rentTotal) + '</b>'
+      : '총 대여비 ' + wonText(state.rentTotal) + ' + 배송비 ' + wonText(state.rentShip) + ' = <b>' + wonText(rentTotal) + '</b>';
+
+    var out = $('result');
+    var data = buildOptions();
+    var valid = data.list.filter(function(o){ return o.valid; });
+
+    if (!valid.length){
+      out.innerHTML = '<div class="solo-card">' +
+        '<div class="ico">🧾</div>' +
+        '<h3>가격을 하나 이상 넣어 주세요</h3>' +
+        '<p>신품·중고·대여 중 <b>비교하고 싶은 방법의 가격</b>만 넣어도 계산돼요. 프리셋을 고르면 예시 값이 채워집니다.</p>' +
+        '</div>';
+      renderTable();
+      return;
+    }
+
+    var sorted = valid.slice().sort(function(a, b){ return a.total - b.total; });
+    var best = sorted[0];
+    var second = sorted[1];
+
+    var html = '<div class="res-hero">' +
+      '<div class="rl">' + m + '개월 쓴다면 가장 저렴한 방법</div>' +
+      '<div class="best-name">' + best.emoji + ' ' + best.label + '</div>' +
+      '<div class="best-money">' + won(best.total) + '<span class="unit">원</span></div>' +
+      '<div class="permonth">월 환산 ' + wonText(best.monthly) + ' · ' + m + '개월 기준</div>' +
+      (second
+        ? '<div class="res-tip">다음으로 저렴한 <b>' + second.label + '</b>보다 <b>' + wonText(second.total - best.total) + '</b> 적어요</div>'
+        : '<div class="res-tip">비교할 방법이 하나뿐이에요. 다른 방법의 가격도 넣어 보세요.</div>') +
+      '<div class="formula">' + best.detail + ' = ' + wonText(best.total) + '</div>' +
+    '</div>';
+
+    html += '<div class="res-grid">';
+    data.list.forEach(function(o){
+      var isBest = o.valid && o.key === best.key;
+      html += '<div class="res-item' + (isBest ? ' best' : '') + (o.valid ? '' : ' idle') + '">' +
+        '<span class="k">' + o.emoji + ' ' + o.label +
+          (isBest ? ' <span class="badge">추천</span>' : '') + '</span>' +
+        '<span class="v">' + (o.valid ? won(o.total) + '<span class="sm">원</span>' : '—<span class="sm">입력 없음</span>') + '</span>' +
+        '<span class="m">' + (o.valid ? '월 ' + wonText(o.monthly) : '가격을 넣으면 비교돼요') + '</span>' +
+        '<span class="s">' + (o.valid ? o.detail : '') + '</span>' +
+      '</div>';
+    });
+    html += '</div>';
+
+    /* 경고·안내 */
+    if (state.usedPrice > 0 && state.newPrice > 0 && state.usedPrice >= state.newPrice){
+      html += banner('warn','⚠️','중고가가 신품가와 같거나 비싸요',
+        '중고 구매가 ' + wonText(state.usedPrice) + '가 신품 ' + wonText(state.newPrice) + '보다 낮지 않아요. 같은 값이면 보증·AS가 있는 신품이 낫습니다.');
+    }
+    if (state.newResale > state.newPrice){
+      html += banner('warn','💡','되판 가격이 구매가보다 높아요',
+        '계산은 되지만 실제로는 어려운 조건이에요. 잔존율을 100% 아래로 조정해 보세요.');
+    }
+    if (state.usedResale > state.usedPrice){
+      html += banner('warn','💡','중고 재판매가가 구매가보다 높아요',
+        '중고로 사서 더 비싸게 파는 조건이라 실제로는 성사되기 어려워요.');
+    }
+    if (best.key === 'rent'){
+      html += banner('info','📦','대여가 가장 저렴해요',
+        '파손 변상금·연체료·위생 상태는 요금에 포함되지 않아요. 계약 전 변상 기준과 왕복 배송비를 확인하세요.');
+    }
+    html += banner('plain','⏳','단, 중고 거래 시간·위생·AS 차이 고려',
+      '금액 차이가 몇 천 원이라면 그 차이보다 <b>매물 찾고 거래하는 시간</b>이 더 들 수 있어요. 입에 닿는 품목은 세척·소모품 교체비를, 카시트·유모차는 사고 이력과 제조일을 꼭 확인하세요.');
+
+    out.innerHTML = html;
+    renderTable();
+  }
+
+  /* ---------- 기간별 표 ---------- */
+  function renderTable(){
+    var tbody = document.querySelector('#termTable tbody');
+    if (!tbody) return;
+    var terms = [6, 12, 18, 24, 36];
+    var newNet = Math.max(0, state.newPrice - state.newResale);
+    var usedNet = Math.max(0, state.usedPrice - state.usedResale);
+
+    var rows = '';
+    terms.forEach(function(d){
+      var rentTotal = (state.rentMode === 'monthly')
+        ? state.rentMonthly * d + state.rentShip
+        : (state.months > 0 ? Math.round(state.rentTotal / state.months * d) + state.rentShip : 0);
+      var vals = [
+        { v: state.newPrice > 0 ? Math.round(newNet / d) : null, total: newNet },
+        { v: state.usedPrice > 0 ? Math.round(usedNet / d) : null, total: usedNet },
+        { v: rentTotal > 0 ? Math.round(rentTotal / d) : null, total: rentTotal }
+      ];
+      var min = null;
+      vals.forEach(function(x){ if (x.v !== null && (min === null || x.v < min)) min = x.v; });
+      rows += '<tr><td>' + d + '개월</td>';
+      vals.forEach(function(x){
+        rows += '<td>' + (x.v === null
+          ? '<b style="color:#C9BFB6">—</b><span>입력 없음</span>'
+          : '<b class="' + (x.v === min ? 'win' : '') + '">' + won(x.v) + '원</b><span>총 ' + won(x.total) + '원</span>') + '</td>';
+      });
+      rows += '</tr>';
+    });
+    tbody.innerHTML = rows;
+  }
+
+  /* ---------- 이벤트 ---------- */
+  /* 프리셋 */
+  $('presets').addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('button[data-preset]') : null;
+    if (!btn) return;
+    applyPreset(btn.getAttribute('data-preset'));
+  });
+
+  function applyPreset(key){
+    var p = PRESETS[key];
+    if (!p) return;
+    state.preset = key;
+    state.months = p.months;
+    state.newPrice = p.newPrice;
+    state.newRate = p.newRate;
+    state.newResale = Math.round(p.newPrice * p.newRate / 100);
+    state.usedPrice = p.usedPrice;
+    state.usedResale = p.usedResale;
+    state.rentMode = p.rentMode;
+    state.rentMonthly = p.rentMonthly;
+    state.rentTotal = p.rentTotal || 0;
+    state.rentShip = p.rentShip;
+
+    $('months').value = String(state.months);
+    setMoney('newPrice', state.newPrice);
+    $('newRate').value = String(state.newRate);
+    setMoney('newResale', state.newResale);
+    setMoney('usedPrice', state.usedPrice);
+    setMoney('usedResale', state.usedResale);
+    setMoney('rentMonthly', state.rentMonthly);
+    setMoney('rentTotal', state.rentTotal);
+    setMoney('rentShip', state.rentShip);
+    setRentMode(state.rentMode);
+
+    var btns = document.querySelectorAll('#presets button[data-preset]');
+    for (var i = 0; i < btns.length; i++){
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-preset') === key ? 'true' : 'false');
+    }
+    syncChips();
+    render();
+  }
+
+  /* 기간 */
+  function setMonths(raw){
+    var v = parseInt(raw, 10);
+    if (isNaN(v)) v = 12;
+    v = clamp(v, 1, 120);
+    state.months = v;
+    $('months').value = String(v);
+    syncChips();
+    render();
+  }
+  function syncChips(){
+    var chips = document.querySelectorAll('#monthChips button[data-months]');
+    for (var i = 0; i < chips.length; i++){
+      chips[i].setAttribute('aria-pressed', Number(chips[i].getAttribute('data-months')) === state.months ? 'true' : 'false');
+    }
+  }
+  $('months').addEventListener('input', function(e){ setMonths(e.target.value); });
+  $('months').addEventListener('blur', function(e){ setMonths(e.target.value); });
+  $('mMinus').addEventListener('click', function(){ setMonths(state.months - 1); });
+  $('mPlus').addEventListener('click', function(){ setMonths(state.months + 1); });
+  $('monthChips').addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('button[data-months]') : null;
+    if (btn) setMonths(btn.getAttribute('data-months'));
+  });
+
+  /* 잔존율 */
+  $('newRate').addEventListener('input', function(e){
+    var v = parseFloat(e.target.value);
+    if (isNaN(v)) return;
+    state.newRate = clamp(v, 0, 100);
+    syncResaleFromRate();
+    render();
+  });
+  $('newRate').addEventListener('blur', function(e){
+    var v = parseFloat(e.target.value);
+    if (isNaN(v)) v = state.newRate;
+    state.newRate = clamp(Math.round(v * 10) / 10, 0, 100);
+    e.target.value = String(state.newRate);
+    syncResaleFromRate();
+    render();
+  });
+
+  /* 대여 방식 */
+  function setRentMode(mode){
+    state.rentMode = mode;
+    var btns = document.querySelectorAll('#rentMode button[data-mode]');
+    for (var i = 0; i < btns.length; i++){
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-mode') === mode ? 'true' : 'false');
+    }
+    $('rentMonthlyField').hidden = (mode !== 'monthly');
+    $('rentTotalField').hidden = (mode !== 'total');
+    render();
+  }
+  $('rentMode').addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('button[data-mode]') : null;
+    if (btn) setRentMode(btn.getAttribute('data-mode'));
+  });
+
+  /* ---------- 초기화 ---------- */
+  ['newPrice', 'newResale', 'usedPrice', 'usedResale', 'rentMonthly', 'rentTotal', 'rentShip'].forEach(bindMoney);
+
+  (function init(){
+    applyPreset('sterilizer');
+  })();
+})();
+</script>
+</body>
+</html>

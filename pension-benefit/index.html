@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="ko" data-zoom="md">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026~2027 실업급여·국민연금 수령나이 계산기 | 50대 60대 큰글씨</title>
+<meta name="description" content="퇴직 전 3개월 월급만 넣으면 2026~2027년 실업급여(구직급여) 1일 금액·수급일수·총 수령액을 바로 계산합니다. 출생연도별 국민연금 수령나이(만 60~65세)와 조기수령 5년·연기수령 5년의 월 금액, 손익분기 나이까지 한눈에 비교하세요. 50·60대 큰 글씨 버전.">
+<meta name="keywords" content="실업급여 계산기, 2026 실업급여, 2027 실업급여, 구직급여 상한액, 구직급여 하한액, 소정급여일수, 국민연금 수령나이, 국민연금 조기수령, 연기연금, 조기노령연금 감액, 손익분기, 50대 퇴직, 60대 연금, 중장년 재취업">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="마리의 오늘">
+<meta name="theme-color" content="#0C2749">
+<link rel="canonical" href="https://freifreitag.github.io/life-tools/pension-benefit/">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="중장년 생활 계산기">
+<meta property="og:title" content="2026~2027 실업급여·국민연금 수령나이 계산기">
+<meta property="og:description" content="월급만 넣으면 실업급여 1일 금액·수급일수·총액이 바로 나옵니다. 국민연금 조기·연기 수령 손익분기까지 큰 글씨로 비교하세요.">
+<meta property="og:url" content="https://freifreitag.github.io/life-tools/pension-benefit/">
+<!-- og:image: 1200x630 이미지를 올린 뒤 아래 주석을 풀어 주세요
+<meta property="og:image" content="https://freifreitag.github.io/life-tools/pension-benefit/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+-->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026~2027 실업급여·국민연금 수령나이 계산기">
+<meta name="twitter:description" content="실업급여 1일 금액·수급일수·총액 + 국민연금 조기·연기 손익분기 비교. 큰 글씨 버전.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://freifreitag.github.io/life-tools/pension-benefit/#app",
+      "name": "2026~2027 실업급여·국민연금 수령나이 계산기",
+      "url": "https://freifreitag.github.io/life-tools/pension-benefit/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Web (모바일·PC)",
+      "inLanguage": "ko-KR",
+      "description": "퇴직 전 3개월 평균 월급으로 2026~2027년 구직급여 1일 금액·소정급여일수·총 수령액을 계산하고, 출생연도별 국민연금 수령나이와 조기수령·연기수령 손익분기를 비교하는 무료 계산기.",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "실업급여 1일 구직급여액 계산 (상한액·하한액 적용)",
+        "고용보험 가입기간·연령별 소정급여일수 120~270일",
+        "국민연금 출생연도별 수급개시연령",
+        "조기노령연금 1~5년 감액 및 연기연금 1~5년 증액 비교",
+        "손익분기 나이 계산"
+      ],
+      "dateModified": "2026-12-16",
+      "publisher": { "@type": "Organization", "name": "마리의 오늘" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://freifreitag.github.io/life-tools/pension-benefit/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "2026년 실업급여는 하루 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "퇴직 전 3개월 평균임금의 60%를 지급하되, 2026년에 퇴직(이직)한 경우 1일 상한액 68,100원, 하한액 66,048원이 적용됩니다. 하루 8시간 근무 기준이며, 계산한 금액이 68,100원을 넘으면 68,100원까지만, 66,048원보다 적으면 66,048원까지 받습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "50세 이상이면 실업급여를 더 오래 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 고용보험 가입기간이 같아도 이직일 당시 만 50세 이상(또는 장애인)이면 소정급여일수가 30일 더 많습니다. 가입기간 1년 이상 3년 미만은 150일 대신 180일, 10년 이상은 240일 대신 270일입니다. 다만 1년 미만은 나이와 관계없이 120일입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "국민연금은 몇 살부터 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "출생연도에 따라 다릅니다. 1952년생 이전은 만 60세, 1953~1956년생은 만 61세, 1957~1960년생은 만 62세, 1961~1964년생은 만 63세, 1965~1968년생은 만 64세, 1969년생 이후는 만 65세입니다. 해당 나이가 된 생일 다음 달부터 지급됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "국민연금 조기수령과 연기수령, 손익분기는 몇 살인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "조기수령은 1년당 6%(최대 30% 감액), 연기수령은 1년당 7.2%(최대 36% 증액)입니다. 정상 수령과 누적 수령액이 같아지는 나이는 조기 5년이면 정상 개시연령 + 약 11.7세, 조기 1년이면 + 약 15.7세, 연기 1년이면 + 약 14.9세, 연기 5년이면 + 약 18.9세입니다. 그 나이를 넘기면 정상 수령이 총액에서 유리해집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2027년 실업급여 금액은 어떻게 달라지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2027년 최저임금이 시급 10,700원으로 올라 하한액이 1일 68,480원이 됩니다. 현행 법령상 상한액은 68,100원이라 하한액이 상한액보다 380원 높아지고, 이 경우 하루 8시간 근무자는 모두 68,480원을 받습니다. 상한액을 최저임금에 연동하는 시행령 개정안이 확정되면 상한이 약 70,568원으로 올라갑니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "자발적으로 그만둬도 실업급여를 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원칙적으로는 받을 수 없습니다. 다만 임금 체불, 최저임금 미달, 사업장 도산·휴업, 직장 내 괴롭힘, 건강상 이유, 통근 곤란, 육아·간병 등 정당한 사유가 인정되면 자발적 퇴사도 수급자격이 인정될 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#F3EFE7;
+    --card:#FFFFFF;
+    --ink:#1B1B1B;
+    --ink2:#39352F;
+    --muted:#6A645B;
+    --line:#DED7C9;
+    --line-2:#CFC6B4;
+    --navy:#14396B;
+    --navy-deep:#0C2749;
+    --navy-soft:#E7EEF8;
+    --gold:#8A5A00;
+    --gold-soft:#FFF4D9;
+    --gold-line:#E8C77A;
+    --green:#14603F;
+    --green-soft:#E5F2EA;
+    --amber:#8A4B00;
+    --amber-soft:#FFEFDD;
+    --blue:#1A4E8A;
+    --blue-soft:#E7EFFA;
+    --red:#A32020;
+    --red-soft:#FDECEA;
+    --radius:18px;
+    --shadow:0 8px 26px rgba(60,48,30,.08), 0 2px 6px rgba(60,48,30,.05);
+  }
+  html{font-size:18px;-webkit-text-size-adjust:100%}
+  html[data-zoom="lg"]{font-size:20px}
+  html[data-zoom="xl"]{font-size:22px}
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
+    font-size:1rem;
+    line-height:1.62;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 1rem}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--navy);padding:12px 18px;z-index:99;font-weight:800}
+  .skip:focus{left:8px;top:8px}
+
+  /* ── Hero ── */
+  .hero{
+    background:
+      radial-gradient(120% 100% at 100% 0%, #1E4E86 0%, rgba(30,78,134,0) 60%),
+      linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 100%);
+    color:#fff;
+    padding:1.4rem 0 1.7rem;
+    border-bottom:4px solid var(--gold-line);
+  }
+  .hero-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.9rem}
+  .hero-badge{
+    display:inline-block;background:var(--gold-line);color:#3B2600;
+    font-size:.82rem;font-weight:900;padding:.35rem .8rem;border-radius:999px;letter-spacing:0;
+  }
+  .zoom{display:flex;gap:.35rem}
+  .zoom button{
+    min-width:44px;min-height:44px;padding:0 .5rem;
+    background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.45);
+    border-radius:10px;font-size:.9rem;font-weight:800;font-family:inherit;cursor:pointer;
+  }
+  .zoom button[aria-pressed="true"]{background:#fff;color:var(--navy-deep);border-color:#fff}
+  .hero h1{
+    margin:0 0 .7rem;font-size:1.86rem;line-height:1.3;font-weight:900;letter-spacing:-.03em;
+  }
+  .hero-sub{margin:0;font-size:1rem;line-height:1.7;color:#DCE6F2}
+  .hero-sub b{color:#fff;border-bottom:2px solid var(--gold-line)}
+  .hero-meta{margin:.85rem 0 0;font-size:.82rem;color:#A9BCD2;letter-spacing:0}
+
+  /* ── Ad slots ── */
+  .ad-slot{
+    margin:1.1rem 0;border:2px dashed var(--line-2);border-radius:var(--radius);
+    background:#FBF8F1;padding:.9rem;text-align:center;position:relative;min-height:112px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25rem;
+  }
+  .ad-badge{
+    position:absolute;top:.45rem;left:.55rem;font-size:.66rem;font-weight:800;color:#8C8578;
+    border:1px solid var(--line-2);border-radius:4px;padding:0 .28rem;background:#fff;letter-spacing:.04em;
+  }
+  .ad-slot p{margin:0;color:#7A7367;font-size:.85rem;font-weight:700;line-height:1.5}
+  .ad-slot p small{display:block;font-weight:500;font-size:.74rem;color:#8A8274;margin-top:.15rem;letter-spacing:0}
+
+  /* ── Tabs ── */
+  .tabs{
+    display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:1.15rem 0 1.1rem;
+    background:#E9E3D7;padding:.4rem;border-radius:16px;
+  }
+  .tab{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.05rem;
+    min-height:64px;padding:.4rem .35rem;border:0;border-radius:12px;background:transparent;
+    color:var(--ink2);font-family:inherit;font-size:1rem;font-weight:800;line-height:1.25;
+    cursor:pointer;letter-spacing:-.02em;
+  }
+  .tab .em{font-size:1.12rem;line-height:1}
+  .tab .sm{font-size:.72rem;font-weight:700;color:var(--muted);letter-spacing:0}
+  .tab[aria-selected="true"]{background:var(--navy);color:#fff;box-shadow:0 4px 12px rgba(20,57,107,.28)}
+  .tab[aria-selected="true"] .sm{color:#C9D8EA}
+  .tab:focus-visible{outline:4px solid #E8B53C;outline-offset:2px}
+
+  /* ── Cards ── */
+  .card{
+    background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:1.25rem 1.1rem;margin-bottom:1.1rem;border:1px solid #EFE9DD;
+  }
+  .card-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.2rem}
+  .step{
+    flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.9rem;height:1.9rem;border-radius:50%;background:var(--navy);color:#fff;
+    font-size:.95rem;font-weight:900;
+  }
+  .card h2{margin:0;font-size:1.18rem;font-weight:900;letter-spacing:-.02em;line-height:1.35}
+  .card .desc{margin:.5rem 0 1.1rem;font-size:.92rem;color:var(--muted);line-height:1.6}
+
+  /* ── Form ── */
+  .field{margin-bottom:1.35rem}
+  .field:last-of-type{margin-bottom:1.1rem}
+  .flabel{display:block;font-size:1rem;font-weight:800;margin-bottom:.5rem;color:var(--ink)}
+  .flabel .hint{display:block;font-size:.82rem;font-weight:500;color:var(--muted);margin-top:.15rem;line-height:1.5}
+
+  .pills{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+  .pills.three{grid-template-columns:repeat(3,1fr)}
+  .pill{position:relative;display:block}
+  .pill input{position:absolute;opacity:0;width:1px;height:1px}
+  .pill span{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.1rem;
+    min-height:62px;padding:.55rem .6rem;border:2.5px solid var(--line-2);border-radius:13px;
+    background:#fff;font-size:1rem;font-weight:800;color:var(--ink2);cursor:pointer;line-height:1.3;
+    transition:background .12s,border-color .12s,color .12s;
+  }
+  .pill span small{display:block;font-size:.76rem;font-weight:600;color:var(--muted);margin-top:.1rem}
+  .pill input:checked + span{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 4px 12px rgba(20,57,107,.25)}
+  .pill input:checked + span small{color:#C9D8EA}
+  .pill input:focus-visible + span{outline:4px solid #E8B53C;outline-offset:2px}
+
+  .dual{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+  .unit-wrap{position:relative;display:flex;align-items:center}
+  input[type="text"],input[type="number"]{
+    width:100%;min-height:62px;padding:.7rem 3.1rem .7rem .9rem;
+    font-family:inherit;font-size:1.28rem;font-weight:800;color:var(--ink);
+    border:2.5px solid var(--line-2);border-radius:13px;background:#fff;
+    letter-spacing:0;appearance:none;-moz-appearance:textfield;
+  }
+  input[type="number"]::-webkit-outer-spin-button,
+  input[type="number"]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  input::placeholder{color:#B3AB9C;font-weight:600}
+  input:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 4px rgba(20,57,107,.14)}
+  .unit{
+    position:absolute;right:.85rem;font-size:1rem;font-weight:800;color:var(--muted);pointer-events:none;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.55rem}
+  .chip{
+    min-height:46px;padding:.35rem .85rem;border:2px solid var(--line-2);border-radius:999px;
+    background:#fff;color:var(--ink2);font-family:inherit;font-size:.9rem;font-weight:800;cursor:pointer;
+  }
+  .chip:active{background:var(--navy-soft)}
+  .chip:focus-visible{outline:3px solid #E8B53C;outline-offset:2px}
+
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;
+    min-height:70px;margin-top:.15rem;border:0;border-radius:15px;
+    background:linear-gradient(180deg,#1B4A84 0%,var(--navy) 100%);
+    color:#fff;font-family:inherit;font-size:1.22rem;font-weight:900;letter-spacing:-.02em;
+    cursor:pointer;box-shadow:0 6px 18px rgba(20,57,107,.3);line-height:1;
+  }
+  .btn:active{transform:translateY(1px);box-shadow:0 3px 10px rgba(20,57,107,.3)}
+  .btn:focus-visible{outline:4px solid #E8B53C;outline-offset:3px}
+  .btn-sub{
+    display:block;width:100%;margin-top:.6rem;padding:.7rem;border:0;background:none;
+    color:var(--muted);font-family:inherit;font-size:.9rem;font-weight:800;text-decoration:underline;cursor:pointer;
+  }
+  .err{
+    display:none;margin:.9rem 0 0;padding:.85rem 1rem;border-radius:12px;
+    background:var(--red-soft);border:2px solid #E7B3AC;color:var(--red);font-size:.95rem;font-weight:800;
+  }
+  .err.on{display:block}
+
+  /* ── Result ── */
+  .result{margin-top:1.1rem}
+  .result[hidden]{display:none}
+  .hero-num{
+    background:linear-gradient(165deg,#0F2F58 0%,#1B4A84 100%);
+    border-radius:var(--radius);color:#fff;padding:1.3rem 1.15rem;text-align:center;
+    box-shadow:0 10px 26px rgba(15,47,88,.28);
+  }
+  .hero-num .k{display:block;font-size:.95rem;font-weight:700;color:#C3D4E8;letter-spacing:0}
+  .hero-num .v{
+    display:block;margin:.2rem 0 .1rem;font-size:2.5rem;font-weight:900;line-height:1.15;letter-spacing:-.035em;
+  }
+  .hero-num .v em{font-style:normal;font-size:1.3rem;font-weight:800;margin-left:.1rem}
+  .hero-num .s{display:block;font-size:.88rem;color:#C3D4E8;font-weight:600;letter-spacing:0}
+
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin-top:.75rem}
+  .stat{
+    background:var(--gold-soft);border:2px solid var(--gold-line);border-radius:14px;
+    padding:.75rem .55rem;text-align:center;
+  }
+  .stat.wide{
+    grid-column:1 / -1;display:flex;align-items:center;justify-content:space-between;
+    text-align:left;padding:.8rem 1rem;gap:.8rem;
+  }
+  .stat.wide .v{margin-top:0;white-space:nowrap}
+  .stat .k{display:block;font-size:.8rem;font-weight:800;color:var(--gold);line-height:1.35;letter-spacing:0}
+  .stat .v{display:block;font-size:1.3rem;font-weight:900;color:#3B2600;margin-top:.15rem;letter-spacing:-.03em;line-height:1.25}
+  .stat .v small{font-size:.85rem;font-weight:800}
+
+  .lines{margin-top:.9rem;border-top:2px solid var(--line);}
+  .line{
+    display:flex;align-items:baseline;justify-content:space-between;gap:.8rem;
+    padding:.7rem 0;border-bottom:1.5px solid #F0EAE0;font-size:.96rem;
+  }
+  .line dt{margin:0;color:var(--ink2);font-weight:700;flex:1 1 auto}
+  .line dd{margin:0;font-weight:900;font-size:1.05rem;white-space:nowrap;letter-spacing:-.02em}
+  .line dd.hl{color:var(--navy)}
+  .line dd small{font-size:.78rem;font-weight:700;color:var(--muted);display:block;text-align:right;letter-spacing:0}
+
+  .notice{
+    margin-top:.95rem;padding:.9rem 1rem;border-radius:13px;font-size:.9rem;line-height:1.65;
+    background:var(--blue-soft);border-left:5px solid var(--blue);color:#12365F;
+  }
+  .notice b{color:#0B2748}
+  .notice.warn{background:var(--amber-soft);border-left-color:#B8730B;color:#5C3A00}
+  .notice.warn b{color:#4A2F00}
+  .notice p{margin:.45rem 0 0}
+  .notice p:first-child{margin-top:0}
+
+  /* ── Pension result ── */
+  .sum-grid{display:grid;gap:.55rem}
+  .sum{
+    display:grid;grid-template-columns:1fr auto;align-items:center;gap:.6rem;
+    background:#fff;border:2px solid var(--line);border-radius:14px;padding:.8rem .95rem;
+  }
+  .sum .k{font-size:.9rem;font-weight:800;color:var(--muted);letter-spacing:0}
+  .sum .v{font-size:1.15rem;font-weight:900;color:var(--ink);letter-spacing:-.02em;text-align:right}
+  .sum.primary{background:var(--navy-soft);border-color:#B9CCE6}
+  .sum.primary .v{color:var(--navy);font-size:1.3rem}
+
+  .pen-list{margin-top:1rem;display:grid;gap:.55rem}
+  .pen{
+    border:2px solid var(--line);border-left:8px solid var(--line-2);border-radius:13px;
+    background:#fff;padding:.8rem .9rem;
+  }
+  .pen.early{border-left-color:#C98A17;background:linear-gradient(180deg,#FFFBF2,#fff)}
+  .pen.normal{border-left-color:var(--green);border-color:#B6DBC6;background:linear-gradient(180deg,#F2FAF6,#fff);box-shadow:0 4px 14px rgba(20,96,63,.1)}
+  .pen.defer{border-left-color:var(--blue);background:linear-gradient(180deg,#F4F8FE,#fff)}
+  .pen-top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+  .pen-tag{
+    font-size:.82rem;font-weight:900;padding:.2rem .6rem;border-radius:999px;letter-spacing:0;
+    background:var(--amber-soft);color:var(--amber);
+  }
+  .pen.normal .pen-tag{background:var(--green-soft);color:var(--green)}
+  .pen.defer .pen-tag{background:var(--blue-soft);color:var(--blue)}
+  .pen-age{font-size:.88rem;font-weight:800;color:var(--muted);letter-spacing:0}
+  .pen-amt{
+    font-size:1.45rem;font-weight:900;color:var(--ink);letter-spacing:-.03em;
+    margin:.3rem 0 .1rem;line-height:1.2;
+  }
+  .pen-amt small{font-size:.82rem;font-weight:800;color:var(--muted);margin-left:.15rem;letter-spacing:0}
+  .pen.normal .pen-amt{color:var(--green)}
+  .pen-diff{font-size:.88rem;font-weight:700;color:var(--ink2)}
+  .pen-diff b{font-weight:900}
+  .pen-diff .rate{display:block;margin-top:.1rem;font-size:.8rem;font-weight:700;color:var(--muted)}
+  .pen-diff .minus{color:var(--amber)}
+  .pen-diff .plus{color:var(--blue)}
+  .pen-be{
+    margin-top:.4rem;padding-top:.4rem;border-top:1.5px dashed var(--line);
+    font-size:.86rem;font-weight:700;color:var(--ink2);letter-spacing:0;
+  }
+  .pen-be b{font-size:.98rem;color:var(--navy);font-weight:900}
+
+  .insight{
+    margin-top:1rem;padding:1rem;border-radius:14px;background:var(--green-soft);
+    border:2px solid #B6DBC6;font-size:.95rem;line-height:1.7;color:#0F4A31;
+  }
+  .insight b{color:#0A3724}
+
+  /* ── 기준표 ── */
+  .sec-title{
+    display:flex;align-items:center;gap:.5rem;margin:2rem 0 .9rem;
+    font-size:1.2rem;font-weight:900;letter-spacing:-.02em;color:var(--navy-deep);
+  }
+  .sec-title::before{content:"";width:6px;height:1.35rem;border-radius:3px;background:var(--gold-line)}
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1.5px solid var(--line);background:#fff}
+  table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.45}
+  caption{caption-side:top;text-align:left;padding:.75rem .85rem .1rem;font-size:.9rem;font-weight:900;color:var(--ink2)}
+  th,td{padding:.62rem .6rem;text-align:center;border-bottom:1px solid #EEE8DC}
+  thead th{background:#EDE7DB;font-weight:900;font-size:.84rem;color:var(--ink2);letter-spacing:0;border-bottom:2px solid var(--line-2);white-space:nowrap;padding-left:.4rem;padding-right:.4rem}
+  tbody th{background:#FAF7F0;font-weight:900;text-align:left;white-space:nowrap;font-size:.86rem}
+  tbody td{padding-left:.4rem;padding-right:.4rem}
+  tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+  td.num{font-weight:900;letter-spacing:-.02em;white-space:nowrap}
+  td.hi{background:var(--gold-soft);color:#5C3A00;font-weight:900}
+  .tbl-note{margin:.65rem 0 0;font-size:.83rem;color:var(--muted);line-height:1.6}
+
+  /* ── FAQ ── */
+  details{
+    background:#fff;border:1.5px solid var(--line);border-radius:13px;margin-bottom:.55rem;
+    box-shadow:0 2px 8px rgba(60,48,30,.04);
+  }
+  details[open]{border-color:#B9CCE6;box-shadow:0 4px 14px rgba(20,57,107,.08)}
+  summary{
+    list-style:none;cursor:pointer;padding:1rem 2.4rem 1rem 1rem;position:relative;
+    font-size:1rem;font-weight:800;line-height:1.5;color:var(--ink);letter-spacing:-.02em;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{
+    content:"＋";position:absolute;right:.85rem;top:50%;transform:translateY(-50%);
+    font-size:1.15rem;font-weight:900;color:var(--navy);line-height:1;
+  }
+  details[open] summary::after{content:"－"}
+  summary:focus-visible{outline:3px solid #E8B53C;outline-offset:-3px;border-radius:12px}
+  details .ans{padding:0 1rem 1.05rem;font-size:.94rem;line-height:1.72;color:var(--ink2);border-top:1px solid #F0EAE0;margin-top:0;padding-top:.8rem}
+
+  /* ── Affiliate + official links ── */
+  .aff{
+    margin:1.2rem 0;padding:1rem;border-radius:var(--radius);background:#fff;
+    border:1.5px solid var(--line);box-shadow:var(--shadow);
+  }
+  .aff h2{margin:0 0 .2rem;font-size:1rem;font-weight:900;color:var(--ink2);display:flex;align-items:center;gap:.4rem}
+  .aff h2 .badge{font-size:.68rem;font-weight:800;background:#EDE7DB;color:#6A645B;border-radius:4px;padding:.1rem .35rem;letter-spacing:.04em}
+  .aff p{margin:.15rem 0 .8rem;font-size:.82rem;color:var(--muted)}
+  .aff-slot{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    min-height:100px;border:2px dashed var(--line-2);border-radius:12px;background:#FBF8F1;
+    color:#948C7E;font-size:.85rem;font-weight:800;line-height:1.5;padding:.8rem;margin-bottom:.55rem;
+  }
+  .aff-slot:last-child{margin-bottom:0}
+
+  .links{display:grid;gap:.55rem;margin-top:.6rem}
+  .link-card{
+    display:flex;align-items:center;gap:.8rem;padding:.85rem .95rem;background:#fff;
+    border:2px solid var(--line);border-radius:13px;color:var(--ink);text-decoration:none;
+  }
+  .link-card:active{background:var(--navy-soft)}
+  .link-card .ic{font-size:1.35rem;line-height:1;flex:0 0 auto}
+  .link-card .tx{flex:1 1 auto;min-width:0}
+  .link-card .tx b{display:block;font-size:.98rem;font-weight:900;letter-spacing:-.02em;line-height:1.35}
+  .link-card .tx span{display:block;font-size:.8rem;color:var(--muted);line-height:1.4}
+  .link-card .go{font-size:1.1rem;color:var(--navy);font-weight:900;flex:0 0 auto}
+
+  .disclaimer{
+    margin:1.6rem 0 0;padding:1.1rem;border-radius:14px;background:#EDE7DB;
+    font-size:.83rem;line-height:1.7;color:#4A443B;
+  }
+  .disclaimer b{color:#2E2A24}
+  .disclaimer p{margin:0 0 .55rem}
+  .disclaimer p:last-child{margin:0}
+  footer{padding:1.4rem 1rem 2.4rem;text-align:center;font-size:.78rem;color:#8C8578;line-height:1.7;letter-spacing:0}
+
+  @media (min-width:620px){
+    html{font-size:18px}
+    .hero h1{font-size:2.25rem}
+    .card{padding:1.5rem 1.45rem}
+    .stats{grid-template-columns:repeat(3,1fr)}
+    .sum-grid{grid-template-columns:repeat(3,1fr)}
+    .pen-list{grid-template-columns:1fr 1fr}
+    .pen.normal{grid-column:1 / -1}
+    .hero-num .v{font-size:3rem}
+  }
+  @media (max-width:380px){
+    .pills.three{grid-template-columns:1fr 1fr}
+    .hero-num .v{font-size:2.1rem}
+    .tab{font-size:.92rem}
+    table{font-size:.78rem}
+    th,td{padding:.75rem .3rem}
+    thead th{font-size:.76rem}
+    tbody th{font-size:.78rem}
+  }
+  @media print{
+    .ad-slot,.aff,.tabs,.zoom,.btn,.btn-sub,.chips{display:none!important}
+    body{background:#fff}
+    .hero{background:#fff;color:#000;border-bottom:2px solid #000}
+    .hero h1,.hero-sub,.hero-meta{color:#000}
+  }
+  /* 포털 하단 내비게이션: 좁은 화면에서 구분선 대신 간격으로 나눔 */
+  @media (max-width:480px){
+    nav[aria-label="포털 정보"]{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .9rem}
+    nav[aria-label="포털 정보"] span[aria-hidden="true"]{display:none}
+  }
+</style>
+<!-- GA4-EVENTS v1 -->
+<!-- ================================================================
+     Google Analytics 4 (GA4) 공통 스니펫 — 페이지마다 같은 블록이 들어 있습니다
+     ▶ 사용법: 아래 두 곳의 G-XXXXXXXXXX 를 실제 측정 ID로 바꿔 주세요.
+              (Google Analytics > 관리 > 데이터 스트림 > 웹 > 측정 ID)
+              ① gtag.js 주소의 ?id= 값
+              ② gtag('config', ...) 의 첫 번째 인자
+     ▶ 커스텀 이벤트
+        tool_open       페이지를 연 순간 1회 (body 태그의 data-tool="슬러그")
+        calculate_click 계산 실행 ([data-track-calc] 안의 클릭·변경)
+        affiliate_click 제휴·최저가 링크 클릭 (<a data-aff="링크id">)
+        preset_click    프리셋 버튼 클릭 ([data-preset])
+        tool_click      허브의 도구 카드 클릭 ([data-tool-link])
+        prompt_copy     프롬프트 복사 (pickle-ideas)
+     ▶ 확인: 주소 끝에 ?ga_debug=1 을 붙이면 콘솔에 이벤트가 찍힙니다.
+        window.widgetTrackCheck() 로도 같은 목록을 볼 수 있습니다.
+     ================================================================ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  // ▼ ② 여기의 측정 ID도 ①과 같은 값으로 바꿔 주세요
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<script>
+/* 커스텀 이벤트 트래커 (ga4-events v1) — 측정 실패가 화면 동작을 막지 않습니다 */
+(function () {
+  'use strict';
+  var DEBUG = /[?&]ga_debug=1/.test(location.search);
+  var sent = [];
+  var lastCalc = 0;
+
+  function toolName() {
+    return (document.body && document.body.getAttribute('data-tool')) || 'unknown';
+  }
+
+  function send(name, params) {
+    var payload = params || {};
+    if (!payload.tool_name) payload.tool_name = toolName();
+    payload.page_path = location.pathname;
+    try {
+      if (typeof window.gtag === 'function') window.gtag('event', name, payload);
+    } catch (err) { /* 측정 실패는 무시 */ }
+    try { sent.push({ event: name, params: payload }); } catch (err) {}
+    if (DEBUG && window.console) console.log('[GA4]', name, payload);
+  }
+
+  function closest(el, sel) {
+    while (el && el.nodeType === 1) {
+      if (el.matches && el.matches(sel)) return el;
+      el = el.parentElement;
+    }
+    return null;
+  }
+
+  function countCalc(slug, trigger) {
+    var now = Date.now();
+    if (now - lastCalc < 1200) return;   /* 같은 조작으로 여러 번 찍히지 않게 */
+    lastCalc = now;
+    send('calculate_click', { calc_tool: slug || toolName(), trigger: trigger });
+  }
+
+  window.mariTrack = {
+    event: send,
+    calc: function (slug) { countCalc(slug, 'page-script'); },
+    check: function () { return sent; }
+  };
+  window.widgetTrackCheck = window.mariTrack.check;   /* 예전 이름 호환 */
+
+  function start() {
+    send('tool_open');
+
+    document.addEventListener('click', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'click');
+
+      var preset = closest(e.target, '[data-preset]');
+      if (preset) send('preset_click', { preset: preset.getAttribute('data-preset') });
+
+      var aff = closest(e.target, 'a[data-aff]');
+      if (aff) send('affiliate_click', { link_id: aff.getAttribute('data-aff'), link_url: aff.getAttribute('href') || '' });
+
+      var toolLink = closest(e.target, '[data-tool-link]');
+      if (toolLink) send('tool_click', { target_tool: toolLink.getAttribute('data-tool-link') });
+    }, true);
+
+    document.addEventListener('change', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'change');
+    }, true);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
+})();
+</script>
+</head>
+<body data-tool="pension-benefit">
+<a class="skip" href="#main">본문 바로가기</a>
+<!-- 포털 상단 내비게이션 (projects/web-portal 공통) -->
+<nav aria-label="포털" style="background:#FFFFFF;border-bottom:1px solid #E9E1D7;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;"><div style="max-width:1020px;margin:0 auto;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;"><a href="../" style="display:inline-flex;align-items:center;gap:7px;padding:10px 2px;color:#0F2C52;font-size:13.5px;font-weight:700;text-decoration:none;letter-spacing:-.01em;line-height:1.3;"><span aria-hidden="true" style="font-size:15px;">&#8592;</span> 생활 계산기 홈</a><span style="color:#9A918A;font-size:12px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;">무료 계산기 5종</span></div></nav>
+
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <span class="hero-badge">2026~2027 최신 기준</span>
+      <div class="zoom" role="group" aria-label="글씨 크기 조절">
+        <button type="button" data-zoom-set="md" aria-pressed="true" aria-label="보통 글씨">가</button>
+        <button type="button" data-zoom-set="lg" aria-pressed="false" aria-label="큰 글씨">가+</button>
+        <button type="button" data-zoom-set="xl" aria-pressed="false" aria-label="아주 큰 글씨">가++</button>
+      </div>
+    </div>
+    <h1>실업급여 · 국민연금<br>수령나이 계산기</h1>
+    <p class="hero-sub">50·60대 눈높이에 맞춘 <b>큰 글씨</b> 계산기입니다.<br>퇴직하면 실업급여를 <b>얼마나</b> 받는지, 국민연금을 <b>언제부터</b> 받는지 1분이면 확인됩니다.</p>
+    <p class="hero-meta">고용보험법·국민연금법 기준 · 최종 확인 2026. 12. 16.</p>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <!-- ▼▼ 애드센스 광고 1 : 상단 (승인 후 이 div 안에 광고 코드를 붙여 넣으세요) ▼▼ -->
+  <div class="ad-slot" data-ad-slot="top">
+    <span class="ad-badge">광고</span>
+    <p>Google AdSense 광고 영역<small>반응형 320×100 ~ 970×90</small></p>
+  </div>
+  <!-- ▲▲ 애드센스 광고 1 끝 ▲▲ -->
+
+  <div class="tabs" role="tablist" aria-label="계산기 선택">
+    <button type="button" class="tab" role="tab" id="tab-unemp" aria-controls="panel-unemp" aria-selected="true" data-tab="unemp">
+      <span class="em">💰</span>
+      <span>실업급여 계산기</span>
+      <span class="sm">퇴직 후 받는 돈</span>
+    </button>
+    <button type="button" class="tab" role="tab" id="tab-pension" aria-controls="panel-pension" aria-selected="false" data-tab="pension">
+      <span class="em">🏦</span>
+      <span>국민연금 수령나이</span>
+      <span class="sm">조기·연기 비교</span>
+    </button>
+  </div>
+
+  <!-- ══════════ 패널 1 : 실업급여 ══════════ -->
+  <section class="panel" id="panel-unemp" role="tabpanel" aria-labelledby="tab-unemp">
+
+    <div class="card">
+      <div class="card-head"><span class="step">1</span><h2>내 정보 입력</h2></div>
+      <p class="desc">네 가지만 고르고 넣으면 바로 계산됩니다. 모르는 항목은 그대로 두셔도 됩니다.</p>
+
+      <div class="field">
+        <span class="flabel">퇴직(이직) 예정 시기
+          <span class="hint">실업급여 금액은 <b>퇴직한 날</b>의 기준으로 정해집니다. (2026년 12월 31일 퇴직 → 2026년 기준)<br>2026년 1일 66,048~68,100원 / 2027년 1일 68,480원</span>
+        </span>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="ub-year" value="2026" checked><span>2026년 퇴직</span></label>
+          <label class="pill"><input type="radio" name="ub-year" value="2027"><span>2027년 퇴직</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="flabel">퇴직할 때 만 나이
+          <span class="hint">주민등록상 생일이 지난 만 나이 기준입니다. 50세 이상이면 받는 날수가 30일 늘어납니다.</span>
+        </span>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="ub-age" value="over" checked><span>만 50세 이상<small>최대 270일</small></span></label>
+          <label class="pill"><input type="radio" name="ub-age" value="under"><span>만 50세 미만<small>최대 240일</small></span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="flabel">고용보험 가입기간
+          <span class="hint">고용24에서 ‘피보험기간’으로 확인할 수 있습니다. 여러 직장은 합산됩니다.</span>
+        </span>
+        <div class="dual">
+          <div class="unit-wrap">
+            <input type="number" id="ub-years" inputmode="numeric" min="0" max="45" step="1" placeholder="0" aria-label="고용보험 가입기간 년">
+            <span class="unit">년</span>
+          </div>
+          <div class="unit-wrap">
+            <input type="number" id="ub-months" inputmode="numeric" min="0" max="11" step="1" placeholder="0" aria-label="고용보험 가입기간 개월">
+            <span class="unit">개월</span>
+          </div>
+        </div>
+        <div class="chips" data-target="ub-years">
+          <button type="button" class="chip" data-y="0" data-m="6">6개월</button>
+          <button type="button" class="chip" data-y="2" data-m="0">2년</button>
+          <button type="button" class="chip" data-y="4" data-m="0">4년</button>
+          <button type="button" class="chip" data-y="7" data-m="0">7년</button>
+          <button type="button" class="chip" data-y="10" data-m="0">10년 이상</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="flabel">퇴직 전 3개월 평균 월급 (세전)
+          <span class="hint">월급이 매달 달랐다면 석 달치를 더해 3으로 나눈 금액을 넣으세요. 상여금·수당이 매달 나왔다면 포함합니다.</span>
+        </span>
+        <div class="unit-wrap">
+          <input type="text" id="ub-pay" inputmode="numeric" placeholder="예: 3,000,000" aria-label="퇴직 전 3개월 평균 월급">
+          <span class="unit">원</span>
+        </div>
+        <div class="chips" data-pay>
+          <button type="button" class="chip" data-p="2000000">200만원</button>
+          <button type="button" class="chip" data-p="2500000">250만원</button>
+          <button type="button" class="chip" data-p="3000000">300만원</button>
+          <button type="button" class="chip" data-p="4000000">400만원</button>
+          <button type="button" class="chip" data-p="5000000">500만원</button>
+        </div>
+      </div>
+
+      <button type="button" class="btn" id="ub-calc" data-track-calc="pension-benefit">내 실업급여 계산하기</button>
+      <button type="button" class="btn-sub" id="ub-reset">입력한 내용 지우기</button>
+      <p class="err" id="ub-err" role="alert"></p>
+    </div>
+
+    <div class="result" id="ub-result" hidden aria-live="polite">
+      <div class="card">
+        <div class="card-head"><span class="step">2</span><h2>계산 결과</h2></div>
+
+        <div class="hero-num">
+          <span class="k">1일 구직급여액</span>
+          <span class="v" id="ub-day">0<em>원</em></span>
+          <span class="s" id="ub-day-sub">하루 8시간 근무 기준</span>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><span class="k">받는 날수</span><span class="v" id="ub-days">0<small>일</small></span></div>
+          <div class="stat"><span class="k">받는 기간</span><span class="v" id="ub-period">약 0<small>개월</small></span></div>
+          <div class="stat wide"><span class="k">한 달 환산 (30일 기준)</span><span class="v" id="ub-month">0<small>원</small></span></div>
+        </div>
+
+        <div class="hero-num" style="margin-top:.75rem;background:linear-gradient(165deg,#8A5A00,#B27A0A)">
+          <span class="k">총 예상 수령액</span>
+          <span class="v" id="ub-total">0<em>원</em></span>
+          <span class="s" id="ub-total-sub"></span>
+        </div>
+
+        <dl class="lines">
+          <div class="line"><dt>퇴직 전 3개월 평균 월급</dt><dd id="ub-l-pay">-</dd></div>
+          <div class="line"><dt>1일 평균임금 (3개월 ÷ 92일)</dt><dd id="ub-l-base">-</dd></div>
+          <div class="line"><dt>평균임금의 60%</dt><dd id="ub-l-60">-</dd></div>
+          <div class="line"><dt>적용된 1일 금액</dt><dd class="hl" id="ub-l-final">-</dd></div>
+          <div class="line"><dt>적용 구간</dt><dd id="ub-l-band">-</dd></div>
+        </dl>
+
+        <div class="notice" id="ub-notice"></div>
+      </div>
+
+      <!-- ▼▼ 애드센스 광고 2 : 결과 하단 (승인 후 광고 코드를 붙여 넣으세요) ▼▼ -->
+      <div class="ad-slot" data-ad-slot="result">
+        <span class="ad-badge">광고</span>
+        <p>Google AdSense 광고 영역<small>결과 하단 · 반응형</small></p>
+      </div>
+      <!-- ▲▲ 애드센스 광고 2 끝 ▲▲ -->
+    </div>
+  </section>
+
+  <!-- ══════════ 패널 2 : 국민연금 ══════════ -->
+  <section class="panel" id="panel-pension" role="tabpanel" aria-labelledby="tab-pension" hidden>
+
+    <div class="card">
+      <div class="card-head"><span class="step">1</span><h2>출생연도와 예상 연금액 입력</h2></div>
+      <p class="desc">국민연금공단 ‘내 연금 알아보기’에서 확인한 <b>정상 수령 기준 월 연금액</b>을 넣으시면 됩니다.</p>
+
+      <div class="field">
+        <span class="flabel">출생연도
+          <span class="hint">국민연금 수령나이는 출생연도에 따라 만 60세 ~ 65세로 다릅니다.</span>
+        </span>
+        <div class="unit-wrap">
+          <input type="number" id="pn-birth" inputmode="numeric" min="1930" max="2010" step="1" placeholder="예: 1964" aria-label="출생연도">
+          <span class="unit">년생</span>
+        </div>
+        <div class="chips" data-birth>
+          <button type="button" class="chip" data-b="1958">1958년생</button>
+          <button type="button" class="chip" data-b="1963">1963년생</button>
+          <button type="button" class="chip" data-b="1968">1968년생</button>
+          <button type="button" class="chip" data-b="1973">1973년생</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="flabel">정상 수령 때 예상 월 연금액 (만원)
+          <span class="hint">만원 단위로 넣어 주세요. 예) 월 120만원 → <b>120</b> / 월 85만원 → <b>85</b></span>
+        </span>
+        <div class="unit-wrap">
+          <input type="number" id="pn-monthly" inputmode="numeric" min="10" max="600" step="1" placeholder="예: 120" aria-label="예상 월 연금액 만원">
+          <span class="unit">만원</span>
+        </div>
+        <div class="chips" data-monthly>
+          <button type="button" class="chip" data-m="60">60만원</button>
+          <button type="button" class="chip" data-m="80">80만원</button>
+          <button type="button" class="chip" data-m="100">100만원</button>
+          <button type="button" class="chip" data-m="130">130만원</button>
+          <button type="button" class="chip" data-m="160">160만원</button>
+        </div>
+      </div>
+
+      <button type="button" class="btn" id="pn-calc" data-track-calc="pension-benefit">수령나이 · 금액 비교하기</button>
+      <button type="button" class="btn-sub" id="pn-reset">입력한 내용 지우기</button>
+      <p class="err" id="pn-err" role="alert"></p>
+    </div>
+
+    <div class="result" id="pn-result" hidden aria-live="polite">
+      <div class="card">
+        <div class="card-head"><span class="step">2</span><h2><span id="pn-title">수령 시기 비교</span></h2></div>
+
+        <div class="sum-grid">
+          <div class="sum primary"><span class="k">정상 수령 시작</span><span class="v" id="pn-normal">-</span></div>
+          <div class="sum"><span class="k">조기 수령 (최대)</span><span class="v" id="pn-early">-</span></div>
+          <div class="sum"><span class="k">연기 수령 (최대)</span><span class="v" id="pn-defer">-</span></div>
+        </div>
+
+        <div class="pen-list" id="pn-list"></div>
+
+        <div class="insight" id="pn-insight"></div>
+
+        <div class="notice warn" style="margin-top:.9rem">
+          <p><b>조기 수령은 조건이 있습니다.</b> 가입기간 10년 이상이어야 하고, <b>소득이 있는 업무</b>에 종사하지 않아야 합니다. 2026년 기준 월평균소득금액이 <b>319만 3,511원(A값)</b>을 넘으면 조기 수령을 받을 수 없고, 받는 중에 넘으면 그 기간은 지급이 정지됩니다.</p>
+          <p><b>연기 수령은 소득과 상관없습니다.</b> 최대 5년까지 미룰 수 있고, 연금액의 50~90%만 골라 미루는 것도 됩니다. 다만 수령을 시작한 뒤 5년 안에 소득이 많으면 연금이 최대 50%까지 깎입니다.</p>
+        </div>
+
+        <div class="notice" id="pn-notice" hidden></div>
+      </div>
+
+      <!-- ▼▼ 애드센스 광고 2-B : 결과 하단 ▼▼ -->
+      <div class="ad-slot" data-ad-slot="result-pension">
+        <span class="ad-badge">광고</span>
+        <p>Google AdSense 광고 영역<small>결과 하단 · 반응형</small></p>
+      </div>
+      <!-- ▲▲ 애드센스 광고 2-B 끝 ▲▲ -->
+    </div>
+  </section>
+
+  <!-- ══════════ 제휴 배너 ══════════ -->
+  <div class="aff">
+    <h2>함께 보면 좋은 정보 <span class="badge">제휴·광고</span></h2>
+    <!-- 운영자용 메모: 아래 두 div의 안내 문구를 지우고 <a href="제휴URL" rel="sponsored nofollow" target="_blank">배너 이미지</a>로 바꿔 주세요. -->
+    <p>아래는 광고·제휴 링크입니다. (대가를 받고 게재될 수 있습니다)</p>
+    <!-- ▼ 제휴 링크 1: 은퇴·재테크 (href에 제휴 URL, rel="sponsored nofollow" 유지) ▼ -->
+    <div class="aff-slot" data-aff="retire">제휴 배너 1 — 은퇴설계 · 노후재테크<br>(예: 연금저축·IRP·재테크 도서)</div>
+    <!-- ▼ 제휴 링크 2: 건강 (href에 제휴 URL) ▼ -->
+    <div class="aff-slot" data-aff="health">제휴 배너 2 — 중장년 건강<br>(예: 건강기능식품·혈압계·영양제)</div>
+  </div>
+
+  <!-- ══════════ 공식 기준표 ══════════ -->
+  <h2 class="sec-title">2026~2027년 공식 기준 한눈에 보기</h2>
+
+  <div class="card">
+    <h3 style="margin:0 0 .5rem;font-size:1.05rem;font-weight:900">실업급여 1일 금액 (하루 8시간 기준)</h3>
+    <div class="tbl-wrap">
+      <table>
+        <caption class="sr-only" style="position:absolute;left:-9999px">2026년과 2027년 구직급여 상한액·하한액</caption>
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">2026년 퇴직</th><th scope="col">2027년 퇴직</th></tr>
+
+        </thead>
+        <tbody>
+          <tr><th scope="row">1일 상한액</th><td class="num">68,100원</td><td class="num">68,100원</td></tr>
+          <tr><th scope="row">1일 하한액</th><td class="num">66,048원</td><td class="num hi">68,480원</td></tr>
+          <tr><th scope="row">기초일액 상한</th><td class="num">113,500원</td><td class="num">113,500원</td></tr>
+          <tr><th scope="row">최저임금 (시급)</th><td class="num">10,320원</td><td class="num">10,700원</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">
+      ※ 2027년은 최저임금 인상으로 하한액(68,480원)이 상한액(68,100원)보다 380원 높아집니다. 현행 법령대로면 하루 8시간 근무자는 월급과 관계없이 <b>1일 68,480원</b>을 받습니다.
+      상한액을 최저임금에 연동하는 시행령 개정안(2026. 9. 22. 입법예고)이 확정되면 상한이 약 70,568원으로 올라갑니다. 2026년 12월 현재 <b>미확정</b>입니다.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin:0 0 .5rem;font-size:1.05rem;font-weight:900">소정급여일수 (받는 날수)</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">가입기간</th><th scope="col">50세 미만</th><th scope="col">50세 이상·장애인</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">1년 미만</th><td class="num">120일</td><td class="num">120일</td></tr>
+          <tr><th scope="row">1~3년 미만</th><td class="num">150일</td><td class="num hi">180일</td></tr>
+          <tr><th scope="row">3~5년 미만</th><td class="num">180일</td><td class="num hi">210일</td></tr>
+          <tr><th scope="row">5~10년 미만</th><td class="num">210일</td><td class="num hi">240일</td></tr>
+          <tr><th scope="row">10년 이상</th><td class="num">240일</td><td class="num hi">270일</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">※ 고용보험법 [별표 1] · 2019. 10. 1. 이후 이직자 기준. 수급기간은 퇴직 다음 날부터 12개월이며, 그 안에서만 받을 수 있습니다.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin:0 0 .5rem;font-size:1.05rem;font-weight:900">국민연금 수령나이 (출생연도별)</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">출생연도</th><th scope="col">정상 수령</th><th scope="col">조기 수령</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">~1952년생</th><td class="num">만 60세</td><td class="num">만 55세~</td></tr>
+          <tr><th scope="row">1953~56년생</th><td class="num">만 61세</td><td class="num">만 56세~</td></tr>
+          <tr><th scope="row">1957~60년생</th><td class="num">만 62세</td><td class="num">만 57세~</td></tr>
+          <tr><th scope="row">1961~64년생</th><td class="num hi">만 63세</td><td class="num">만 58세~</td></tr>
+          <tr><th scope="row">1965~68년생</th><td class="num hi">만 64세</td><td class="num">만 59세~</td></tr>
+          <tr><th scope="row">1969년생~</th><td class="num hi">만 65세</td><td class="num">만 60세~</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">※ 해당 나이가 된 <b>생일 다음 달</b>부터 지급됩니다. 조기 수령은 1년당 6%씩(최대 30%) 깎이고, 연기 수령은 정상 나이부터 <b>5년까지</b> 미룰 수 있으며 1년당 7.2%씩(최대 36%) 늘어납니다. (예: 1961~64년생 → 만 63세에 정상 수령, 만 68세까지 연기 가능)</p>
+  </div>
+
+  <!-- ══════════ FAQ ══════════ -->
+  <h2 class="sec-title">자주 묻는 질문</h2>
+
+  <details>
+    <summary>2026년 실업급여는 하루 얼마인가요?</summary>
+    <div class="ans">퇴직 전 3개월 평균임금의 <b>60%</b>를 받습니다. 다만 2026년에 퇴직했다면 <b>1일 상한액 68,100원</b>, <b>하한액 66,048원</b>이 적용됩니다(하루 8시간 근무 기준). 계산한 금액이 68,100원을 넘으면 68,100원까지만, 66,048원보다 적으면 66,048원까지 받습니다. 2026년은 상·하한 차이가 2,052원뿐이라 월급이 150만원이든 400만원이든 받는 금액이 비슷합니다.</div>
+  </details>
+
+  <details>
+    <summary>50세 이상이면 실업급여를 더 오래 받나요?</summary>
+    <div class="ans">네. 가입기간이 같아도 퇴직일 당시 만 50세 이상(또는 장애인)이면 <b>30일 더</b> 받습니다. 1년 이상 3년 미만은 150일 대신 180일, 10년 이상은 240일 대신 <b>270일</b>입니다. 다만 가입기간 1년 미만은 나이와 관계없이 120일입니다. 생일이 퇴직 무렵이라면 하루 차이로 30일이 갈릴 수 있으니 퇴직일을 조정할 수 있다면 확인해 보세요.</div>
+  </details>
+
+  <details>
+    <summary>국민연금은 몇 살부터 받을 수 있나요?</summary>
+    <div class="ans">출생연도에 따라 다릅니다. 1952년생 이전은 만 60세, 1953~1956년생은 만 61세, 1957~1960년생은 만 62세, 1961~1964년생은 만 63세, 1965~1968년생은 만 64세, 1969년생 이후는 만 65세입니다. 해당 나이가 된 <b>생일 다음 달</b>부터 평생 매달 받습니다. 가입기간이 10년 이상이어야 합니다.</div>
+  </details>
+
+  <details>
+    <summary>조기수령과 연기수령, 손익분기는 몇 살인가요?</summary>
+    <div class="ans">조기 수령은 1년당 6%씩(최대 30%) 깎이고, 연기 수령은 1년당 7.2%씩(최대 36%) 늘어납니다. 정상 수령과 누적 수령액이 같아지는 나이는 <b>조기 5년이면 정상 나이 + 약 11.7세</b>, 조기 1년이면 + 약 15.7세, <b>연기 1년이면 + 약 14.9세</b>, 연기 5년이면 + 약 18.9세입니다. 그 나이를 넘기면 정상 수령이 총액에서 유리해집니다. 위 계산기에서 내 출생연도로 정확한 나이를 확인하세요.</div>
+  </details>
+
+  <details>
+    <summary>2027년에 퇴직하면 실업급여가 더 많아지나요?</summary>
+    <div class="ans">2027년 최저임금이 시급 10,700원으로 올라 하한액이 <b>1일 68,480원</b>이 됩니다(2026년 66,048원). 30일 기준 7만 2,960원, 120일이면 약 29만원이 늘어납니다. 다만 금액은 신청일이 아니라 <b>퇴직일</b> 기준이므로, 12월 31일 퇴직이면 1월에 신청해도 2026년 기준입니다.</div>
+  </details>
+
+  <details>
+    <summary>자발적으로 그만둬도 실업급여를 받을 수 있나요?</summary>
+    <div class="ans">원칙적으로는 받을 수 없습니다. 다만 임금 체불, 최저임금 미달, 사업장 도산·휴업, 직장 내 괴롭힘, 건강상 이유, 통근 곤란, 육아·간병 등 <b>정당한 사유</b>가 인정되면 자발적 퇴사도 수급자격이 인정될 수 있습니다. 이 경우 증빙자료가 중요하니 관할 고용센터(1350)에 미리 상담하세요.</div>
+  </details>
+
+  <details>
+    <summary>계산 결과와 실제 받는 금액이 다른 이유는 무엇인가요?</summary>
+    <div class="ans">실제 금액은 <b>이직확인서</b>에 적힌 임금, 피보험 단위기간(보수가 지급된 날수), 마지막 사업장의 1일 소정근로시간에 따라 정해집니다. 이 계산기는 하루 8시간 근무·3개월을 92일로 나눈 평균임금을 기준으로 한 <b>참고값</b>입니다. 단시간 근무자는 하한액이 근무시간에 비례해 낮아집니다. 최종 확인은 고용24 모의계산 또는 고용센터(1350)에서 하세요.</div>
+  </details>
+
+  <!-- ══════════ 공식 확인처 ══════════ -->
+  <h2 class="sec-title">공식 확인처</h2>
+  <div class="links">
+    <a class="link-card" href="https://www.work24.go.kr" target="_blank" rel="noopener">
+      <span class="ic">🏛️</span>
+      <span class="tx"><b>고용24 — 실업급여 모의계산</b><span>실제 수급자격·금액을 조회할 수 있는 공식 사이트</span></span>
+      <span class="go">↗</span>
+    </a>
+    <a class="link-card" href="https://www.nps.or.kr" target="_blank" rel="noopener">
+      <span class="ic">🏦</span>
+      <span class="tx"><b>국민연금공단 — 내 연금 알아보기</b><span>본인 인증 후 예상 연금액을 확인</span></span>
+      <span class="go">↗</span>
+    </a>
+    <a class="link-card" href="tel:1350">
+      <span class="ic">📞</span>
+      <span class="tx"><b>고용노동부 상담 1350</b><span>실업급여·수급자격 상담 (평일 09:00~18:00)</span></span>
+      <span class="go">↗</span>
+    </a>
+    <a class="link-card" href="tel:1355">
+      <span class="ic">📞</span>
+      <span class="tx"><b>국민연금 상담 1355</b><span>수령나이·조기·연기 신청 상담</span></span>
+      <span class="go">↗</span>
+    </a>
+  </div>
+
+  <div class="disclaimer">
+    <p><b>※ 꼭 읽어 주세요 (면책 고지)</b></p>
+    <p>이 계산기는 「고용보험법」·「국민연금법」과 고용노동부·국민연금공단이 공개한 자료를 기준으로 만든 <b>참고용 도구</b>입니다. 실제 지급액은 이직확인서의 임금, 피보험 단위기간, 가입이력, 개인별 소득·가입기간에 따라 달라지며, 법령·시행령 개정에 따라 기준이 바뀔 수 있습니다.</p>
+    <p>이 계산 결과는 법적 효력이 없으며, 수급 자격이나 지급 금액을 보장하지 않습니다. 최종 확인은 고용24(www.work24.go.kr) 또는 고용노동부 고객상담센터 1350, 국민연금공단 1355에서 하시기 바랍니다.</p>
+    <p><b>광고 고지</b> — 이 페이지에는 구글 애드센스 광고와 제휴 마케팅 링크가 포함될 수 있으며, 이를 통해 일정한 수익을 받을 수 있습니다. 광고 수익은 페이지 운영에 사용됩니다.</p>
+    <p><b>쿠키·개인정보 안내</b> — 이 페이지의 광고는 구글(Google)이 제공하며, 구글은 사용자의 이전 방문 기록을 바탕으로 광고를 게재하기 위해 쿠키를 사용할 수 있습니다. 맞춤 광고를 원하지 않으시면 <a href="https://adssettings.google.com" target="_blank" rel="noopener nofollow" style="color:#123C69;font-weight:800">구글 광고 설정</a>에서 해제하실 수 있습니다. 이 계산기는 입력한 금액을 서버로 전송하거나 저장하지 않습니다(모든 계산은 사용자의 브라우저 안에서만 이루어집니다).</p>
+    <p>기준 확인일 2026. 12. 16. / 다음 확인 예정 2027. 1. 법령 개정 시 내용을 수정합니다.</p>
+  </div>
+</main>
+
+<footer>
+  실업급여 · 국민연금 수령나이 계산기<br>
+  © 2026 마리의 오늘 · 무료로 제공되는 생활 정보 도구입니다.
+<!-- 포털 하단 내비게이션 (projects/web-portal 공통) -->
+<nav aria-label="포털 정보" style="margin:1.7rem auto 0;padding-top:1rem;border-top:1px solid #E9E1D7;text-align:center;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:.82rem;line-height:2;color:#8A807A;letter-spacing:-.01em;">
+  <a href="../" style="color:#0F2C52;font-weight:700;text-decoration:none;white-space:nowrap;">&#8592; 생활 계산기 홈</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../about.html" style="color:#5F574F;text-decoration:none;white-space:nowrap;">사이트 소개</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../privacy.html" style="color:#5F574F;text-decoration:none;white-space:nowrap;">개인정보처리방침</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../#disclaimer" style="color:#5F574F;text-decoration:none;white-space:nowrap;">면책 고지</a>
+</nav>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ───────── 공통 도우미 ───────── */
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  function fmt(n) {
+    return Math.round(n).toLocaleString("ko-KR");
+  }
+  function won(n) { return fmt(n) + "원"; }
+  function man(n) { return (n / 10000); }
+  function manText(n) {
+    var m = n / 10000;
+    return (m >= 100 ? fmt(m) : m.toFixed(m % 1 === 0 ? 0 : 1)) + "만원";
+  }
+  function clampNum(el, min, max) {
+    var v = parseInt(String(el.value).replace(/[^0-9]/g, ""), 10);
+    if (isNaN(v)) return null;
+    if (min !== undefined && v < min) v = min;
+    if (max !== undefined && v > max) v = max;
+    return v;
+  }
+
+  /* ───────── 글씨 크기 ───────── */
+  $$("[data-zoom-set]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.documentElement.setAttribute("data-zoom", btn.getAttribute("data-zoom-set"));
+      $$("[data-zoom-set]").forEach(function (b) {
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+    });
+  });
+
+  /* ───────── 탭 ───────── */
+  var tabs = $$(".tab");
+  function selectTab(name) {
+    tabs.forEach(function (t) {
+      var on = t.getAttribute("data-tab") === name;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+    });
+    $$(".panel").forEach(function (p) {
+      p.hidden = p.id !== "panel-" + name;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () {
+      selectTab(t.getAttribute("data-tab"));
+      $(".tabs").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    t.addEventListener("keydown", function (e) {
+      var next = e.key === "ArrowRight" ? i + 1 : (e.key === "ArrowLeft" ? i - 1 : null);
+      if (next === null) return;
+      e.preventDefault();
+      var target = tabs[(next + tabs.length) % tabs.length];
+      selectTab(target.getAttribute("data-tab"));
+      target.focus();
+    });
+  });
+
+  /* ═══════════════════════════════════════
+     패널 1 · 실업급여
+     ═══════════════════════════════════════ */
+  // 2026·2027년 구직급여 1일 상한·하한 (하루 8시간 기준)
+  var UB_RULE = {
+    "2026": { cap: 68100, floor: 66048, wage: 10320 },
+    "2027": { cap: 68100, floor: 68480, wage: 10700, draftCap: 70568 }
+  };
+
+  function benefitDays(over50, months) {
+    if (months < 12) return { days: 120, band: "1년 미만" };
+    if (months < 36) return { days: over50 ? 180 : 150, band: "1년 이상 ~ 3년 미만" };
+    if (months < 60) return { days: over50 ? 210 : 180, band: "3년 이상 ~ 5년 미만" };
+    if (months < 120) return { days: over50 ? 240 : 210, band: "5년 이상 ~ 10년 미만" };
+    return { days: over50 ? 270 : 240, band: "10년 이상" };
+  }
+
+  var ubPay = $("#ub-pay");
+  // 입력 시 천 단위 콤마
+  ubPay.addEventListener("input", function () {
+    var digits = ubPay.value.replace(/[^0-9]/g, "");
+    if (digits.length > 12) digits = digits.slice(0, 12);
+    ubPay.value = digits ? Number(digits).toLocaleString("ko-KR") : "";
+    liveUnemp();
+  });
+  ubPay.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") { e.preventDefault(); calcUnemp(); }
+  });
+
+  var ubErr = $("#ub-err");
+  var ubResult = $("#ub-result");
+  var ubDone = false;
+
+  function showUbErr(msg) {
+    ubErr.textContent = msg;
+    ubErr.classList.add("on");
+  }
+  function clearUbErr() {
+    ubErr.textContent = "";
+    ubErr.classList.remove("on");
+  }
+
+  $$('[name="ub-year"]').forEach(function (r) { r.addEventListener("change", liveUnemp); });
+  $$('[name="ub-age"]').forEach(function (r) { r.addEventListener("change", liveUnemp); });
+  $("#ub-years").addEventListener("input", liveUnemp);
+  $("#ub-months").addEventListener("input", liveUnemp);
+  $("#ub-years").addEventListener("keydown", function (e) { if (e.key === "Enter") calcUnemp(); });
+  $("#ub-months").addEventListener("keydown", function (e) { if (e.key === "Enter") calcUnemp(); });
+
+  function liveUnemp() {
+    if (ubDone && !ubResult.hidden) calcUnemp(true);
+  }
+
+  $("#ub-calc").addEventListener("click", function () { calcUnemp(false); });
+
+  function calcUnemp(quiet) {
+    var year = $('input[name="ub-year"]:checked').value;
+    var over50 = $('input[name="ub-age"]:checked').value === "over";
+    var years = clampNum($("#ub-years"), 0, 45) || 0;
+    var monthsPart = clampNum($("#ub-months"), 0, 11) || 0;
+    var payRaw = parseInt(ubPay.value.replace(/[^0-9]/g, ""), 10);
+
+    if (!payRaw) {
+      if (!quiet) showUbErr("퇴직 전 3개월 평균 월급을 넣어 주세요. (예: 3,000,000)");
+      return;
+    }
+    if (payRaw < 200000) {
+      if (!quiet) showUbErr("월급이 너무 적습니다. 만원 단위가 아니라 원 단위로 넣어 주세요. (예: 3,000,000)");
+      return;
+    }
+    clearUbErr();
+
+    // 1) 기초일액 = 3개월 평균임금 ÷ 3개월 총일수(92일)
+    var baseDay = (payRaw * 3) / 92;
+    var sixty = baseDay * 0.6;
+
+    // 2) 상한 → 하한 순서로 적용 (2027년처럼 하한>상한이면 하한이 남는다)
+    var rule = UB_RULE[year];
+    var daily = Math.min(sixty, rule.cap);
+    var applied = "60% 그대로 적용";
+    if (sixty > rule.cap && rule.cap >= rule.floor) applied = "상한액 적용";
+    if (daily < rule.floor) { daily = rule.floor; applied = "하한액 적용"; }
+    if (rule.floor > rule.cap) applied = "하한액 적용 (하한이 상한보다 높음)";
+    daily = Math.floor(daily);
+
+    var mTotal = years * 12 + monthsPart;
+    var b = benefitDays(over50, mTotal);
+    var total = daily * b.days;
+
+    $("#ub-day").innerHTML = fmt(daily) + "<em>원</em>";
+    $("#ub-day-sub").textContent = year + "년 퇴직 기준 · 하루 8시간 근무";
+    $("#ub-days").innerHTML = b.days + "<small>일</small>";
+    $("#ub-period").innerHTML = "약 " + (b.days / 30).toFixed(1).replace(/\.0$/, "") + "<small>개월</small>";
+    $("#ub-month").innerHTML = fmt(daily * 30) + "<small>원</small>";
+    $("#ub-total").innerHTML = fmt(total) + "<em>원</em>";
+    $("#ub-total-sub").textContent =
+      b.days + "일 × " + won(daily) + " · 약 " + manText(total);
+
+    $("#ub-l-pay").textContent = won(payRaw);
+    $("#ub-l-base").textContent = won(baseDay);
+    $("#ub-l-60").innerHTML = won(sixty) + "<small>" + applied + "</small>";
+    $("#ub-l-final").textContent = won(daily);
+    $("#ub-l-band").innerHTML = b.band + "<small>가입 " + mTotal + "개월</small>";
+
+    var notes = [];
+    notes.push("<b>" + year + "년 퇴직 기준</b>입니다. 1일 상한 <b>" + won(rule.cap) +
+      "</b>, 하한 <b>" + won(rule.floor) + "</b> (하루 8시간 근무)을 적용했습니다.");
+    if (year === "2027") {
+      notes.push("2027년은 하한액(68,480원)이 상한액(68,100원)보다 높아, 현행 법령대로면 하루 8시간 근무자는 월급과 관계없이 <b>1일 68,480원</b>이 됩니다. 상한액 연동 개정안이 확정되면 최대 <b>70,568원</b>까지 오릅니다.");
+    }
+    if (mTotal < 12) {
+      notes.push("가입기간이 1년 미만이면 나이와 관계없이 <b>120일</b>입니다.");
+    }
+    notes.push("<b>‘받는 기간’</b>은 소정급여일수를 30일=1개월로 환산한 값입니다. 실제 수급은 실업인정을 받은 날에 지급되므로 달력상 기간은 이보다 길어질 수 있습니다.");
+    notes.push("실제 금액은 <b>이직확인서</b>의 임금·피보험 단위기간·1일 소정근로시간에 따라 달라집니다. 단시간 근무자는 하한액이 근무시간에 비례해 낮아집니다.");
+    $("#ub-notice").innerHTML = notes.map(function (n) { return "<p>" + n + "</p>"; }).join("");
+
+    ubDone = true;
+    ubResult.hidden = false;
+    if (!quiet) ubResult.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  // 가입기간 빠른 선택
+  $$('.chips[data-target="ub-years"] .chip').forEach(function (c) {
+    c.addEventListener("click", function () {
+      $("#ub-years").value = c.getAttribute("data-y");
+      $("#ub-months").value = c.getAttribute("data-m");
+      liveUnemp();
+    });
+  });
+  // 월급 빠른 선택
+  $$(".chips[data-pay] .chip").forEach(function (c) {
+    c.addEventListener("click", function () {
+      ubPay.value = Number(c.getAttribute("data-p")).toLocaleString("ko-KR");
+      liveUnemp();
+    });
+  });
+
+  $("#ub-reset").addEventListener("click", function () {
+    $("#ub-years").value = "";
+    $("#ub-months").value = "";
+    ubPay.value = "";
+    $('input[name="ub-year"][value="2026"]').checked = true;
+    $('input[name="ub-age"][value="over"]').checked = true;
+    ubResult.hidden = true;
+    ubDone = false;
+    clearUbErr();
+    $("#ub-pay").focus();
+  });
+
+  /* ═══════════════════════════════════════
+     패널 2 · 국민연금
+     ═══════════════════════════════════════ */
+  function pensionStartAge(birth) {
+    if (birth <= 1952) return 60;
+    if (birth <= 1956) return 61;
+    if (birth <= 1960) return 62;
+    if (birth <= 1964) return 63;
+    if (birth <= 1968) return 64;
+    return 65;
+  }
+
+  var pnResult = $("#pn-result");
+  var pnErr = $("#pn-err");
+  var pnDone = false;
+
+  function showPnErr(msg) { pnErr.textContent = msg; pnErr.classList.add("on"); }
+  function clearPnErr() { pnErr.textContent = ""; pnErr.classList.remove("on"); }
+  function livePension() { if (pnDone && !pnResult.hidden) calcPension(true); }
+
+  $("#pn-birth").addEventListener("input", livePension);
+  $("#pn-monthly").addEventListener("input", livePension);
+  $("#pn-birth").addEventListener("keydown", function (e) { if (e.key === "Enter") calcPension(); });
+  $("#pn-monthly").addEventListener("keydown", function (e) { if (e.key === "Enter") calcPension(); });
+  $("#pn-calc").addEventListener("click", function () { calcPension(false); });
+
+  function ageLabel(y) { return "만 " + y + "세"; }
+
+  function calcPension(quiet) {
+    var birth = clampNum($("#pn-birth"), 1930, 2010);
+    var money = clampNum($("#pn-monthly"), 1, 600);
+
+    if (!birth) { if (!quiet) showPnErr("출생연도를 넣어 주세요. (예: 1964)"); return; }
+    if (!money) { if (!quiet) showPnErr("정상 수령 때 예상 월 연금액을 만원 단위로 넣어 주세요. (예: 120)"); return; }
+    clearPnErr();
+
+    var A = pensionStartAge(birth);          // 정상 수령 나이
+    var base = money * 10000;                // 정상 수령 월 금액(원)
+    var normalYear = birth + A;
+
+    $("#pn-title").textContent = birth + "년생 · 수령 시기 비교";
+    $("#pn-normal").innerHTML = ageLabel(A) + " <span style=\"font-size:.8em;font-weight:700;color:#4A6B93\">" + normalYear + "년</span>";
+    $("#pn-early").innerHTML = ageLabel(A - 5) + " <span style=\"font-size:.8em;font-weight:700;color:#8A4B00\">" + (normalYear - 5) + "년</span>";
+    $("#pn-defer").innerHTML = ageLabel(A + 5) + " <span style=\"font-size:.8em;font-weight:700;color:#1A4E8A\">" + (normalYear + 5) + "년</span>";
+
+    // 조기 5~1년, 정상, 연기 1~5년
+    var rows = [];
+    for (var n = 5; n >= 1; n--) {
+      rows.push(buildRow("early", n, A, birth, base));
+    }
+    rows.push({ kind: "normal", n: 0, rate: 1, age: A, year: normalYear, amount: base, diff: 0, be: null, label: "정상 수령" });
+    for (var k = 1; k <= 5; k++) {
+      rows.push(buildRow("defer", k, A, birth, base));
+    }
+
+    $("#pn-list").innerHTML = rows.map(renderRow).join("");
+
+    // 만 85세까지 누적이 가장 많은 선택
+    var age85 = 85, best = null;
+    rows.forEach(function (r) {
+      var yrs = age85 - r.age;
+      if (yrs <= 0) return;
+      var total = r.amount * 12 * yrs;
+      if (!best || total > best.total) best = { row: r, total: total, yrs: yrs };
+    });
+
+    var ins = [];
+    if (best) {
+      var bn = best.row.kind === "normal" ? "정상 수령" : (best.row.kind === "early" ? "조기 " + best.row.n + "년" : "연기 " + best.row.n + "년");
+      var normalTotal = base * 12 * (age85 - A);
+      ins.push("만 85세까지 받는다고 가정하면 <b>" + bn + "(" + ageLabel(best.row.age) + "부터)</b>의 누적 수령액이 약 <b>" + won(best.total) + "</b>(" + manText(best.total) + ")으로 가장 많습니다.");
+      if (best.row.kind !== "normal") {
+        ins.push("정상 수령(만 " + A + "세부터)은 약 " + won(normalTotal) + "으로, 차이는 약 " + won(Math.abs(best.total - normalTotal)) + "입니다.");
+      }
+      ins.push("건강 상태와 다른 소득이 가장 중요합니다. 병원비·생활비가 급하면 조기, 계속 일할 수 있고 오래 사신다면 연기가 유리합니다.");
+    }
+    $("#pn-insight").innerHTML = ins.map(function (s) { return "<p style=\"margin:0 0 .4rem\">" + s + "</p>"; }).join("");
+
+    // 안내 (이미 나이가 지난 경우 등)
+    var thisYear = new Date().getFullYear();
+    var notes = [];
+    if (normalYear < thisYear) {
+      notes.push("정상 수령 나이(만 " + A + "세, " + normalYear + "년)가 이미 지났습니다. 지금 받고 계시다면 실제 금액은 가입기간·소득활동에 따라 달라지며, 이 표는 <b>미리 계산했을 때의 값</b>입니다.");
+    }
+    // 이미 지나간 조기 수령 시기 표시
+    var passed = [];
+    for (var q = 5; q >= 1; q--) {
+      if (birth + (A - q) < thisYear) passed.push(q);
+    }
+    if (passed.length && passed.length < 5) {
+      notes.push("조기 " + passed[passed.length - 1] + "~5년(만 " + (A - 5) + "~" + (A - passed[passed.length - 1]) + "세)은 이미 지난 시기입니다. 지금 청구하시면 <b>청구하는 달의 나이</b>에 해당하는 지급률이 적용됩니다.");
+    }
+    if (A - 5 < 55) {
+      notes.push("조기 수령은 법상 만 55세 이전에는 청구할 수 없습니다.");
+    }
+    notes.push("지급은 해당 나이가 된 <b>생일 다음 달</b>부터 시작됩니다. 부양가족연금액은 감액·증액 대상이 아니므로 위 금액에서 빠져 있습니다.");
+    if (notes.length) {
+      $("#pn-notice").hidden = false;
+      $("#pn-notice").innerHTML = notes.map(function (n) { return "<p>" + n + "</p>"; }).join("");
+    } else {
+      $("#pn-notice").hidden = true;
+    }
+
+    pnDone = true;
+    pnResult.hidden = false;
+    if (!quiet) pnResult.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function buildRow(kind, n, A, birth, base) {
+    var rate, age, be;
+    if (kind === "early") {
+      rate = 1 - 0.06 * n;             // 연 6% 감액
+      age = A - n;
+      // 정상 수령과 누적액이 같아지는 나이: A + (1 - 0.06n) / 0.06
+      be = A + (1 - 0.06 * n) / 0.06;
+    } else {
+      rate = 1 + 0.072 * n;            // 연 7.2% 증액
+      age = A + n;
+      // A + n(1 + 0.072n) / (0.072n) = A + (1 + 0.072n)/0.072
+      be = A + (1 + 0.072 * n) / 0.072;
+    }
+    var amount = Math.round(base * rate + 1e-6);
+    return {
+      kind: kind, n: n, rate: rate, age: age, year: birth + age,
+      amount: amount, diff: amount - base, be: be
+    };
+  }
+
+  function renderRow(r) {
+    var tag, cls, ageTxt;
+    if (r.kind === "normal") {
+      tag = "정상 수령"; cls = "normal"; ageTxt = ageLabel(r.age) + " · " + r.year + "년";
+    } else if (r.kind === "early") {
+      tag = "조기 " + r.n + "년"; cls = "early";
+      ageTxt = ageLabel(r.age) + "부터 · " + r.year + "년";
+    } else {
+      tag = "연기 " + r.n + "년"; cls = "defer";
+      ageTxt = ageLabel(r.age) + "부터 · " + r.year + "년";
+    }
+
+    var pct = Math.round(r.rate * 1000) / 10;
+    var diffHtml;
+    if (r.diff === 0) {
+      diffHtml = "<span>정상 수령 금액</span><span class=\"rate\">지급률 100%</span>";
+    } else if (r.diff < 0) {
+      diffHtml = "<span class=\"minus\">정상보다 <b>" + won(-r.diff) + " 적음</b></span><span class=\"rate\">지급률 " + pct + "% (연 6%씩 감액)</span>";
+    } else {
+      diffHtml = "<span class=\"plus\">정상보다 <b>" + won(r.diff) + " 많음</b></span><span class=\"rate\">지급률 " + pct + "% (연 7.2%씩 증액)</span>";
+    }
+
+    var beHtml = "";
+    if (r.be) {
+      var beAge = Math.round(r.be * 10) / 10;
+      beHtml = "<div class=\"pen-be\">손익분기 <b>" + ageLabel(beAge) + "</b> · 이 나이 전까지는 이 선택이 총액에서 유리</div>";
+    } else {
+      beHtml = "<div class=\"pen-be\">기준이 되는 <b>정상 수령</b> 금액입니다</div>";
+    }
+
+    return "<div class=\"pen " + cls + "\">" +
+      "<div class=\"pen-top\"><span class=\"pen-tag\">" + tag + "</span><span class=\"pen-age\">" + ageTxt + "</span></div>" +
+      "<div class=\"pen-amt\">" + fmt(r.amount) + "<small>원 / 월</small></div>" +
+      "<div class=\"pen-diff\">" + diffHtml + "</div>" +
+      beHtml +
+      "</div>";
+  }
+
+  $$(".chips[data-birth] .chip").forEach(function (c) {
+    c.addEventListener("click", function () {
+      $("#pn-birth").value = c.getAttribute("data-b");
+      livePension();
+    });
+  });
+  $$(".chips[data-monthly] .chip").forEach(function (c) {
+    c.addEventListener("click", function () {
+      $("#pn-monthly").value = c.getAttribute("data-m");
+      livePension();
+    });
+  });
+
+  $("#pn-reset").addEventListener("click", function () {
+    $("#pn-birth").value = "";
+    $("#pn-monthly").value = "";
+    pnResult.hidden = true;
+    pnDone = false;
+    clearPnErr();
+    $("#pn-birth").focus();
+  });
+})();
+</script>
+</body>
+</html>

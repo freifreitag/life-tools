@@ -1,0 +1,14 @@
+# 마리의 오늘 생활 계산기 — robots.txt
+
+User-agent: *
+Allow: /
+
+# Google AdSense 광고 크롤러 (광고 게재를 위해 필요)
+User-agent: Mediapartners-Google
+Allow: /
+
+# Google 광고봇
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://freifreitag.github.io/life-tools/sitemap.xml

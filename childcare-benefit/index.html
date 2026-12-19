@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>부모급여·어린이집 보육료 차액 계산기 | 2026·2027 만 0세·1세 현금 얼마</title>
+<meta name="description" content="2026년·2027년 기준 부모급여(만 0세 100만원·만 1세 50만원)와 어린이집 보육료(0세반 58만 4천원·1세반 51만 5천원)를 빼고 실제 통장에 들어오는 현금 차액을 바로 계산합니다. 보육료 전환 신청일 15일 기준 주의사항과 어린이집 입소 우선순위 배점까지 한 번에 확인하세요.">
+<meta name="keywords" content="부모급여 차액 계산기, 부모급여 어린이집, 어린이집 보육료 차액, 2026 부모급여, 2027 부모급여, 만0세 부모급여 100만원, 만1세 부모급여 50만원, 보육료 전환 신청, 15일 기준, 어린이집 입소 우선순위, 입소 대기 배점, 양육수당 24개월">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="마리의 오늘">
+<meta name="theme-color" content="#FBF7F2">
+<link rel="canonical" href="https://freifreitag.github.io/life-tools/childcare-benefit/">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="마리의 오늘 육아 계산기">
+<meta property="og:title" content="부모급여·어린이집 보육료 차액 계산기 | 2026·2027">
+<meta property="og:description" content="어린이집 보내면 통장에 얼마가 남을까요? 부모급여에서 보육료를 뺀 현금 차액, 15일 신청 기준, 입소 우선순위 점수까지 한 번에 계산해요.">
+<meta property="og:url" content="https://freifreitag.github.io/life-tools/childcare-benefit/">
+<!-- og:image: 1200x630 이미지를 올린 뒤 아래 주석을 풀어 주세요
+<meta property="og:image" content="https://freifreitag.github.io/life-tools/childcare-benefit/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+-->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="부모급여·어린이집 보육료 차액 계산기 | 2026·2027">
+<meta name="twitter:description" content="부모급여 100만원에서 보육료 58만 4천원을 뺀 현금 차액과 15일 신청 기준을 바로 확인하세요.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+
+<style>
+  :root{
+    --ivory:#FBF7F2;
+    --card:#FFFFFF;
+    --ink:#2E2A28;
+    --ink-soft:#4A423D;
+    --muted:#8A807A;
+    --coral:#E2705A;
+    --coral-deep:#C8553F;
+    --coral-soft:#FDEDE8;
+    --teal:#2C8B7A;
+    --teal-deep:#22695B;
+    --teal-soft:#E6F4F0;
+    --amber:#A9761D;
+    --amber-soft:#FFF6E4;
+    --blue:#3C6BA8;
+    --blue-soft:#EAF1FB;
+    --violet:#7B4C8F;
+    --violet-soft:#F6EEF9;
+    --red:#C0392B;
+    --red-soft:#FDECEA;
+    --line:#EEE4DA;
+    --line-strong:#E3D5C8;
+    --shadow:0 8px 24px rgba(78,58,44,.07), 0 2px 6px rgba(78,58,44,.04);
+    --radius:20px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Segoe UI',Roboto,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
+  }
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px 56px}
+  h1,h2,h3{line-height:1.35;margin:0}
+  p{margin:0}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* header */
+  .site-head{padding:22px 0 14px;text-align:center}
+  .brand{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:12px;font-weight:700;letter-spacing:.04em;
+    color:var(--coral-deep);background:var(--coral-soft);
+    padding:5px 11px;border-radius:999px;
+  }
+  h1{font-size:25px;font-weight:900;letter-spacing:-.02em;margin-top:12px}
+  h1 .accent{color:var(--coral)}
+  .lead{margin-top:8px;font-size:14px;color:var(--muted)}
+
+  /* ad slot */
+  .ad-slot{
+    position:relative;margin:16px 0;padding:14px;
+    border:1px dashed var(--line-strong);border-radius:14px;
+    background:rgba(255,255,255,.5);text-align:center;
+  }
+  .ad-tag{
+    position:absolute;top:6px;left:8px;font-size:9px;font-weight:700;
+    letter-spacing:.12em;color:#B9AAA0;
+  }
+  .ad-inner{min-height:64px;display:flex;align-items:center;justify-content:center;
+    font-size:11px;color:#B9AAA0;letter-spacing:.02em}
+
+  /* card */
+  .card{
+    background:var(--card);border-radius:var(--radius);
+    padding:18px 16px;margin:14px 0;box-shadow:var(--shadow);
+    border:1px solid rgba(238,228,218,.8);
+  }
+  .step{display:flex;align-items:baseline;gap:8px;margin-bottom:12px}
+  .step .num{
+    flex:0 0 auto;width:21px;height:21px;border-radius:50%;
+    background:var(--coral);color:#fff;font-size:11px;font-weight:800;
+    display:inline-flex;align-items:center;justify-content:center;
+    transform:translateY(1px);
+  }
+  .step .t{font-size:15.5px;font-weight:800;letter-spacing:-.01em}
+  .step .sub{margin-left:auto;font-size:11.5px;color:var(--muted);font-weight:500}
+
+  /* segmented */
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+  .seg button{
+    appearance:none;border:1.5px solid var(--line);
+    background:#fff;border-radius:14px;padding:11px 4px;
+    font-family:inherit;font-size:13px;font-weight:700;color:var(--ink-soft);
+    line-height:1.3;cursor:pointer;transition:.15s;
+  }
+  .seg button small{display:block;font-size:10.5px;font-weight:500;color:var(--muted);margin-top:2px}
+  .seg button[aria-pressed="true"]{
+    border-color:var(--coral);background:var(--coral-soft);color:var(--coral-deep);
+  }
+  .seg button[aria-pressed="true"] small{color:var(--coral-deep);opacity:.8}
+
+  /* care type list */
+  .care{display:grid;gap:8px}
+  .care label{position:relative;display:block;cursor:pointer}
+  .care input{position:absolute;opacity:0;width:1px;height:1px}
+  .care .box{
+    display:flex;align-items:center;gap:11px;
+    border:1.5px solid var(--line);border-radius:15px;padding:11px 12px;background:#fff;transition:.15s;
+  }
+  .care .ico{flex:0 0 auto;width:36px;height:36px;border-radius:11px;background:#F8F2EB;
+    display:flex;align-items:center;justify-content:center;font-size:18px}
+  .care .txt{flex:1;min-width:0}
+  .care .nm{display:block;font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+  .care .ds{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+  .care input:checked + .box{border-color:var(--coral);background:var(--coral-soft)}
+  .care input:checked + .box .nm{color:var(--coral-deep)}
+  .care input:checked + .box .ico{background:#fff}
+  .care input:focus-visible + .box{outline:2px solid var(--teal);outline-offset:2px}
+
+  /* fields */
+  .field{margin-top:14px}
+  .field > .lbl{display:block;font-size:12.5px;font-weight:800;color:var(--ink-soft);margin-bottom:7px}
+  .field > .lbl span{font-weight:500;color:var(--muted);font-size:11px;margin-left:4px}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  input[type="month"],input[type="date"],select{
+    width:100%;height:48px;border:1.5px solid var(--line-strong);border-radius:13px;background:#fff;
+    font-family:inherit;font-size:14px;font-weight:700;color:var(--ink);padding:0 10px;
+    -webkit-appearance:none;appearance:none;
+  }
+  input[type="month"]:focus,input[type="date"]:focus,select:focus{
+    outline:none;border-color:var(--coral);box-shadow:0 0 0 3px rgba(226,112,90,.12);
+  }
+  select{background-image:url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%238A807A' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 12px center;padding-right:30px}
+  .hidden{display:none!important}
+  .field-hint{margin-top:7px;font-size:11px;color:var(--muted);line-height:1.5}
+
+  /* pills (기준 연도) */
+  .pills{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+  .pills button{
+    appearance:none;border:1.5px solid var(--line);background:#fff;border-radius:13px;
+    padding:9px 6px;font-family:inherit;font-size:12.5px;font-weight:800;color:var(--ink-soft);
+    line-height:1.3;cursor:pointer;transition:.15s;
+  }
+  .pills button small{display:block;font-size:10px;font-weight:500;color:var(--muted);margin-top:1px}
+  .pills button[aria-pressed="true"]{border-color:var(--teal);background:var(--teal-soft);color:var(--teal-deep)}
+  .pills button[aria-pressed="true"] small{color:var(--teal-deep);opacity:.85}
+
+  /* checkbox list */
+  .chk-group{border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#fff}
+  .chk-head{background:#F8F2EB;padding:8px 12px;font-size:11.5px;font-weight:800;color:#6E6055;
+    display:flex;align-items:center;justify-content:space-between}
+  .chk-head span{font-weight:600;font-size:10.5px;color:#8A7A6C}
+  .chk{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;border-top:1px solid #F6F0EA;cursor:pointer}
+  .chk:first-of-type{border-top:none}
+  .chk input{position:absolute;opacity:0;width:1px;height:1px}
+  .chk .tick{
+    flex:0 0 auto;width:19px;height:19px;margin-top:1px;border-radius:6px;
+    border:1.5px solid var(--line-strong);background:#fff;position:relative;transition:.15s;
+  }
+  .chk .tick::after{
+    content:"";position:absolute;left:5px;top:2px;width:5px;height:9px;
+    border-right:2px solid #fff;border-bottom:2px solid #fff;
+    transform:rotate(40deg) scale(.6);opacity:0;transition:.15s;
+  }
+  .chk input:checked + .tick{background:var(--teal);border-color:var(--teal)}
+  .chk input:checked + .tick::after{opacity:1;transform:rotate(40deg) scale(1)}
+  .chk input:focus-visible + .tick{outline:2px solid var(--coral);outline-offset:2px}
+  .chk .t{font-size:12.5px;font-weight:700;color:var(--ink);line-height:1.45}
+  .chk .t small{display:block;font-size:10.5px;font-weight:500;color:var(--muted);margin-top:1px}
+  .chk .pt{margin-left:auto;flex:0 0 auto;font-size:10.5px;font-weight:800;color:var(--muted);
+    background:#F8F2EB;border-radius:6px;padding:1px 6px;margin-top:1px}
+  
+  /* result */
+  #result{margin:14px 0}
+  .res-hero{
+    background:linear-gradient(160deg,#2C8B7A 0%,#24705F 100%);
+    color:#fff;border-radius:var(--radius);padding:20px 18px 18px;
+    box-shadow:0 10px 26px rgba(36,112,95,.18);
+  }
+  .res-hero.zero{background:linear-gradient(160deg,#6E6257 0%,#574D45 100%);box-shadow:0 10px 26px rgba(87,77,69,.18)}
+  .res-hero .rl{font-size:12px;font-weight:700;letter-spacing:.02em;opacity:.85}
+  .res-hero .dose{
+    font-size:40px;font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-top:4px;
+    font-variant-numeric:tabular-nums;
+  }
+  .res-hero .dose .unit{font-size:19px;font-weight:800;margin-left:3px;opacity:.9}
+  .res-hero .mg{margin-top:6px;font-size:13.5px;font-weight:600;opacity:.92}
+  .res-hero .formula{
+    margin-top:12px;padding-top:11px;border-top:1px solid rgba(255,255,255,.22);
+    font-size:11.5px;opacity:.85;font-variant-numeric:tabular-nums;
+  }
+  .res-hero .res-tip{
+    margin-top:10px;font-size:12px;font-weight:600;line-height:1.45;
+    background:rgba(255,255,255,.16);border-radius:11px;padding:8px 11px;
+  }
+  .res-hero .res-tip b{font-weight:900}
+  .res-hero .prodname{font-size:11.5px;font-weight:700;opacity:.9;margin-bottom:2px}
+  .res-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+  .res-item{
+    background:#fff;border:1px solid rgba(238,228,218,.9);border-radius:16px;padding:12px;
+    box-shadow:var(--shadow);
+  }
+  .res-item .k{display:block;font-size:11px;font-weight:700;color:var(--muted)}
+  .res-item .v{display:block;font-size:20px;font-weight:900;letter-spacing:-.02em;margin-top:3px;
+    font-variant-numeric:tabular-nums;color:var(--ink)}
+  .res-item .v .sm{font-size:12px;font-weight:700;color:var(--muted);margin-left:2px}
+  .res-item .s{display:block;font-size:10.5px;color:var(--muted);margin-top:3px;line-height:1.45}
+  .res-item.teal .v{color:var(--teal)}
+  .res-item.coral .v{color:var(--coral-deep)}
+  .res-item.muted .v{color:#9A8E85;font-size:15px;line-height:1.35}
+
+  .banner{
+    display:flex;gap:9px;border-radius:14px;padding:12px 13px;margin-top:10px;
+    font-size:12.5px;line-height:1.55;
+  }
+  .banner .bi{flex:0 0 auto;font-size:14px;line-height:1.5}
+  .banner b{font-weight:800}
+  .banner.info{background:var(--teal-soft);color:#22695B}
+  .banner.warn{background:var(--amber-soft);color:#7C5510}
+  .banner.danger{background:var(--red-soft);color:#8E2B1F}
+  .banner.plain{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+  .banner .bt{display:block;font-weight:800;margin-bottom:2px}
+
+  /* flow card */
+  .flow{background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+    box-shadow:var(--shadow);padding:16px;margin-top:10px}
+  .flow-head{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+  .flow-head .em{font-size:17px;line-height:1}
+  .flow-head h3{font-size:14.5px;font-weight:900;letter-spacing:-.01em}
+  .flow-sub{font-size:11.5px;color:var(--muted);margin-bottom:12px}
+  .tl{position:relative;padding-left:22px}
+  .tl::before{content:"";position:absolute;left:6px;top:5px;bottom:6px;width:2px;background:var(--line)}
+  .tl-item{position:relative;padding-bottom:13px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item::before{
+    content:"";position:absolute;left:-21px;top:4px;width:12px;height:12px;border-radius:50%;
+    background:#fff;border:3px solid var(--line-strong);
+  }
+  .tl-item.ok::before{border-color:var(--teal)}
+  .tl-item.warn::before{border-color:var(--coral)}
+  .tl-item .when{display:block;font-size:11px;font-weight:800;color:var(--coral-deep);letter-spacing:.01em}
+  .tl-item.ok .when{color:var(--teal-deep)}
+  .tl-item .what{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:2px;line-height:1.55}
+  .tl-item .what b{color:var(--ink)}
+
+  /* rank result */
+  .rank-card{background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+    box-shadow:var(--shadow);padding:16px;margin-top:10px}
+  .rank-top{display:flex;align-items:center;gap:12px}
+  .rank-badge{
+    flex:0 0 auto;min-width:78px;text-align:center;border-radius:14px;padding:9px 10px;
+    background:var(--teal-soft);color:var(--teal-deep);
+  }
+  .rank-badge .n{display:block;font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+  .rank-badge .l{display:block;font-size:10px;font-weight:700;opacity:.85;margin-top:1px}
+  .rank-badge.low{background:#F4EDE6;color:#7C6B5D}
+  .rank-badge.zero{background:#F4EDE6;color:#7C6B5D}
+  .rank-num{flex:1;min-width:0}
+  .rank-num .big{display:block;font-size:26px;font-weight:900;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.2}
+  .rank-num .big span{font-size:13px;font-weight:800;color:var(--muted);margin-left:2px}
+  .rank-num .d{display:block;font-size:11.5px;color:var(--muted);margin-top:2px;line-height:1.5}
+  .rank-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+  .tag{font-size:10.5px;font-weight:700;border-radius:8px;padding:3px 7px;background:#F4EDE6;color:#7C6B5D}
+  .tag.p{background:var(--teal-soft);color:var(--teal-deep)}
+  .tag.s{background:var(--blue-soft);color:var(--blue)}
+
+  /* section titles */
+  .sec-title{display:flex;align-items:center;gap:8px;margin:26px 0 10px}
+  .sec-title h2{font-size:17.5px;font-weight:900;letter-spacing:-.02em}
+  .sec-title .bar{width:4px;height:16px;border-radius:2px;background:var(--coral)}
+
+  /* static table */
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px;border:1px solid var(--line);background:#fff}
+  table{border-collapse:collapse;width:100%;font-size:12px;min-width:100%}
+  table.compact{font-size:11px}
+  table.compact thead th{padding:9px 4px;font-size:10.5px}
+  table.compact tbody td{padding:9px 4px}
+  table.compact tbody td b{font-size:11.5px;white-space:normal}
+  table.compact tbody td:first-child{font-size:11px;line-height:1.3}
+  table.compact tbody td span{font-size:9.5px}
+  thead th{
+    background:#F7F1EA;color:#6E6055;font-weight:800;font-size:11px;
+    padding:10px 6px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap;
+  }
+  thead th:first-child{position:sticky;left:0;background:#F7F1EA;z-index:1}
+  tbody td{
+    padding:9px 6px;text-align:center;border-bottom:1px solid #F6F0EA;vertical-align:middle;
+  }
+  tbody tr:last-child td{border-bottom:none}
+  tbody td:first-child{font-weight:800;color:var(--ink);background:#fff;position:sticky;left:0}
+  tbody td b{display:block;font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+  tbody td span{display:block;font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:1px}
+  .tbl-note{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.55}
+
+  /* qna */
+  .qna{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden}
+  .qna details{border-bottom:1px solid #F4EDE6}
+  .qna details:last-child{border-bottom:none}
+  .qna summary{
+    list-style:none;cursor:pointer;padding:15px 40px 15px 16px;position:relative;
+    font-size:13.5px;font-weight:700;line-height:1.5;color:var(--ink);
+  }
+  .qna summary::-webkit-details-marker{display:none}
+  .qna summary::after{
+    content:"";position:absolute;right:18px;top:50%;width:8px;height:8px;
+    border-right:2px solid var(--coral);border-bottom:2px solid var(--coral);
+    transform:translateY(-70%) rotate(45deg);transition:.2s;
+  }
+  .qna details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+  .qna .a{padding:0 16px 16px;font-size:12.5px;color:var(--ink-soft);line-height:1.65}
+  .qna .a b{color:var(--coral-deep)}
+
+  /* affiliate */
+  .aff-card{
+    background:#fff;border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);border:1px solid var(--line);
+  }
+  .aff-head{font-size:14.5px;font-weight:900;letter-spacing:-.01em}
+  .aff-head span{font-size:12px;font-weight:500;color:var(--muted);display:block;margin-top:2px;letter-spacing:0}
+  .aff-list{display:grid;gap:8px;margin-top:12px}
+  .aff{
+    display:flex;align-items:center;gap:11px;padding:11px;border-radius:14px;
+    background:#FBF7F2;border:1px solid var(--line);color:inherit;
+  }
+  .aff:hover{text-decoration:none;border-color:var(--coral);background:var(--coral-soft)}
+  .aff .emo{flex:0 0 auto;width:38px;height:38px;border-radius:12px;background:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:19px}
+  .aff .txt{flex:1;min-width:0}
+  .aff .nm{display:block;font-size:13px;font-weight:800;color:var(--ink)}
+  .aff .ds{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+  .aff .go{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--coral-deep);white-space:nowrap}
+  .disclosure{font-size:10.5px;color:var(--muted);margin-top:10px;line-height:1.5}
+
+  /* disclaimer */
+  .notice{
+    margin-top:22px;padding:16px;border-radius:16px;background:#F4EDE6;
+    font-size:11.5px;color:#6E6055;line-height:1.65;
+  }
+  .notice b{color:#4A3E33}
+  .notice ul{margin:8px 0 0;padding-left:16px}
+  .notice li{margin:3px 0}
+  .foot{text-align:center;font-size:11px;color:#B0A49A;margin-top:24px;line-height:1.7}
+
+  @media (max-width:359px){
+    h1{font-size:22px}
+    .res-hero .dose{font-size:33px}
+    .rank-num .big{font-size:22px}
+    thead th{padding:9px 3px;font-size:10.5px}
+    tbody td{padding:8px 3px}
+    tbody td b{font-size:12px}
+    table.compact tbody td b{font-size:11px}
+    .row2{grid-template-columns:1fr}
+  }
+  @media (min-width:600px){
+    .wrap{max-width:600px}
+    h1{font-size:29px}
+    .res-hero .dose{font-size:46px}
+    .res-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  /* 포털 하단 내비게이션: 좁은 화면에서 구분선 대신 간격으로 나눔 */
+  @media (max-width:480px){
+    nav[aria-label="포털 정보"]{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .9rem}
+    nav[aria-label="포털 정보"] span[aria-hidden="true"]{display:none}
+  }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebApplication",
+      "name":"부모급여·어린이집 보육료 차액 계산기",
+      "url":"https://freifreitag.github.io/life-tools/childcare-benefit/",
+      "applicationCategory":"FinanceApplication",
+      "operatingSystem":"All",
+      "browserRequirements":"JavaScript",
+      "inLanguage":"ko",
+      "isAccessibleForFree":true,
+      "offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},
+      "description":"2026년·2027년 기준 부모급여(만 0세 월 100만원, 만 1세 월 50만원)와 어린이집 보육료(만 0세반 584,000원, 만 1세반 515,000원)를 비교해 어린이집 이용 시 실제 통장에 들어오는 현금 차액을 계산하고, 보육료 전환 신청일 15일 기준 주의사항과 어린이집 입소 우선순위 배점을 함께 보여 줍니다.",
+      "featureList":["부모급여·보육료 차액 계산","월 총 지원금과 현금 입금액 구분","보육료 전환 신청일 15일 기준 안내","어린이집 입소 우선순위 배점 계산","양육수당 전환 금액 안내"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"2026년 부모급여는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"2026년 부모급여는 만 0세(0~11개월) 월 100만원, 만 1세(12~23개월) 월 50만원으로 2025년과 같습니다. 소득·재산 기준 없이 만 2세 미만 모든 아동이 대상이고, 아이가 태어난 날부터 60일 안에 신청하면 태어난 달부터 소급 지원됩니다."}},
+        {"@type":"Question","name":"어린이집에 보내면 부모급여가 없어지나요?","acceptedAnswer":{"@type":"Answer","text":"없어지는 것이 아니라 보육료 바우처로 바뀝니다. 부모급여 금액이 보육료보다 크면 그 차액이 현금으로 지급됩니다. 2026년 기준 만 0세가 0세반에 다니면 보육료 584,000원을 빼고 416,000원이 현금으로 들어오고, 만 1세는 보육료(1세반 515,000원)가 부모급여 50만원보다 커서 현금 차액이 없습니다."}},
+        {"@type":"Question","name":"보육료 전환 신청은 15일 기준이 왜 중요한가요?","acceptedAnswer":{"@type":"Answer","text":"부모급여(현금)를 받다가 부모급여(보육료)로 바꾸는 신청일이 그 달 15일까지면 신청일부터 보육료가 지원되고 그달 정액 부모급여(현금)는 지급되지 않습니다. 16일 이후에 신청하면 그달 부모급여(현금)는 전액 지급되고 보육료는 다음 달 1일부터 시작됩니다. 다만 16일 이후 신청으로 어린이집을 다닌 기간의 보육료는 부모가 부담해야 할 수 있습니다."}},
+        {"@type":"Question","name":"부모급여 차액은 언제 들어오나요?","acceptedAnswer":{"@type":"Answer","text":"가정양육 부모급여는 매월 25일(토·일·공휴일이면 그 전날)에 들어오고, 어린이집 이용 아동의 부모급여 차액은 다음 달 20일까지 지급됩니다. 차액은 다음 달 6일 시점의 어린이집 반 편성 정보를 기준으로 계산합니다."}},
+        {"@type":"Question","name":"0세인데 1세반으로 상위반 편성되면 차액이 달라지나요?","acceptedAnswer":{"@type":"Answer","text":"달라집니다. 2026년 기준 만 0세가 0세반이면 차액이 416,000원이지만, 1세반(515,000원)에 편성되면 차액이 485,000원이 됩니다. 늘어난 69,000원은 국민행복카드로 그달 보육료를 결제해야 다음 달에 지급됩니다."}},
+        {"@type":"Question","name":"어린이집 입소 대기 점수는 어떻게 매기나요?","acceptedAnswer":{"@type":"Answer","text":"영유아보육법 시행규칙 별표 8의3은 우선 제공 대상 항목마다 100점을 주고 합산해 고득점자를 우선한다고 정합니다. 아이사랑 안내로는 1순위 항목당 100점, 3자녀 이상 가구 또는 맞벌이는 각 200점, 맞벌이이면서 3자녀 이상이면 700점, 2순위 항목당 50점입니다. 2순위만 있으면 점수가 높아도 1순위보다 앞설 수 없고, 동점이면 신청한 순서대로 순위가 정해집니다."}},
+        {"@type":"Question","name":"맞벌이는 어떻게 인정되나요?","acceptedAnswer":{"@type":"Answer","text":"부모가 모두 취업 중인 경우를 말하며, 취업은 원칙적으로 1일 8시간 이상(점심시간 포함), 월 20일 이상 근로를 기준으로 봅니다. 단시간 근로나 주 2~3일 근무는 인정되지 않을 수 있어 재직증명서·건강보험 자격득실확인서 등 증빙을 어린이집에 제출해야 합니다."}},
+        {"@type":"Question","name":"2세가 되면 어떤 지원을 받나요?","acceptedAnswer":{"@type":"Answer","text":"부모급여는 23개월까지이고, 24개월이 되는 달부터는 가정양육 시 가정양육수당 월 10만원으로 바뀝니다. 어린이집에 다니면 2026년 기준 만 2세반 보육료 426,000원이 지원되고 현금은 나오지 않습니다."}},
+        {"@type":"Question","name":"2027년에는 부모급여가 오르나요?","acceptedAnswer":{"@type":"Answer","text":"2027년 예산에 부모급여 단가 인상은 없어 만 0세 100만원, 만 1세 50만원이 유지됩니다. 다만 2027년 1월 1일 이후 출생아부터는 부모급여·아동수당·첫만남이용권이 아동기본수당과 아이맞이지원금으로 개편되어 2027년 7월부터 새 급여가 지급됩니다. 2026년까지 태어난 아이는 기존 부모급여를 그대로 받습니다."}},
+        {"@type":"Question","name":"2027년 어린이집 보육료는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"2027년 예산에서 0~2세 영유아보육료 지원단가가 6% 인상되는 것으로 확정됐습니다. 2026년 단가에 6%를 적용하면 0세반 619,040원, 1세반 545,900원 수준이며, 반별 최종 단가는 2027년도 보육사업안내에 고시됩니다."}},
+        {"@type":"Question","name":"부모급여는 어디서 신청하고 언제 들어오나요?","acceptedAnswer":{"@type":"Answer","text":"복지로·정부24 온라인이나 읍·면·동 행정복지센터에서 신청합니다. 출생신고 때 원스톱으로 함께 신청할 수 있고, 태어난 날부터 60일 안에 신청하면 태어난 달부터 소급 지원됩니다. 가정양육은 매월 25일(토·일·공휴일이면 그 전날), 어린이집 이용 차액은 다음 달 20일까지 지급됩니다."}},
+        {"@type":"Question","name":"어린이집을 그만두면 부모급여는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"퇴소하면 보육료에서 부모급여(현금)로 다시 변경 신청해야 합니다. 신청일이 그 달 15일까지면 그달 부모급여(현금)를 전액 받고, 16일 이후면 그달은 퇴소일까지 보육료로 지원되고 현금은 다음 달 1일부터 나옵니다. 퇴소는 희망일 7일 전까지 어린이집에 퇴소신청서를 내야 입퇴소한 달 보육료가 정산됩니다."}}
+      ]
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"마리의 오늘 육아 계산기","item":"https://freifreitag.github.io/life-tools/"},
+        {"@type":"ListItem","position":2,"name":"부모급여·보육료 차액 계산기","item":"https://freifreitag.github.io/life-tools/childcare-benefit/"}
+      ]
+    }
+  ]
+}
+</script>
+<!-- GA4-EVENTS v1 -->
+<!-- ================================================================
+     Google Analytics 4 (GA4) 공통 스니펫 — 페이지마다 같은 블록이 들어 있습니다
+     ▶ 사용법: 아래 두 곳의 G-XXXXXXXXXX 를 실제 측정 ID로 바꿔 주세요.
+              (Google Analytics > 관리 > 데이터 스트림 > 웹 > 측정 ID)
+              ① gtag.js 주소의 ?id= 값
+              ② gtag('config', ...) 의 첫 번째 인자
+     ▶ 커스텀 이벤트
+        tool_open       페이지를 연 순간 1회 (body 태그의 data-tool="슬러그")
+        calculate_click 계산 실행 ([data-track-calc] 안의 클릭·변경)
+        affiliate_click 제휴·최저가 링크 클릭 (<a data-aff="링크id">)
+        preset_click    프리셋 버튼 클릭 ([data-preset])
+        tool_click      허브의 도구 카드 클릭 ([data-tool-link])
+        prompt_copy     프롬프트 복사 (pickle-ideas)
+     ▶ 확인: 주소 끝에 ?ga_debug=1 을 붙이면 콘솔에 이벤트가 찍힙니다.
+        window.widgetTrackCheck() 로도 같은 목록을 볼 수 있습니다.
+     ================================================================ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  // ▼ ② 여기의 측정 ID도 ①과 같은 값으로 바꿔 주세요
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<script>
+/* 커스텀 이벤트 트래커 (ga4-events v1) — 측정 실패가 화면 동작을 막지 않습니다 */
+(function () {
+  'use strict';
+  var DEBUG = /[?&]ga_debug=1/.test(location.search);
+  var sent = [];
+  var lastCalc = 0;
+
+  function toolName() {
+    return (document.body && document.body.getAttribute('data-tool')) || 'unknown';
+  }
+
+  function send(name, params) {
+    var payload = params || {};
+    if (!payload.tool_name) payload.tool_name = toolName();
+    payload.page_path = location.pathname;
+    try {
+      if (typeof window.gtag === 'function') window.gtag('event', name, payload);
+    } catch (err) { /* 측정 실패는 무시 */ }
+    try { sent.push({ event: name, params: payload }); } catch (err) {}
+    if (DEBUG && window.console) console.log('[GA4]', name, payload);
+  }
+
+  function closest(el, sel) {
+    while (el && el.nodeType === 1) {
+      if (el.matches && el.matches(sel)) return el;
+      el = el.parentElement;
+    }
+    return null;
+  }
+
+  function countCalc(slug, trigger) {
+    var now = Date.now();
+    if (now - lastCalc < 1200) return;   /* 같은 조작으로 여러 번 찍히지 않게 */
+    lastCalc = now;
+    send('calculate_click', { calc_tool: slug || toolName(), trigger: trigger });
+  }
+
+  window.mariTrack = {
+    event: send,
+    calc: function (slug) { countCalc(slug, 'page-script'); },
+    check: function () { return sent; }
+  };
+  window.widgetTrackCheck = window.mariTrack.check;   /* 예전 이름 호환 */
+
+  function start() {
+    send('tool_open');
+
+    document.addEventListener('click', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'click');
+
+      var preset = closest(e.target, '[data-preset]');
+      if (preset) send('preset_click', { preset: preset.getAttribute('data-preset') });
+
+      var aff = closest(e.target, 'a[data-aff]');
+      if (aff) send('affiliate_click', { link_id: aff.getAttribute('data-aff'), link_url: aff.getAttribute('href') || '' });
+
+      var toolLink = closest(e.target, '[data-tool-link]');
+      if (toolLink) send('tool_click', { target_tool: toolLink.getAttribute('data-tool-link') });
+    }, true);
+
+    document.addEventListener('change', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'change');
+    }, true);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
+})();
+</script>
+</head>
+<body data-tool="childcare-benefit">
+<!-- 포털 상단 내비게이션 (projects/web-portal 공통) -->
+<nav aria-label="포털" style="background:#FFFFFF;border-bottom:1px solid #E9E1D7;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;"><div style="max-width:1020px;margin:0 auto;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:46px;"><a href="../" style="display:inline-flex;align-items:center;gap:7px;padding:10px 2px;color:#0F2C52;font-size:13.5px;font-weight:700;text-decoration:none;letter-spacing:-.01em;line-height:1.3;"><span aria-hidden="true" style="font-size:15px;">&#8592;</span> 생활 계산기 홈</a><span style="color:#9A918A;font-size:12px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;">무료 계산기 5종</span></div></nav>
+<div class="wrap">
+
+  <header class="site-head">
+    <span class="brand">🍼 마리의 오늘 · 육아 계산기</span>
+    <h1>부모급여 <span class="accent">보육료 차액</span><br>얼마가 통장에 남을까?</h1>
+    <p class="lead">어린이집 보내도 현금이 얼마 들어오는지 바로 나와요</p>
+  </header>
+
+  <noscript>
+    <div class="notice" style="margin-top:0">
+      이 계산기는 자바스크립트로 동작해요. 스크립트를 켜면 월령과 양육 형태를 고르는 즉시
+      현금 차액과 입소 우선순위 점수가 나오고, 아래 <b>‘부모급여·보육료 차액 표’</b>에서도 같은 값을 확인할 수 있어요.
+    </div>
+  </noscript>
+
+  <!-- ================================================================
+       Google AdSense Slot — 상단
+       사용법: 아래 .ad-inner 안의 placeholder 문구를 지우고 애드센스 광고 코드
+       (<ins class="adsbygoogle" …></ins><script>…</script>)를 붙여 넣으세요.
+       광고 코드가 들어가면 "광고 영역" 안내 문구는 지워 주세요.
+       ================================================================ -->
+  <div class="ad-slot" aria-hidden="true">
+    <span class="ad-tag">AD</span>
+    <div class="ad-inner" data-ad-placeholder>광고 영역 · Google AdSense</div>
+  </div>
+
+  <!-- 입력 -->
+  <form class="card" id="calc" data-track-calc="childcare-benefit" autocomplete="off" onsubmit="return false">
+    <div class="step">
+      <span class="num">1</span>
+      <span class="t">아이 월령</span>
+      <span class="sub">금액이 달라져요</span>
+    </div>
+    <div class="seg" id="ageSeg" role="group" aria-label="아이 월령 선택">
+      <button type="button" data-age="0" aria-pressed="false">만 0세<br><small>0~11개월</small></button>
+      <button type="button" data-age="1" aria-pressed="true">만 1세<br><small>12~23개월</small></button>
+      <button type="button" data-age="2" aria-pressed="false">만 2세 이상<br><small>24개월~</small></button>
+    </div>
+
+    <div class="field">
+      <label class="lbl" for="birth">출생년월 <span>선택 · 넣으면 월령이 자동으로 맞춰져요</span></label>
+      <input id="birth" type="month" min="2023-01" max="2027-12" aria-label="아이 출생년월">
+      <p class="field-hint" id="birthHint" style="display:none"></p>
+    </div>
+
+    <div class="step" style="margin-top:20px">
+      <span class="num">2</span>
+      <span class="t">양육 형태</span>
+      <span class="sub">한 가지만 선택</span>
+    </div>
+    <div class="care" id="careGroup">
+      <label>
+        <input type="radio" name="care" value="home">
+        <span class="box">
+          <span class="ico">🏠</span>
+          <span class="txt">
+            <span class="nm">가정양육</span>
+            <span class="ds">부모급여 전액을 현금으로 받아요</span>
+          </span>
+        </span>
+      </label>
+      <label>
+        <input type="radio" name="care" value="daycare" checked>
+        <span class="box">
+          <span class="ico">🏫</span>
+          <span class="txt">
+            <span class="nm">어린이집 기본반 (종일반)</span>
+            <span class="ds">기본보육 09:00~17:00 · 보육료 바우처</span>
+          </span>
+        </span>
+      </label>
+      <label>
+        <input type="radio" name="care" value="extend">
+        <span class="box">
+          <span class="ico">🌙</span>
+          <span class="txt">
+            <span class="nm">어린이집 연장반</span>
+            <span class="ds">17시 이후 연장보육까지 이용</span>
+          </span>
+        </span>
+      </label>
+    </div>
+
+    <div id="daycareFields">
+      <div class="field" id="clsField">
+        <label class="lbl" for="cls">반 편성 <span>출생연도로 정해져요</span></label>
+        <select id="cls" aria-label="어린이집 반 편성">
+          <option value="0">0세반 (2025년 이후 출생)</option>
+          <option value="1" selected>1세반 (2024년생)</option>
+        </select>
+        <p class="field-hint" id="clsHint">2026년 기준 0세반은 2025년 이후 출생, 1세반은 2024년생이에요</p>
+      </div>
+      <div class="field" id="extHoursField" style="display:none">
+        <label class="lbl" for="extHours">하루 연장보육 이용 시간 <span>월 20일 이용 기준</span></label>
+        <select id="extHours" aria-label="하루 연장보육 이용 시간">
+          <option value="1">1시간 (17:00~18:00)</option>
+          <option value="2" selected>2시간 (17:00~19:00)</option>
+          <option value="2.5">2.5시간 (17:00~19:30)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="lbl" for="entryDate">어린이집 입소 예정일 <span>선택 · 15일 규칙을 계산해요</span></label>
+        <input id="entryDate" type="date" aria-label="어린이집 입소 예정일">
+        <p class="field-hint" id="entryHint"></p>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="lbl">기준 연도 <span>2027년은 확정·예정 단가</span></label>
+      <div class="pills" id="yearSeg" role="group" aria-label="기준 연도 선택">
+        <button type="button" data-year="2026" aria-pressed="true">2026년<small>확정 단가</small></button>
+        <button type="button" data-year="2027" aria-pressed="false">2027년<small>보육료 6% 인상</small></button>
+      </div>
+    </div>
+
+    <div class="step" style="margin-top:22px">
+      <span class="num">3</span>
+      <span class="t">입소 우선순위 항목</span>
+      <span class="sub">해당되는 것만 체크</span>
+    </div>
+
+    <div class="chk-group">
+      <div class="chk-head">1순위 항목 <span>항목당 100점</span></div>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="basic">
+        <span class="tick"></span>
+        <span class="t">기초생활수급자<small>생계·의료·주거·교육급여 수급 가구</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="near">
+        <span class="tick"></span>
+        <span class="t">차상위계층<small>기준 중위소득 50% 이하</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="single">
+        <span class="tick"></span>
+        <span class="t">한부모가족 지원대상자<small>한부모가족지원법 제5조 보호대상</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="disability">
+        <span class="tick"></span>
+        <span class="t">장애 정도가 심한 부모·형제자매<small>장애인복지법상 심한 장애</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="multi">
+        <span class="tick"></span>
+        <span class="t">다문화가족<small>결혼이민자·귀화자로 이루어진 가족</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="veteran">
+        <span class="tick"></span>
+        <span class="t">국가유공자<small>전몰·순직자, 상이등급 1~3급</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="defector">
+        <span class="tick"></span>
+        <span class="t">북한이탈주민<small>본인 또는 자녀</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="pregnant">
+        <span class="tick"></span>
+        <span class="t">임신부의 자녀<small>둘째 이하 임신 중 (출산예정일 증빙)</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="100" data-key="diabetes">
+        <span class="tick"></span>
+        <span class="t">제1형 당뇨·희귀난치성 질환<small>아이 또는 부모·형제자매</small></span>
+        <span class="pt">100</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="200" data-key="dual">
+        <span class="tick"></span>
+        <span class="t">맞벌이 (부모 모두 취업)<small>1일 8시간·월 20일 이상 근로 기준</small></span>
+        <span class="pt">200</span>
+      </label>
+      <div class="chk" style="align-items:center;cursor:default">
+        <span class="t" style="flex:1">자녀 수<small>2자녀 100점 · 3자녀 이상 200점</small></span>
+        <select id="childCount" aria-label="자녀 수" style="width:112px;height:38px;font-size:12px;flex:0 0 auto">
+          <option value="1">1자녀</option>
+          <option value="2">2자녀</option>
+          <option value="3">3자녀 이상</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="chk-group" style="margin-top:8px">
+      <div class="chk-head">2순위 항목 <span>항목당 50점</span></div>
+      <label class="chk">
+        <input type="checkbox" data-pts="50" data-key="single2">
+        <span class="tick"></span>
+        <span class="t">기타 한부모·조손·입양 가정<small>1순위에 해당하지 않는 경우</small></span>
+        <span class="pt">50</span>
+      </label>
+      <label class="chk">
+        <input type="checkbox" data-pts="50" data-key="sibling">
+        <span class="tick"></span>
+        <span class="t">재원 중인 형제·자매가 있음<small>입소일 기준 재원 중이어야 인정</small></span>
+        <span class="pt">50</span>
+      </label>
+    </div>
+  </form>
+
+  <!-- 결과 -->
+  <section id="result" aria-live="polite" aria-atomic="false"><!-- JS가 채웁니다 --></section>
+
+  <!-- ================================================================
+       Google AdSense Slot — 결과 하단
+       사용법: 위 슬롯과 동일하게 광고 코드로 교체하세요.
+       ================================================================ -->
+  <div class="ad-slot" aria-hidden="true">
+    <span class="ad-tag">AD</span>
+    <div class="ad-inner" data-ad-placeholder>광고 영역 · Google AdSense</div>
+  </div>
+
+  <!-- 차액 표 -->
+  <div class="sec-title"><span class="bar"></span><h2>부모급여·보육료 차액 한눈에 보기</h2></div>
+  <div class="card" style="padding:14px">
+    <div class="tbl-wrap">
+      <table class="compact">
+        <thead>
+          <tr>
+            <th>구분</th>
+            <th>부모급여<br><span style="font-weight:600">현금 기준</span></th>
+            <th>0세반<br><span style="font-weight:600">보육료</span></th>
+            <th>차액<br><span style="font-weight:600">현금</span></th>
+            <th>1세반<br><span style="font-weight:600">보육료</span></th>
+            <th>차액<br><span style="font-weight:600">현금</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026<br>만 0세</td>
+            <td><b>100만</b></td>
+            <td><b>58.4만</b></td>
+            <td><b style="color:#2C8B7A">41.6만</b></td>
+            <td><b>51.5만</b></td>
+            <td><b style="color:#2C8B7A">48.5만</b></td>
+          </tr>
+          <tr>
+            <td>2026<br>만 1세</td>
+            <td><b>50만</b></td>
+            <td><b>58.4만</b></td>
+            <td><b style="color:#8A807A">없음</b></td>
+            <td><b>51.5만</b></td>
+            <td><b style="color:#8A807A">없음</b></td>
+          </tr>
+          <tr>
+            <td>2027<br>만 0세</td>
+            <td><b>100만</b></td>
+            <td><b>61.9만</b></td>
+            <td><b style="color:#2C8B7A">38.1만</b></td>
+            <td><b>54.6만</b></td>
+            <td><b style="color:#2C8B7A">45.4만</b></td>
+          </tr>
+          <tr>
+            <td>2027<br>만 1세</td>
+            <td><b>50만</b></td>
+            <td><b>61.9만</b></td>
+            <td><b style="color:#8A807A">없음</b></td>
+            <td><b>54.6만</b></td>
+            <td><b style="color:#8A807A">없음</b></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">
+      2026년 단가는 확정값이에요(0세반 584,000원 · 1세반 515,000원 · 2세반 426,000원).<br>
+      2027년은 0~2세 보육료 <b>6% 인상</b>이 예산으로 확정되어 6%를 적용한 예상치이며, 반별 최종 단가는
+      2027년도 보육사업안내 고시로 정해져요. 부모급여는 2027년에도 0세 100만원·1세 50만원 그대로예요.<br>
+      0세가 1세반에 상위반 편성되면 차액이 6.9만원 늘지만, 그달 보육료를 국민행복카드로 결제해야 다음 달에 받을 수 있어요.
+    </p>
+  </div>
+
+  <!-- 양육수당 표 -->
+  <div class="sec-title"><span class="bar"></span><h2>24개월 이후 양육수당·보육료</h2></div>
+  <div class="card" style="padding:14px">
+    <div class="tbl-wrap">
+      <table class="compact">
+        <thead>
+          <tr>
+            <th>월령</th>
+            <th>가정양육<br><span style="font-weight:600">양육수당</span></th>
+            <th>농어촌<br><span style="font-weight:600">양육수당</span></th>
+            <th>어린이집<br><span style="font-weight:600">보육료(2026)</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>24~35개월</td><td><b>10만원</b></td><td><b>15.6만원</b></td><td><b>42.6만원</b><span>2세반</span></td></tr>
+          <tr><td>36~47개월</td><td><b>10만원</b></td><td><b>12.9만원</b></td><td><b>28만원</b><span>3~5세반</span></td></tr>
+          <tr><td>48~86개월<br>미만</td><td><b>10만원</b></td><td><b>10만원</b></td><td><b>28만원</b><span>3~5세반</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">
+      부모급여는 만 2세 생일이 오는 달의 전 달(23개월)까지이고, 24개월이 되는 달부터 가정양육수당으로 바뀌어요.
+      양육수당은 초등학교 취학년도 2월까지(최대 86개월 미만) 지급되고, 장애아동은 24~35개월 월 20만원이에요.
+      어린이집·유치원·종일제 아이돌봄과는 같은 달에 같이 받을 수 없어요.
+    </p>
+  </div>
+
+  <!-- 24개월 총액 비교 -->
+  <div class="sec-title"><span class="bar"></span><h2>24개월 총액으로 보면? 가정양육 vs 어린이집</h2></div>
+  <div class="card" style="padding:14px">
+    <div class="tbl-wrap">
+      <table class="compact">
+        <thead>
+          <tr><th>구분</th><th>0세 12개월</th><th>1세 12개월</th><th>24개월 합계</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>가정양육<br>현금</td><td><b>1,200만</b></td><td><b>600만</b></td><td><b>1,800만</b></td></tr>
+          <tr><td>어린이집<br>현금 차액</td><td><b>499만</b></td><td><b>0</b></td><td><b>499만</b></td></tr>
+          <tr><td>어린이집<br>보육료</td><td><b>701만</b></td><td><b>618만</b></td><td><b>1,319만</b></td></tr>
+          <tr><td>어린이집<br>합계</td><td><b>1,200만</b></td><td><b>618만</b></td><td><b>1,818만</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">
+      2026년 단가로 0세는 0세반, 1세는 1세반에 다니는 경우예요(연장보육료·지자체 추가지원 제외).<br>
+      24개월을 합치면 <b>총 지원액은 거의 같고(1,800만 vs 1,818만)</b>, 대신 현금이 1,800만원에서 <b>499만원</b>으로 줄고 그만큼이
+      보육료로 바뀌어요. 1세부터는 보육료가 부모급여보다 커서 현금이 아예 나오지 않기 때문이에요.
+      그래서 <b>당장 쓸 현금이 필요한지</b>, <b>보육을 맡기고 싶은지</b> 중 무엇이 급한지로 판단하면 돼요.
+    </p>
+  </div>
+
+  <!-- 신청 방법 -->
+  <div class="sec-title"><span class="bar"></span><h2>부모급여 신청·지급 한눈에</h2></div>
+  <div class="card" style="padding:14px">
+    <div class="tbl-wrap">
+      <table class="compact">
+        <thead>
+          <tr><th>구분</th><th>내용</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>신청 곳</td>
+            <td><span style="text-align:left;display:block;font-size:11.5px;line-height:1.5">복지로·정부24 온라인, 전국 읍·면·동 행정복지센터 방문 (출생신고 때 원스톱 신청 가능)</span></td>
+          </tr>
+          <tr>
+            <td>소급 기준</td>
+            <td><span style="text-align:left;display:block;font-size:11.5px;line-height:1.5">태어난 날부터 <b>60일 안</b>에 신청하면 태어난 달부터 소급. 60일이 지나면 신청한 달부터 지급</span></td>
+          </tr>
+          <tr>
+            <td>지급일</td>
+            <td><span style="text-align:left;display:block;font-size:11.5px;line-height:1.5">가정양육 <b>매월 25일</b>(토·일·공휴일이면 그 전날) · 어린이집 이용 차액은 <b>다음 달 20일까지</b></span></td>
+          </tr>
+          <tr>
+            <td>따로 신청</td>
+            <td><span style="text-align:left;display:block;font-size:11.5px;line-height:1.5">어린이집을 다니면 <b>영유아보육료</b>를, 종일제 아이돌봄을 쓰면 <b>종일제 아이돌봄</b>을 별도로 신청해야 해요</span></td>
+          </tr>
+          <tr>
+            <td>지급 기간</td>
+            <td><span style="text-align:left;display:block;font-size:11.5px;line-height:1.5">2세 생일이 오는 달의 전 달까지(0~23개월) 최대 24개월 · 90일 넘게 해외에 머물면 그 기간은 지급 정지</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">
+      부모급여는 현금, 어린이집 보육료, 종일제 아이돌봄 중 <b>한 가지 방식으로만</b> 받을 수 있어요.
+      양육 방식이 바뀌면(입소·퇴소) 복지로나 주민센터에서 다시 신청해야 하고, 그 신청일이 15일 기준에 걸려요.
+    </p>
+  </div>
+
+  <!-- 우선순위 배점 표 -->
+  <div class="sec-title"><span class="bar"></span><h2>어린이집 입소 우선순위 배점</h2></div>
+  <div class="card" style="padding:14px">
+    <div class="tbl-wrap">
+      <table class="compact">
+        <thead>
+          <tr><th>순위</th><th>항목</th><th>배점</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1순위</td><td><span style="text-align:left;display:block;font-size:11px;line-height:1.45">기초생활수급자 · 차상위 · 한부모가족 지원대상 · 심한 장애 부모·형제 · 다문화 · 국가유공자 · 북한이탈주민 · 임신부의 자녀 · 제1형 당뇨·희귀난치질환</span></td><td><b>각 100점</b></td></tr>
+          <tr><td>1순위</td><td><span style="text-align:left;display:block;font-size:11px;line-height:1.45">자녀 2명인 가구</span></td><td><b>100점</b></td></tr>
+          <tr><td>1순위</td><td><span style="text-align:left;display:block;font-size:11px;line-height:1.45">자녀 3명 이상 가구 · 맞벌이(부모 모두 취업)</span></td><td><b>각 200점</b></td></tr>
+          <tr><td>1순위</td><td><span style="text-align:left;display:block;font-size:11px;line-height:1.45">맞벌이 + 3자녀 이상 (별도 산정)</span></td><td><b>700점</b></td></tr>
+          <tr><td>2순위</td><td><span style="text-align:left;display:block;font-size:11px;line-height:1.45">기타 한부모·조손·입양 가정 · 재원 중인 형제·자매</span></td><td><b>각 50점</b></td></tr>
+          <tr><td>3순위</td><td><span style="text-align:left;display:block;font-size:11px;line-height:1.45">1·2순위에 해당하지 않는 영유아</span></td><td><b>—</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">
+      근거: 영유아보육법 제28조, 시행령 제21조의4, 시행규칙 제29조·별표 8의3. 별표는 우선 제공 대상 항목마다 100점을 주고
+      합산해 고득점자를 우선하도록 정하고, 보호자의 취업 여부·자녀 수 등에 따른 가점은 교육부장관이 정하도록 했어요.
+      위 표의 200점·700점·2순위 50점은 아이사랑 등록대기 안내 기준이며, 지자체·어린이집 유형에 따라 가점이 달라질 수 있어요.
+    </p>
+  </div>
+
+  <!-- Q&A -->
+  <div class="sec-title"><span class="bar"></span><h2>자주 묻는 부모급여·보육료 Q&amp;A</h2></div>
+  <div class="qna">
+    <details open>
+      <summary>2026년 부모급여는 얼마인가요?</summary>
+      <div class="a">만 0세(0~11개월) <b>월 100만원</b>, 만 1세(12~23개월) <b>월 50만원</b>이에요. 2025년과 같은 금액이고, 2027년에도 인상 없이 유지돼요. 소득·재산 기준 없이 만 2세 미만 모든 아동이 대상이고, 태어난 날부터 <b>60일 안</b>에 신청하면 태어난 달부터 소급 지원돼요. 60일이 지나면 신청한 달부터 나와요.</div>
+    </details>
+    <details>
+      <summary>어린이집에 보내면 부모급여가 없어지나요?</summary>
+      <div class="a">없어지는 게 아니라 <b>보육료 바우처</b>로 바뀌어요. 부모급여가 보육료보다 크면 그 차액이 현금으로 들어오고, 작으면 현금은 나오지 않아요. 2026년 기준 만 0세가 0세반이면 보육료 58만 4천원을 빼고 <b>41만 6천원</b>이 현금으로 들어오고, 만 1세는 보육료(1세반 51만 5천원)가 부모급여 50만원보다 커서 <b>현금 차액이 없어요</b>.</div>
+    </details>
+    <details>
+      <summary>보육료 전환 신청은 15일 기준이 왜 중요한가요?</summary>
+      <div class="a">부모급여(현금)를 받다가 보육료로 바꾸는 신청일이 그 달 <b>15일까지</b>면 신청일부터 보육료가 지원되고, 그달 정액 부모급여(현금)는 지급되지 않아요. <b>16일 이후</b>에 신청하면 그달 현금은 전액 받고 보육료는 다음 달 1일부터 시작돼요. 대신 16일 이후에 신청하면 입소일부터 말일까지 보육료를 어린이집에 직접 내야 할 수 있어요. 입소가 다음 달이면 <b>이번 달 16일 이후</b>에 신청하는 게 유리해요.</div>
+    </details>
+    <details>
+      <summary>부모급여 차액은 언제 들어오나요?</summary>
+      <div class="a">가정양육 부모급여는 <b>매월 25일</b>(토·일·공휴일이면 그 전날)에 들어오고, 어린이집 이용 아동의 차액은 <b>다음 달 20일까지</b> 들어와요. 차액은 다음 달 6일 시점의 반 편성 정보를 기준으로 계산하고, 입·퇴소나 상·하위반 편성에 따른 정산금은 따로 계산돼요.</div>
+    </details>
+    <details>
+      <summary>0세인데 1세반으로 편성되면 차액이 달라지나요?</summary>
+      <div class="a">달라져요. 0세반이면 차액이 41만 6천원이지만 1세반에 편성되면 <b>48만 5천원</b>이 돼요. 늘어난 6만 9천원은 국민행복카드로 그달 보육료를 결제해야 다음 달에 받을 수 있어요. 반대로 1세가 0세반에 있으면 보육료가 58만 4천원이라 차액이 없어요.</div>
+    </details>
+    <details>
+      <summary>입소 대기 점수는 어떻게 매기나요?</summary>
+      <div class="a">영유아보육법 시행규칙 별표 8의3은 우선 제공 대상 항목마다 <b>100점</b>을 주고 합산해 고득점자를 우선하도록 정해요. 아이사랑 안내로는 1순위 항목당 100점, 3자녀 이상·맞벌이는 각 200점, 맞벌이+3자녀 이상은 700점, 2순위는 항목당 50점이에요. 2순위만 있으면 점수가 높아도 1순위보다 앞설 수 없고, <b>동점이면 신청한 순서</b>대로 순위가 정해져요.</div>
+    </details>
+    <details>
+      <summary>맞벌이는 어떻게 인정되나요?</summary>
+      <div class="a">부모가 모두 취업 중이어야 하고, 취업은 원칙적으로 <b>1일 8시간 이상(점심시간 포함), 월 20일 이상</b> 근로를 기준으로 봐요. 단시간 근로나 주 2~3일 근무는 인정되지 않을 수 있어요. 재직증명서·건강보험 자격득실확인서 같은 증빙을 어린이집에 내야 하고, 취업 준비 중인 경우도 인정되는 범위가 따로 있어요.</div>
+    </details>
+    <details>
+      <summary>2세가 되면 어떤 지원을 받나요?</summary>
+      <div class="a">부모급여는 23개월까지이고, 24개월이 되는 달부터 가정양육이면 <b>가정양육수당 월 10만원</b>으로 바뀌어요. 어린이집에 다니면 2026년 기준 2세반 보육료 <b>42만 6천원</b>이 지원되고 현금은 나오지 않아요. 양육수당은 초등학교 취학년도 2월까지 나오고, 농어촌은 24~35개월 15만 6천원처럼 금액이 달라져요.</div>
+    </details>
+    <details>
+      <summary>2027년에는 부모급여가 오르나요?</summary>
+      <div class="a">2027년 예산에 부모급여 단가 인상은 없어서 <b>0세 100만원·1세 50만원</b>이 유지돼요. 다만 <b>2027년 1월 1일 이후 출생아</b>부터 부모급여·아동수당·첫만남이용권이 아동기본수당·아이맞이지원금으로 개편되고, 새 급여는 2027년 7월부터 지급돼요. 2026년까지 태어난 아이는 기존 부모급여를 그대로 받아요.</div>
+    </details>
+    <details>
+      <summary>2027년 어린이집 보육료는 얼마인가요?</summary>
+      <div class="a">2027년 예산에서 0~2세 영유아보육료 지원단가 <b>6% 인상</b>이 확정됐어요. 2026년 단가에 6%를 적용하면 0세반 61만 9,040원, 1세반 54만 5,900원 수준이고, 반별 최종 단가는 2027년도 보육사업안내에 고시돼요. 2027년에는 3세반 무상교육·보육도 시작돼요.</div>
+    </details>
+    <details>
+      <summary>부모급여는 어디서 신청하고 언제 들어오나요?</summary>
+      <div class="a">복지로·정부24 온라인이나 읍·면·동 행정복지센터에서 신청해요. 출생신고 할 때 원스톱으로 같이 신청할 수 있고, 태어난 날부터 <b>60일 안</b>에 넣으면 태어난 달부터 소급돼요. 가정양육은 <b>매월 25일</b>(토·일·공휴일이면 그 전날), 어린이집 이용 차액은 <b>다음 달 20일까지</b> 들어와요.</div>
+    </details>
+    <details>
+      <summary>어린이집을 그만두면 어떻게 되나요?</summary>
+      <div class="a">퇴소하면 보육료에서 부모급여(현금)로 다시 바꿔 신청해야 해요. 신청일이 그 달 <b>15일까지</b>면 그달 부모급여(현금)를 전액 받고, <b>16일 이후</b>면 그달은 퇴소일까지 보육료로 지원되고 현금은 다음 달 1일부터 나와요. 퇴소는 희망일 <b>7일 전</b>까지 어린이집에 퇴소신청서를 내야 입퇴소한 달 보육료가 정산돼요.</div>
+    </details>
+  </div>
+
+  <!-- 제휴 배너 -->
+  <div class="sec-title"><span class="bar"></span><h2>어린이집 입소 전에 챙기는 준비물</h2></div>
+  <div class="aff-card">
+    <div class="aff-head">이름표·낮잠이불은 첫날 전에 미리<span>입소 전날 밤에 사러 나가지 않게 미리 준비해 두세요</span></div>
+    <div class="aff-list">
+      <!-- 제휴 링크: 쿠팡 파트너스 / 보리보리 / 컬리 링크로 href를 교체하세요 -->
+      <a class="aff" href="#" data-aff="name-label" rel="nofollow sponsored noopener">
+        <span class="emo">🏷️</span>
+        <span class="txt">
+          <span class="nm">네임스티커 · 이름표</span>
+          <span class="ds">수납장·물통·수건에 붙이는 방수 이름표</span>
+        </span>
+        <span class="go">최저가 보기 →</span>
+      </a>
+      <a class="aff" href="#" data-aff="nap-blanket" rel="nofollow sponsored noopener">
+        <span class="emo">🛏️</span>
+        <span class="txt">
+          <span class="nm">낮잠이불 세트</span>
+          <span class="ds">0~1세반은 분리형이 세탁하기 편해요</span>
+        </span>
+        <span class="go">최저가 보기 →</span>
+      </a>
+      <a class="aff" href="#" data-aff="water-bottle" rel="nofollow sponsored noopener">
+        <span class="emo">💧</span>
+        <span class="txt">
+          <span class="nm">빨대 물통 · 보냉백</span>
+          <span class="ds">이름표 붙여 두면 다른 아이 물건과 안 헷갈려요</span>
+        </span>
+        <span class="go">최저가 보기 →</span>
+      </a>
+      <a class="aff" href="#" data-aff="indoor-shoes" rel="nofollow sponsored noopener">
+        <span class="emo">👟</span>
+        <span class="txt">
+          <span class="nm">실내화 · 수납 가방</span>
+          <span class="ds">가정어린이집·국공립 모두 첫날 필요해요</span>
+        </span>
+        <span class="go">최저가 보기 →</span>
+      </a>
+    </div>
+    <p class="disclosure">이 페이지는 제휴 마케팅 링크를 포함할 수 있으며, 구매 시 일정 수수료를 받을 수 있습니다. 상품 가격·정보는 판매처 기준입니다.</p>
+  </div>
+
+  <!-- 고지 -->
+  <div class="notice">
+    <b>⚠️ 꼭 읽어 주세요 (2026년 기준 안내)</b>
+    <ul>
+      <li>이 계산기는 보건복지부 「2026년도 부모급여 사업안내」·정책브리핑 2026년 부모급여 안내, 교육부 「2026년도 보육사업안내」, 영유아보육법 시행규칙 별표 8의3, 아이사랑 등록대기 안내를 기준으로 만든 <b>참고용 도구</b>입니다.</li>
+      <li><b>지자체 안내와 실제 지급 결정이 이 계산기보다 우선합니다.</b> 조례·예산에 따라 가점과 부수 지원이 달라질 수 있으니 신청 전 주민센터·복지로·아이사랑에서 확인하세요.</li>
+      <li>2027년 보육료 단가는 6% 인상이 확정된 <b>예상치</b>이고, 반별 최종 단가는 2027년도 보육사업안내 고시로 정해집니다. 연장보육료는 2026년 단가(0세반 시간당 3,000원·영아반 2,000원)를 기준으로 계산했어요.</li>
+      <li>입소 우선순위는 법정 1순위 항목 외에 지자체·어린이집 유형별 가점이 붙을 수 있고, 같은 점수면 신청 순서로 정해집니다. 이 계산기의 점수는 내 위치를 가늠하는 참고값입니다.</li>
+      <li>부모급여·보육료·양육수당은 같은 달에 중복해서 받을 수 없어요. 자격이 바뀌면 15일 기준에 따라 그달 급여가 갈리니 신청일을 꼭 기록해 두세요.</li>
+    </ul>
+  </div>
+
+  <p class="foot">
+    자료 기준일 2026-12 · 보건복지부 부모급여 사업안내 · 교육부 보육사업안내<br>
+    마리의 오늘 · 육아 계산기 2호
+  </p>
+<!-- 포털 하단 내비게이션 (projects/web-portal 공통) -->
+<nav aria-label="포털 정보" style="margin:1.7rem auto 0;padding-top:1rem;border-top:1px solid #E9E1D7;text-align:center;font-family:Pretendard,'Pretendard Variable','Noto Sans KR',system-ui,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-size:.82rem;line-height:2;color:#8A807A;letter-spacing:-.01em;">
+  <a href="../" style="color:#0F2C52;font-weight:700;text-decoration:none;white-space:nowrap;">&#8592; 생활 계산기 홈</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../about.html" style="color:#5F574F;text-decoration:none;white-space:nowrap;">사이트 소개</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../privacy.html" style="color:#5F574F;text-decoration:none;white-space:nowrap;">개인정보처리방침</a>
+  <span aria-hidden="true" style="color:#D9D0C4;"> | </span>
+  <a href="../#disclaimer" style="color:#5F574F;text-decoration:none;white-space:nowrap;">면책 고지</a>
+</nav>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 기준 데이터 ---------- */
+  var DATA = {
+    '2026': {
+      label:'2026년',
+      parental:{0:1000000, 1:500000},          // 만 0세 / 만 1세
+      fee:{0:584000, 1:515000, 2:426000},      // 0세반 / 1세반 / 2세반
+      care:100000,                              // 가정양육수당
+      ext:{0:3000, 1:2000, 2:2000},             // 연장보육료 시간당
+      extNote:'2026년 단가'
+    },
+    '2027': {
+      label:'2027년',
+      parental:{0:1000000, 1:500000},
+      fee:{0:619040, 1:545900, 2:451560},       // 6% 인상 예상
+      care:100000,
+      ext:{0:3000, 1:2000, 2:2000},
+      extNote:'2026년 단가(2027년 미확정)'
+    }
+  };
+
+  var state = {
+    year:'2026',
+    age:1,
+    care:'daycare',
+    cls:1,
+    extHours:2,
+    entryDate:'2027-01-05',
+    birth:'',
+    chk:{},
+    children:1
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+
+  /* ---------- 숫자 포맷 ---------- */
+  function comma(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function won(n){ return comma(n) + '원'; }
+  function man(n){
+    if (n === 0) return '0';
+    if (n >= 10000){
+      var v = n / 10000;
+      var s = (Math.round(v*10)/10);
+      return (s % 1 === 0 ? s.toFixed(0) : s.toFixed(1)) + '만';
+    }
+    return comma(n);
+  }
+  function pad(n){ return (n<10?'0':'')+n; }
+
+  /* ---------- 결과 조각 ---------- */
+  function banner(type, icon, title, body){
+    return '<div class="banner ' + type + '"><span class="bi">' + icon + '</span><span>' +
+           (title ? '<span class="bt">' + title + '</span>' : '') + body + '</span></div>';
+  }
+
+  /* ---------- 계산 ---------- */
+  function compute(){
+    var d = DATA[state.year];
+    var age = state.age;
+    var isHome = (state.care === 'home');
+    var cls = (age === 2) ? 2 : state.cls;
+
+    var parental = 0, fee = 0, cashAcct = 0, voucher = 0, extFee = 0, months20 = 20;
+    var clsLabel = '';
+
+    if (age === 2){
+      clsLabel = '만 2세반';
+      if (isHome){
+        cashAcct = d.care;
+      } else {
+        voucher = d.fee[2];
+        if (state.care === 'extend') extFee = d.ext[2] * state.extHours * months20;
+      }
+    } else {
+      parental = d.parental[age];
+      clsLabel = (cls === 0 ? '0세반' : '1세반');
+      if (isHome){
+        cashAcct = parental;
+      } else {
+        voucher = d.fee[cls];
+        cashAcct = Math.max(0, parental - voucher);
+        if (state.care === 'extend') extFee = d.ext[cls] * state.extHours * months20;
+      }
+    }
+
+    return {
+      d:d, age:age, cls:cls, clsLabel:clsLabel, isHome:isHome,
+      parental:parental, voucher:voucher, cashAcct:cashAcct, extFee:extFee,
+      total: voucher + cashAcct + extFee
+    };
+  }
+
+  /* ---------- 입소 시점 안내 ---------- */
+  function entryAdvice(str){
+    if (!str) return null;
+    var p = str.split('-');
+    if (p.length < 3) return null;
+    var y = parseInt(p[0],10), m = parseInt(p[1],10), day = parseInt(p[2],10);
+    if (!y || !m || !day) return null;
+
+    var now = new Date();
+    var ty = now.getFullYear(), tm = now.getMonth()+1;
+    var emi = y*12 + m, tmi = ty*12 + tm;
+
+    var prevY = (m === 1) ? y-1 : y;
+    var prevM = (m === 1) ? 12 : m-1;
+
+    var base = {
+      year:y, month:m, day:day,
+      prevLabel: prevY + '년 ' + prevM + '월',
+      monthLabel: y + '년 ' + m + '월'
+    };
+
+    if (emi < tmi){ base.case = 'past'; return base; }
+    if (emi > tmi){ base.case = 'next'; return base; }
+    base.case = (day <= 15) ? 'thisEarly' : 'thisLate';
+    return base;
+  }
+
+  function flowCard(r){
+    var adv = entryAdvice(state.entryDate);
+    var isDaycare = !r.isHome;
+    var monthly = r.d.fee[r.cls];
+    var daily = Math.round(monthly / 30);
+    var items = [];
+    var sub = '';
+    var pn = (r.age === 2) ? '양육수당' : '부모급여(현금)';
+    var cx = (r.age === 2) ? '현금 지원' : '부모급여 차액';
+
+    var html = '<div class="flow">';
+    html += '<div class="flow-head"><span class="em">🗓️</span><h3>' +
+      (isDaycare ? '보육료 전환 신청일, 15일이 기준이에요' : '부모급여는 매월 25일에 들어와요') +
+      '</h3></div>';
+
+    if (!isDaycare){
+      sub = '가정양육이면 신청일과 상관없이 매월 25일에 부모급여가 들어와요.';
+      items.push(['ok','매월 25일', pn + ' <b>' + man(r.parental || r.d.care) + '원</b>이 보호자 계좌로 들어와요. (토·일·공휴일이면 그 전날)']);
+      items.push(['','어린이집 입소 결정','입소일 <b>전 달 16일 이후</b>에 보육료 전환을 신청하면 그달 현금을 그대로 받고, 입소하는 달 1일부터 보육료로 바뀌어요.']);
+    } else if (!adv){
+      sub = '입소 예정일을 넣으면 그때 언제 신청해야 하는지 계산해 드려요. 아래는 기본 규칙이에요.';
+      items.push(['ok','신청일 15일까지','변경신청일부터 보육료가 지원되고, 그달 ' + pn + '는 지급되지 않아요. 차액이 있으면 다음 달에 들어와요.']);
+      items.push(['warn','신청일 16일 이후','그달 ' + pn + '는 전액 지급되고, 보육료는 <b>다음 달 1일</b>부터 시작돼요.']);
+    } else if (adv.case === 'past'){
+      sub = '입소 예정일이 지난 날짜예요. 이미 입소한 경우로 정리했어요.';
+      items.push(['warn','이미 입소한 경우','보육료는 원칙적으로 <b>신청일부터</b> 지원돼요. 입소일보다 신청이 늦으면 그 사이 보육료는 자부담이 될 수 있어요.']);
+      items.push(['','지금 할 일','아직 보육료 전환을 신청하지 않았다면 복지로나 주민센터에서 바로 신청하고, 접수증으로 신청일을 남겨 두세요.']);
+    } else if (adv.case === 'next'){
+      sub = '입소 예정일 ' + adv.monthLabel + ' ' + adv.day + '일 기준으로 정리했어요.';
+      items.push(['ok', adv.prevLabel + ' 16일 ~ 말일','<b>이때 신청하세요.</b> 그달 ' + pn + '를 전액 받고, ' + adv.monthLabel + ' 1일부터 보육료로 바뀌어요. 입소일이 ' + adv.day + '일이면 1일부터 보육료가 나와서 자부담이 없어요.']);
+      items.push(['warn', adv.prevLabel + ' 15일까지 신청하면','그달 현금은 못 받고 보육료로 전환돼요(어린이집을 안 다녀도). ' +
+        (r.cashAcct > 0 ? cx + '만 다음 달에 들어오니 손해예요.' : '그달에 받을 현금이 없으니 손해예요.')]);
+      items.push(['', '보육료 결제 · 차액 입금', adv.monthLabel + '에 국민행복카드로 보육료를 결제하고, ' +
+        (r.cashAcct > 0 ? cx + ' <b>' + won(r.cashAcct) + '</b>은 다음 달 20일까지 들어와요.'
+                        : '현금은 나오지 않아요(' + man(r.voucher) + '원이 전부 보육료로 가요).')]);
+    } else if (adv.case === 'thisEarly'){
+      sub = '입소 예정일 ' + adv.monthLabel + ' ' + adv.day + '일 기준으로 정리했어요.';
+      items.push(['ok', adv.monthLabel + ' 15일까지 신청','<b>이때 신청하세요.</b> 신청일부터 보육료가 지원돼요. 그달 ' + pn + '는 지급되지 않고, ' +
+        (r.cashAcct > 0 ? cx + ' <b>' + won(r.cashAcct) + '</b>은 다음 달 20일까지 들어와요.' : '현금은 나오지 않아요.')]);
+      items.push(['warn', adv.monthLabel + ' 16일 이후 신청하면','그달 현금 ' + man(r.parental) + '원은 전액 받지만, 보육료는 다음 달 1일부터라 ' + adv.day + '일~말일 보육료(하루 약 ' + comma(daily) + '원)를 어린이집에 직접 내야 해요.']);
+    } else {
+      sub = '입소 예정일 ' + adv.monthLabel + ' ' + adv.day + '일 기준으로 정리했어요.';
+      items.push(['ok', adv.monthLabel + ' 16일 이후 신청','<b>이때 신청하는 쪽이 유리해요.</b> 그달 ' + pn + ' ' + man(r.parental) + '원을 전액 받고, 보육료는 다음 달 1일부터 시작돼요. ' + adv.day + '일~말일 보육료(하루 약 ' + comma(daily) + '원)는 자부담이에요.']);
+      items.push(['warn', adv.monthLabel + ' 15일까지 신청하면','신청일부터 보육료는 나오지만 그달 현금 정액은 못 받아요. ' +
+        (r.cashAcct > 0 ? cx + ' <b>' + won(r.cashAcct) + '</b>만 다음 달에 들어와요.' : '차액도 없어서 그달에 받을 현금이 없어요.')]);
+    }
+
+    if (isDaycare && adv && adv.case !== 'past'){
+      items.push(['','주의','입소일과 신청일이 다르면 그 사이 보육료는 자부담이 될 수 있어요. 신청은 입소일 전이나 입소일과 같은 날에 하는 게 안전해요.']);
+    }
+
+    html += '<p class="flow-sub">' + sub + '</p>';
+    html += '<div class="tl">';
+    for (var i=0;i<items.length;i++){
+      html += '<div class="tl-item ' + items[i][0] + '"><span class="when">' + items[i][1] + '</span><span class="what">' + items[i][2] + '</span></div>';
+    }
+    html += '</div>';
+    html += '</div>';
+    return html;
+  }
+
+  /* ---------- 입소 우선순위 ---------- */
+  function rank(){
+    var first = 0, second = 0, tags = [], firstTags = [], secondTags = [];
+
+    var map = {
+      basic:'기초생활수급자', near:'차상위계층', single:'한부모가족 지원대상',
+      disability:'심한 장애 부모·형제', multi:'다문화가족', veteran:'국가유공자',
+      defector:'북한이탈주민', pregnant:'임신부의 자녀', diabetes:'제1형 당뇨·희귀난치',
+      dual:'맞벌이', single2:'기타 한부모·조손·입양', sibling:'재원 형제·자매'
+    };
+
+    var keys = Object.keys(state.chk);
+    for (var i=0;i<keys.length;i++){
+      var k = keys[i];
+      if (!state.chk[k]) continue;
+      if (k === 'single2' || k === 'sibling'){ second += 50; secondTags.push(map[k]); }
+      else if (k === 'dual'){ first += 200; firstTags.push(map[k] + ' 200'); }
+      else { first += 100; firstTags.push(map[k] + ' 100'); }
+    }
+
+    var cc = state.children;
+    if (cc === 2){ first += 100; firstTags.push('2자녀 100'); }
+    if (cc >= 3){ first += 200; firstTags.push('3자녀 이상 200'); }
+
+    var dual = !!state.chk['dual'];
+    if (dual && cc >= 3){
+      first += 300;   // 맞벌이(200) + 3자녀(200) + 300 = 700
+      firstTags.push('맞벌이+3자녀 700');
+    }
+
+    var hasFirst = first > 0;
+    var hasSecond = second > 0;
+    var rankLabel = hasFirst ? '1순위' : (hasSecond ? '2순위' : '3순위');
+
+    return {
+      first:first, second:second, total:first + second,
+      rank:rankLabel, hasFirst:hasFirst, hasSecond:hasSecond,
+      firstTags:firstTags, secondTags:secondTags
+    };
+  }
+
+  function rankCard(rk){
+    var html = '<div class="rank-card">';
+    var badgeCls = rk.hasFirst ? '' : (rk.hasSecond ? 'low' : 'zero');
+    var rankText = rk.rank;
+    var sub = rk.hasFirst
+      ? '1순위 항목에 해당해요'
+      : (rk.hasSecond ? '2순위 항목만 있어요' : '해당 항목이 없어요');
+
+    html += '<div class="rank-top">';
+    html += '<div class="rank-badge ' + badgeCls + '"><span class="n">' + rankText + '</span><span class="l">예상 순위</span></div>';
+    html += '<div class="rank-num">';
+    html += '<span class="big">' + rk.total + '<span>점</span></span>';
+    html += '<span class="d">1순위 ' + rk.first + '점 · 2순위 ' + rk.second + '점<br>' + sub + '</span>';
+    html += '</div>';
+    html += '</div>';
+
+    if (rk.firstTags.length || rk.secondTags.length){
+      html += '<div class="rank-tags">';
+      for (var i=0;i<rk.firstTags.length;i++) html += '<span class="tag p">' + rk.firstTags[i] + '</span>';
+      for (var j=0;j<rk.secondTags.length;j++) html += '<span class="tag s">' + rk.secondTags[j] + '</span>';
+      html += '</div>';
+    }
+
+    if (!rk.hasFirst && rk.hasSecond){
+      html += banner('warn','⚠️','2순위만으로는 1순위를 넘지 못해요',
+        '2순위 점수 합계가 더 높아도 1순위 항목이 하나라도 있는 아동이 먼저 입소해요. 1순위 항목(맞벌이·다자녀·한부모가족 지원대상 등)에 해당하는지 다시 확인해 보세요.');
+    }
+    if (rk.hasFirst){
+      html += banner('info','💡','2순위 점수는 1순위 점수가 같을 때만 붙어요',
+        '1순위 점수가 높은 아동이 먼저고, 1순위 점수가 같으면 2순위 점수로 비교해요. 그것도 같으면 <b>입소대기 신청을 먼저 한 순서</b>로 정해지니, 마음 정한 어린이집은 미리 신청해 두세요.');
+    }
+    if (!rk.hasFirst && !rk.hasSecond){
+      html += banner('plain','📋','아직 체크한 항목이 없어요',
+        '위 3번에서 해당되는 항목을 체크하면 예상 점수와 순위가 바로 계산돼요. 1·2순위가 모두 아니면 3순위로, 빈자리가 날 때 순서대로 입소해요.');
+    }
+
+    html += '</div>';
+    return html;
+  }
+
+  /* ---------- 입력 부가 정보 ---------- */
+  function syncMeta(){
+    var y = parseInt(state.year, 10);
+    var sel = $('cls');
+    if (sel.options.length >= 2){
+      sel.options[0].text = '0세반 (' + (y-1) + '년 이후 출생)';
+      sel.options[1].text = '1세반 (' + (y-2) + '년생)';
+    }
+    $('clsHint').textContent = y + '년 기준 0세반은 ' + (y-1) + '년 이후 출생, 1세반은 ' + (y-2) + '년생이에요';
+
+    var eh = $('entryHint');
+    if (state.entryDate){
+      var p = state.entryDate.split('-');
+      eh.textContent = p[0] + '년 ' + parseInt(p[1],10) + '월 ' + parseInt(p[2],10) + '일 입소 기준이에요';
+      eh.style.display = 'block';
+    } else {
+      eh.style.display = 'none';
+    }
+  }
+
+  /* ---------- 렌더 ---------- */
+  function render(){
+    syncMeta();
+    var out = $('result');
+    var r = compute();
+    var d = r.d;
+    var zero = (r.cashAcct === 0);
+    var html = '';
+
+    /* HERO */
+    html += '<div class="res-hero' + (zero ? ' zero' : '') + '">';
+    html += '<div class="prodname">' + d.label + ' · ' + (r.age === 2 ? '만 2세 이상' : '만 ' + r.age + '세') +
+            (r.isHome ? ' · 가정양육' : ' · 어린이집 ' + r.clsLabel) + '</div>';
+    html += '<div class="rl">' + (r.isHome ? '매달 통장에 들어오는 현금' : '이번 달 통장에 들어오는 현금') + '</div>';
+    html += '<div class="dose">' + comma(r.cashAcct) + '<span class="unit">원</span></div>';
+
+    if (r.isHome){
+      html += '<div class="mg">' + (r.age === 2 ? '가정양육수당' : '부모급여') + ' 전액을 현금으로 받아요</div>';
+    } else if (r.age === 2){
+      html += '<div class="mg">어린이집 보육료 ' + won(r.voucher) + ' 지원 · 현금은 나오지 않아요</div>';
+    } else {
+      html += '<div class="mg">부모급여 ' + man(r.parental) + '원 − 보육료 ' + man(r.voucher) + '원</div>';
+    }
+
+    if (r.isHome){
+      html += '<div class="res-tip">매월 <b>25일</b>에 들어와요 · 60일 안에 신청하면 태어난 달부터 소급</div>';
+    } else if (zero && r.age === 2){
+      html += '<div class="res-tip">2세부터는 부모급여가 끝나고 <b>보육료</b>로 지원돼요</div>';
+    } else if (zero){
+      html += '<div class="res-tip">현금 차액은 <b>0원</b>이지만, 어린이집 보육료 ' + man(r.voucher) + '원은 나라가 내요</div>';
+    } else {
+      html += '<div class="res-tip">차액은 <b>다음 달 20일까지</b> 들어와요 · 보육료는 국민행복카드로 결제</div>';
+    }
+
+    html += '<div class="formula">';
+    if (r.isHome){
+      html += (r.age === 2 ? '가정양육수당 월 10만원' : '부모급여 만 ' + r.age + '세 월 ' + man(r.parental) + '원');
+    } else {
+      html += (r.age === 2 ? '2세반 보육료 ' + won(r.voucher) : r.clsLabel + ' 보육료 ' + won(r.voucher) + ' + 현금 차액 ' + won(r.cashAcct));
+    }
+    html += '</div>';
+    html += '</div>';
+
+    /* GRID */
+    html += '<div class="res-grid">';
+    html += '<div class="res-item"><span class="k">월 총 지원금</span><span class="v">' + man(r.total) + '<span class="sm">원</span></span><span class="s">' +
+            (r.isHome ? '현금 ' + man(r.cashAcct) + '원' : '보육료 ' + man(r.voucher) + ' + 현금 ' + man(r.cashAcct) + (r.extFee ? ' + 연장 ' + man(r.extFee) : '')) +
+            '</span></div>';
+    html += '<div class="res-item teal"><span class="k">' + (r.isHome ? '현금 입금액' : (r.age === 2 ? '현금 지원금' : '현금으로 받는 차액')) + '</span><span class="v">' + man(r.cashAcct) + '<span class="sm">원</span></span><span class="s">' +
+            (zero ? (r.age === 2 ? '2세부터는 보육료로 지원돼요' : '부모급여보다 보육료가 커서 차액이 없어요') : (r.isHome ? '매월 25일 입금' : '익월 20일까지 입금')) +
+            '</span></div>';
+    html += '<div class="res-item"><span class="k">' + (r.isHome ? '보육료 바우처' : '보육료 바우처') + '</span><span class="v">' + (r.isHome ? '0' : man(r.voucher)) + '<span class="sm">원</span></span><span class="s">' +
+            (r.isHome ? '어린이집 이용 시에만 나와요' : (r.age === 2 ? '2세반 기본보육료' : r.clsLabel + ' 기본보육료')) +
+            '</span></div>';
+    html += '<div class="res-item"><span class="k">연장보육료</span><span class="v">' + (r.extFee ? man(r.extFee) : '0') + '<span class="sm">원</span></span><span class="s">' +
+            (r.extFee ? state.extHours + '시간 × 20일 × ' + comma(d.ext[r.cls]) + '원' : '기본반은 17시까지예요') +
+            '</span></div>';
+    html += '</div>';
+
+    /* 배너 */
+    if (r.age === 2 && r.isHome){
+      html += banner('info','💡','만 2세부터는 가정양육수당으로 바뀌어요',
+        '부모급여는 23개월까지고, 24개월이 되는 달부터 <b>가정양육수당 월 10만원</b>이 나와요. 초등학교 취학년도 2월까지(최대 86개월 미만) 지급되고, 농어촌은 24~35개월 15만 6천원이에요.');
+    }
+    if (r.age === 2 && !r.isHome){
+      html += banner('info','🏫','만 2세반은 보육료만 지원돼요',
+        '2세부터는 부모급여 대상이 아니라 <b>2세반 보육료(2026년 42만 6천원)</b>만 지원되고 현금은 나오지 않아요. 3세부터는 누리과정(3~5세반)으로 보육료가 28만원으로 바뀌고, 2027년에는 3세반 무상교육·보육이 시작돼요.');
+    }
+    if (r.age === 1 && !r.isHome){
+      html += banner('info','💡','만 1세는 어린이집에 보내면 현금 차액이 없어요',
+        '부모급여 50만원보다 보육료(' + r.clsLabel + ' ' + man(d.fee[r.cls]) + '원)가 커서 차액이 0원이에요. 집에서 키우면 50만원이 현금으로 들어오니, 등원 전에는 <b>가정양육</b>으로 두는 게 현금은 더 많아요.');
+    }
+    if (r.age === 1 && !r.isHome && r.cls === 0){
+      html += banner('warn','📌','1세가 0세반에 있으면 보육료가 더 커요',
+        '0세반 보육료 ' + man(d.fee[0]) + '원이 부모급여 50만원보다 많아 차액이 없어요. 1세반(51.5만원)보다 0세반이 비싼 구조예요.');
+    }
+    if (r.age === 0 && !r.isHome && r.cls === 1){
+      html += banner('warn','📌','0세가 1세반(상위반)이면 차액이 늘어요',
+        '0세반이면 ' + man(Math.max(0, d.parental[0]-d.fee[0])) + '원인데, 1세반이면 <b>' + man(r.cashAcct) + '원</b>이에요. 늘어난 ' +
+        man(d.fee[0]-d.fee[1]) + '원은 그달 보육료를 국민행복카드로 결제해야 다음 달에 들어와요.');
+    }
+    if (r.extFee > 0){
+      html += banner('plain','🌙','연장보육료는 통장에 들어오지 않아요',
+        '연장보육료는 17시 이후 이용 시간만큼 <b>어린이집에</b> 지원되는 돈이에요(0세반 시간당 3,000원·영아반 2,000원, ' + d.extNote + '). 그래서 현금 차액은 줄지 않고, 어린이집에 따로 내는 연장보육 비용이 없어지는 효과예요.');
+    }
+    if (state.year === '2027'){
+      html += banner('warn','🗓️','2027년은 보육료 6% 인상이 반영된 예상치예요',
+        '0~2세 보육료 6% 인상이 2027년 예산으로 확정됐지만 반별 최종 단가는 2027년도 보육사업안내 고시로 정해져요. 부모급여는 2027년에도 0세 100만원·1세 50만원 그대로예요.');
+    }
+    if (state.birth && state.birth >= '2027-01'){
+      html += banner('danger','🆕','2027년 1월 1일 이후 출생아는 새 제도예요',
+        '부모급여·아동수당·첫만남이용권이 <b>아동기본수당</b>과 <b>아이맞이지원금</b>으로 개편돼요(2027년 7월부터 지급). 아동기본수당은 기본지역 월 20만원, 가정양육 0~1세는 30만원이 더 붙어 월 50만원이에요. 어린이집을 이용하면 가정양육 가산 30만원은 없어요. 위 계산 금액은 기존 부모급여 기준 참고값이에요.');
+    }
+
+    /* 15일 흐름 */
+    html += flowCard(r);
+
+    /* 우선순위 */
+    html += rankCard(rank());
+
+    out.innerHTML = html;
+  }
+
+  /* ---------- 이벤트 ---------- */
+  $('ageSeg').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-age]');
+    if (!b) return;
+    state.age = parseInt(b.getAttribute('data-age'), 10);
+    var btns = document.querySelectorAll('#ageSeg button');
+    for (var i=0;i<btns.length;i++){
+      btns[i].setAttribute('aria-pressed', parseInt(btns[i].getAttribute('data-age'),10) === state.age ? 'true' : 'false');
+    }
+    if (state.age === 2){
+      $('cls').value = '1';
+      $('cls').disabled = true;
+      $('clsField').classList.add('hidden');
+      state.cls = 1;
+    } else {
+      $('cls').disabled = false;
+      $('clsField').classList.remove('hidden');
+      state.cls = (state.age === 0) ? 0 : 1;
+      $('cls').value = String(state.cls);
+    }
+    render();
+  });
+
+  $('yearSeg').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-year]');
+    if (!b) return;
+    state.year = b.getAttribute('data-year');
+    var btns = document.querySelectorAll('#yearSeg button');
+    for (var i=0;i<btns.length;i++){
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-year') === state.year ? 'true' : 'false');
+    }
+    render();
+  });
+
+  $('careGroup').addEventListener('change', function(e){
+    if (e.target.name !== 'care') return;
+    state.care = e.target.value;
+    var isDaycare = (state.care !== 'home');
+    $('daycareFields').classList.toggle('hidden', !isDaycare);
+    $('extHoursField').style.display = (state.care === 'extend') ? '' : 'none';
+    $('cls').disabled = (state.age === 2);
+    render();
+  });
+
+  $('cls').addEventListener('change', function(e){
+    state.cls = parseInt(e.target.value, 10);
+    render();
+  });
+
+  $('extHours').addEventListener('change', function(e){
+    state.extHours = parseFloat(e.target.value);
+    render();
+  });
+
+  $('entryDate').addEventListener('change', function(e){
+    state.entryDate = e.target.value;
+    render();
+  });
+
+  $('childCount').addEventListener('change', function(e){
+    state.children = parseInt(e.target.value, 10);
+    render();
+  });
+
+  document.querySelectorAll('.chk input[type="checkbox"]').forEach(function(cb){
+    cb.addEventListener('change', function(){
+      state.chk[cb.getAttribute('data-key')] = cb.checked;
+      render();
+    });
+  });
+
+  $('birth').addEventListener('change', function(e){
+    var v = e.target.value;
+    state.birth = v || '';
+    var hint = $('birthHint');
+    if (!v){ hint.style.display = 'none'; render(); return; }
+
+    var p = v.split('-');
+    var by = parseInt(p[0],10), bm = parseInt(p[1],10);
+    var now = new Date();
+    var months = (now.getFullYear() - by) * 12 + (now.getMonth() + 1 - bm);
+
+    var age = months < 12 ? 0 : (months < 24 ? 1 : 2);
+    state.age = age;
+    var btns = document.querySelectorAll('#ageSeg button');
+    for (var i=0;i<btns.length;i++){
+      btns[i].setAttribute('aria-pressed', parseInt(btns[i].getAttribute('data-age'),10) === age ? 'true' : 'false');
+    }
+    hint.style.display = 'block';
+    hint.textContent = '지금(' + now.getFullYear() + '년 ' + (now.getMonth()+1) + '월) 기준 만 ' + Math.max(0, months) + '개월 · 만 ' + age + '세 구간이에요';
+    render();
+  });
+
+  /* ---------- 초기화 ---------- */
+  (function init(){
+    state.year = '2026';
+    state.age = 1;
+    state.care = 'daycare';
+    state.cls = 1;
+    $('cls').value = '1';
+
+    /* 기본 입소일 = 다음 달 1일 (그달 초 입소가 가장 흔해요) */
+    var n = new Date();
+    var ny = n.getFullYear(), nm = n.getMonth() + 2;
+    if (nm > 12){ nm -= 12; ny += 1; }
+    state.entryDate = ny + '-' + pad(nm) + '-01';
+
+    $('daycareFields').classList.remove('hidden');
+    $('extHoursField').style.display = 'none';
+    $('entryDate').value = state.entryDate;
+    render();
+  })();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>사이트 소개 | 마리의 오늘 생활 계산기</title>
+<meta name="description" content="마리의 오늘 생활 계산기는 육아·생활·4060 복지와 건강 정보를 공식 기준에 맞춰 무료 계산기로 제공하는 사이트입니다. 운영 취지와 참고 기관, 편집 원칙, 문의 방법을 안내합니다.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="마리의 오늘">
+<meta name="theme-color" content="#0C2749">
+<link rel="canonical" href="https://freifreitag.github.io/life-tools/about.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="마리의 오늘 생활 계산기">
+<meta property="og:title" content="사이트 소개 | 마리의 오늘 생활 계산기">
+<meta property="og:description" content="육아·생활·4060 복지와 건강 정보를 공식 기준에 맞춰 무료 계산기로 제공합니다. 운영 취지·참고 기관·문의 안내.">
+<meta property="og:url" content="https://freifreitag.github.io/life-tools/about.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+  :root{
+    --cream:#FBF7F2;--card:#fff;--navy:#0C2749;--navy-2:#14396B;--navy-soft:#E7EEF8;
+    --ink:#1F242B;--ink-soft:#454C55;--muted:#7C7568;--coral:#E2705A;--coral-deep:#C8553F;
+    --coral-soft:#FDEDE8;--line:#E9E1D7;--radius:20px;
+    --shadow:0 10px 30px rgba(58,44,32,.07),0 2px 6px rgba(58,44,32,.04);
+    --font:"Pretendard Variable",Pretendard,"Noto Sans KR",system-ui,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.75;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:break-word}
+  a{color:var(--coral-deep)}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--navy);padding:12px 18px;z-index:99;font-weight:800}
+  .skip:focus{left:0}
+  :focus-visible{outline:3px solid var(--coral);outline-offset:2px;border-radius:6px}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  .topbar{background:#fff;border-bottom:1px solid var(--line)}
+  .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:58px;max-width:1080px}
+  .brand{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:15px;color:var(--navy);text-decoration:none;letter-spacing:-.02em}
+  .brand .mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;font-size:15px}
+  .topnav{display:flex;align-items:center;gap:16px;font-size:13.5px;color:var(--ink-soft)}
+  .topnav a{text-decoration:none;padding:8px 0;font-weight:600}
+  .topnav a[aria-current]{color:var(--coral-deep)}
+  header.page{background:linear-gradient(158deg,#0C2749 0%,#14396B 100%);color:#fff;padding:38px 0 34px;position:relative;overflow:hidden}
+  header.page::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(460px 240px at 90% 0%,rgba(226,112,90,.26),transparent 70%)}
+  header.page .wrap{position:relative;z-index:1}
+  .crumb{margin:0 0 10px;font-size:12.5px;color:#AEC1D8}
+  .crumb a{color:#DCE6F3;text-decoration:none}
+  .crumb a:hover{text-decoration:underline}
+  header.page h1{margin:0 0 10px;font-size:clamp(1.5rem,4vw,2rem);font-weight:900;letter-spacing:-.035em;line-height:1.35}
+  header.page p{margin:0;color:#D5E0EE;font-size:14.5px;line-height:1.75;max-width:640px}
+  main{padding:34px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;box-shadow:var(--shadow);margin:0 0 18px}
+  h2{margin:0 0 12px;font-size:1.14rem;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.45}
+  h2 .num{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 6px;margin-right:8px;border-radius:7px;background:var(--navy-soft);color:var(--navy-2);font-size:12px;font-weight:800;vertical-align:2px}
+  h3{margin:20px 0 6px;font-size:.98rem;font-weight:800;color:var(--ink)}
+  p{margin:0 0 12px;font-size:14.6px;color:var(--ink-soft)}
+  p:last-child{margin-bottom:0}
+  .lead{font-size:15.4px;color:var(--ink);background:#fff;border-left:4px solid var(--coral)}
+  ul,ol{margin:0 0 12px;padding-left:1.15rem}
+  li{font-size:14.4px;color:var(--ink-soft);margin:0 0 7px}
+  li b{color:var(--ink);font-weight:700}
+  .tbl{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:13.8px}
+  .tbl th,.tbl td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top;color:var(--ink-soft)}
+  .tbl th{background:#F6F1E9;color:var(--navy);font-weight:700;white-space:nowrap}
+  .tbl a{font-weight:600}
+  .orgs{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 12px;padding:0;list-style:none}
+  .orgs li{margin:0;font-size:12.5px;font-weight:600;color:#4E6274;background:#EEF3F9;border:1px solid #DDE7F2;border-radius:8px;padding:5px 10px}
+  .contact{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:6px 0 0}
+  .contact a,.contact span{display:block;background:#F8F4ED;border:1px solid var(--line);border-radius:12px;padding:13px 15px;text-decoration:none;color:var(--ink);font-size:14px}
+  .contact em{display:block;font-style:normal;font-size:12px;color:var(--muted);font-weight:700;margin-bottom:3px}
+  .mail{font-weight:700;color:var(--coral-deep);word-break:break-all}
+  .back{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 0}
+  .back a{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 15px;text-decoration:none;color:var(--navy);font-size:13.5px;font-weight:700}
+  .back a:hover{border-color:var(--coral);color:var(--coral-deep)}
+  footer{margin-top:40px;background:#0C2749;color:#C8D4E4;padding:30px 0 28px}
+  .foot-in{display:grid;gap:16px;max-width:1080px}
+  .foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:15px}
+  .foot-brand .mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(255,255,255,.14);font-size:15px}
+  .foot-nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
+  .foot-nav a{color:#E4ECF6;text-decoration:none;font-weight:600;padding:6px 0}
+  .foot-nav a:hover{color:#FFC9B8;text-decoration:underline;text-underline-offset:3px}
+  .foot-legal{border-top:1px solid rgba(255,255,255,.14);padding-top:16px;font-size:12px;color:#8FA5BE;line-height:1.8}
+  .foot-legal b{color:#C8D4E4}
+  .foot-legal a{color:#C8D4E4;text-decoration:none;border-bottom:1px solid rgba(200,212,228,.35)}
+  @media (max-width:700px){
+    .brand{font-size:13.8px;white-space:nowrap;gap:8px}
+    .brand .mark{width:27px;height:27px;border-radius:8px;font-size:13px}
+    .topnav{display:none}
+  }
+  @media (max-width:600px){
+    .tbl thead{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+    .tbl tbody,.tbl tr{display:block}
+    .tbl tr{background:#FCFAF7;border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin:0 0 9px}
+    .tbl th,.tbl td{display:block;border:0;width:auto;padding:0 0 5px}
+    .tbl th[scope="row"]{background:none;font-size:11.5px;color:var(--coral-deep);padding:0 0 5px}
+    .tbl td{font-size:13.8px;line-height:1.7}
+    .tbl td:last-child{padding-bottom:0}
+    .tbl td[data-l]::before{content:attr(data-l) " · ";font-weight:700;color:var(--muted);font-size:12px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px}
+    .card{padding:20px 18px 18px;border-radius:16px}
+    header.page{padding:30px 0 26px}
+    .topnav{gap:12px;font-size:12.5px}
+    .tbl th,.tbl td{padding:8px 9px;font-size:13px}
+  }
+</style>
+<!-- GA4-EVENTS v1 -->
+<!-- ================================================================
+     Google Analytics 4 (GA4) 공통 스니펫 — 페이지마다 같은 블록이 들어 있습니다
+     ▶ 사용법: 아래 두 곳의 G-XXXXXXXXXX 를 실제 측정 ID로 바꿔 주세요.
+              (Google Analytics > 관리 > 데이터 스트림 > 웹 > 측정 ID)
+              ① gtag.js 주소의 ?id= 값
+              ② gtag('config', ...) 의 첫 번째 인자
+     ▶ 커스텀 이벤트
+        tool_open       페이지를 연 순간 1회 (body 태그의 data-tool="슬러그")
+        calculate_click 계산 실행 ([data-track-calc] 안의 클릭·변경)
+        affiliate_click 제휴·최저가 링크 클릭 (<a data-aff="링크id">)
+        preset_click    프리셋 버튼 클릭 ([data-preset])
+        tool_click      허브의 도구 카드 클릭 ([data-tool-link])
+        prompt_copy     프롬프트 복사 (pickle-ideas)
+     ▶ 확인: 주소 끝에 ?ga_debug=1 을 붙이면 콘솔에 이벤트가 찍힙니다.
+        window.widgetTrackCheck() 로도 같은 목록을 볼 수 있습니다.
+     ================================================================ -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  // ▼ ② 여기의 측정 ID도 ①과 같은 값으로 바꿔 주세요
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<script>
+/* 커스텀 이벤트 트래커 (ga4-events v1) — 측정 실패가 화면 동작을 막지 않습니다 */
+(function () {
+  'use strict';
+  var DEBUG = /[?&]ga_debug=1/.test(location.search);
+  var sent = [];
+  var lastCalc = 0;
+
+  function toolName() {
+    return (document.body && document.body.getAttribute('data-tool')) || 'unknown';
+  }
+
+  function send(name, params) {
+    var payload = params || {};
+    if (!payload.tool_name) payload.tool_name = toolName();
+    payload.page_path = location.pathname;
+    try {
+      if (typeof window.gtag === 'function') window.gtag('event', name, payload);
+    } catch (err) { /* 측정 실패는 무시 */ }
+    try { sent.push({ event: name, params: payload }); } catch (err) {}
+    if (DEBUG && window.console) console.log('[GA4]', name, payload);
+  }
+
+  function closest(el, sel) {
+    while (el && el.nodeType === 1) {
+      if (el.matches && el.matches(sel)) return el;
+      el = el.parentElement;
+    }
+    return null;
+  }
+
+  function countCalc(slug, trigger) {
+    var now = Date.now();
+    if (now - lastCalc < 1200) return;   /* 같은 조작으로 여러 번 찍히지 않게 */
+    lastCalc = now;
+    send('calculate_click', { calc_tool: slug || toolName(), trigger: trigger });
+  }
+
+  window.mariTrack = {
+    event: send,
+    calc: function (slug) { countCalc(slug, 'page-script'); },
+    check: function () { return sent; }
+  };
+  window.widgetTrackCheck = window.mariTrack.check;   /* 예전 이름 호환 */
+
+  function start() {
+    send('tool_open');
+
+    document.addEventListener('click', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'click');
+
+      var preset = closest(e.target, '[data-preset]');
+      if (preset) send('preset_click', { preset: preset.getAttribute('data-preset') });
+
+      var aff = closest(e.target, 'a[data-aff]');
+      if (aff) send('affiliate_click', { link_id: aff.getAttribute('data-aff'), link_url: aff.getAttribute('href') || '' });
+
+      var toolLink = closest(e.target, '[data-tool-link]');
+      if (toolLink) send('tool_click', { target_tool: toolLink.getAttribute('data-tool-link') });
+    }, true);
+
+    document.addEventListener('change', function (e) {
+      var calcHost = closest(e.target, '[data-track-calc]');
+      if (calcHost) countCalc(calcHost.getAttribute('data-track-calc'), 'change');
+    }, true);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', start);
+  } else {
+    start();
+  }
+})();
+</script>
+</head>
+<body data-tool="about">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">🍼</span>마리의 오늘 생활 계산기</a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="./">계산기</a>
+      <a href="about.html" aria-current="page">사이트 소개</a>
+      <a href="privacy.html">개인정보</a>
+    </nav>
+  </div>
+</div>
+
+<header class="page">
+  <div class="wrap">
+    <p class="crumb"><a href="./">홈</a> › 사이트 소개</p>
+    <h1>사이트 소개</h1>
+    <p>육아와 생활, 그리고 4060의 복지·건강 정보를 <b>공식 기준에 맞춰 무료 계산기로</b> 풀어 드리는 사이트입니다.</p>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="card">
+      <h2><span class="num">1</span>왜 만들었나요</h2>
+      <p class="lead" style="padding:14px 16px;border-radius:12px">아이 해열제를 얼마나 먹여야 하는지, 어린이집에 보내면 부모급여가 얼마 남는지, 퇴직하면 실업급여를 얼마 받는지 — 알아보려면 매번 여러 공식 문서를 뒤져야 합니다.</p>
+      <p>그 문서들은 정확하지만 숫자가 흩어져 있고, 표는 작은 글씨로 길게 이어집니다. 아이가 열이 오르는 새벽이나 퇴직서를 내는 날에는 그 표를 읽을 시간이 없습니다.</p>
+      <p>그래서 <b>이미 알고 있는 값 하나</b>(체중, 월령, 출생연도, 월급)만 넣으면 공식 기준에 따른 답이 바로 나오도록 계산기를 만들었습니다. 회원가입도, 앱 설치도, 결제도 없이 쓰실 수 있습니다.</p>
+      <p>운영자는 임신·출산·육아·리빙 정보를 소개하는 네이버 블로그 <a href="https://blog.naver.com/gogomalee" target="_blank" rel="noopener">'마리의 오늘 - 유부라이프'</a>를 쓰고 있습니다. 블로그에서 글로 풀어 쓰던 내용을, 계산이 필요한 부분만 도구로 떼어 놓은 셈입니다.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">2</span>무엇을 제공하나요</h2>
+      <p>2026년 12월 기준으로 6종을 운영하고 있습니다. 금액과 기준이 바뀌면 도구를 고치고 기준일을 다시 적습니다.</p>
+      <table class="tbl">
+        <caption class="sr-only" style="position:absolute;left:-9999px">제공 계산기 6종</caption>
+        <thead>
+          <tr><th scope="col">구분</th><th scope="col">도구</th><th scope="col">무엇을 계산하나요</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">육아</th><td><a href="./baby-fever/">아기 해열제 용량 계산기</a></td><td data-l="무엇을 계산하나요">체중별 시럽 1회 복용량(mL)과 교차복용 시각</td></tr>
+          <tr><th scope="row">육아</th><td><a href="./childcare-benefit/">부모급여·보육료 차액 계산기</a></td><td data-l="무엇을 계산하나요">부모급여에서 보육료를 뺀 현금 차액, 입소 배점</td></tr>
+          <tr><th scope="row">육아</th><td><a href="./baby-allergy/">아기 알레르기 대체 식단표</a></td><td data-l="무엇을 계산하나요">피할 재료별 대체 식재료·오늘·주간 식단</td></tr>
+          <tr><th scope="row">육아</th><td><a href="./buy-vs-rent/">육아용품 신품·중고·대여 비용 비교</a></td><td data-l="무엇을 계산하나요">실사용 순비용(산 값−되판 값)과 월 환산, 가장 저렴한 방법</td></tr>
+          <tr><th scope="row">4060</th><td><a href="./pension-benefit/">실업급여·국민연금 수령나이 계산기</a></td><td data-l="무엇을 계산하나요">실업급여 1일액·수급일수, 연금 수령나이·손익분기</td></tr>
+          <tr><th scope="row">4060</th><td><a href="./health-check/">혈압·혈당 판독기</a></td><td data-l="무엇을 계산하나요">혈압 5단계·혈당 판독, 국가건강검진 대상 확인</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span>참고하는 공식 기관</h2>
+      <p>계산에 쓰는 금액과 수치는 아래 기관의 공개 자료를 확인해 반영했습니다. 각 도구 하단에 그 도구가 참고한 자료와 기준일을 따로 적어 두었습니다.</p>
+      <ul class="orgs">
+        <li>식품의약품안전처</li>
+        <li>보건복지부</li>
+        <li>교육부 보육사업안내</li>
+        <li>고용노동부</li>
+        <li>국민연금공단</li>
+        <li>국민건강보험공단</li>
+        <li>대한고혈압학회</li>
+        <li>대한당뇨병학회</li>
+        <li>어린이급식관리지원센터</li>
+        <li>복지로·정부24·아이사랑</li>
+      </ul>
+      <h3>자료를 다루는 원칙</h3>
+      <ul>
+        <li><b>공식 문서에 적힌 값을 그대로 씁니다.</b> 유리하게 보이도록 임의로 반올림하거나 추정값을 사실처럼 적지 않습니다.</li>
+        <li><b>확정치와 예상치를 구분합니다.</b> 예를 들어 2027년 보육료 단가처럼 아직 고시 전인 값은 '예상'이라고 표시합니다.</li>
+        <li><b>기준일을 밝힙니다.</b> 자료 기준일과 최종 확인 날짜를 도구마다 적고, 제도가 바뀌면 그 날짜를 고칩니다.</li>
+        <li><b>한계를 함께 적습니다.</b> 지자체 조례나 개인 자격에 따라 달라질 수 있는 부분은 결과 화면과 하단 고지에 명시합니다.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">4</span>광고와 제휴</h2>
+      <p>이 사이트는 서버·도메인 비용을 <b>Google AdSense 광고</b>로 충당하며, 모든 계산기는 무료로 제공합니다. 광고는 계산 로직과 무관하고, 광고주가 결과에 영향을 줄 수 없습니다.</p>
+      <p>일부 도구에는 제품을 소개하는 <b>제휴(어필리에이트) 링크</b>가 포함될 수 있습니다. 구매 시 일정 수수료를 받을 수 있으며, 해당 도구 본문에 그 사실을 표시합니다. 가격과 정보는 판매처 기준이고, 제품을 권하기 위해 계산 결과를 바꾸지 않습니다.</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">5</span>문의</h2>
+      <p>계산 오류 제보, 기준 변경 알림, 광고·제휴 문의는 아래로 보내 주세요. 확인 후 도구에 반영하겠습니다.</p>
+      <div class="contact">
+        <a href="mailto:gogomalee@naver.com"><em>이메일</em><span class="mail">gogomalee@naver.com</span></a>
+        <a href="https://blog.naver.com/gogomalee" target="_blank" rel="noopener"><em>블로그</em>마리의 오늘 - 유부라이프</a>
+        <a href="privacy.html"><em>개인정보</em>개인정보처리방침 보기</a>
+      </div>
+    </section>
+
+    <section class="card" id="disclaimer">
+      <h2><span class="num">6</span>면책 고지</h2>
+      <p>이 사이트의 모든 계산기는 공개된 법령·고시·사업안내·학회 지침을 바탕으로 만든 <b>정보 제공용 도구</b>입니다. 의료 진단·처방, 법률 자문, 급여 수급 자격의 확정 판단을 대신하지 않습니다.</p>
+      <ul>
+        <li>아이 약 용량은 <b>제품 용기·포장에 적힌 용량과 의사·약사 안내</b>가 계산기보다 우선합니다.</li>
+        <li>급여·검진 대상은 <b>보건복지부·국민연금공단·건강보험공단·주민센터의 공식 안내</b>와 실제 결정이 우선합니다.</li>
+        <li>응급 상황에서는 계산기 대신 <b>119</b> 또는 가까운 응급실을 이용하세요.</li>
+      </ul>
+      <p>기준일 이후 제도가 바뀌었을 수 있으므로, 중요한 결정 전에는 최신 공고를 확인하시기 바랍니다. 이 사이트는 계산 결과를 이용한 결정과 그 결과에 대해 책임을 지지 않습니다.</p>
+    </section>
+
+    <div class="back">
+      <a href="./">← 계산기 홈으로</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-brand"><span class="mark" aria-hidden="true">🍼</span>마리의 오늘 생활 계산기</div>
+    <nav class="foot-nav" aria-label="사이트 정보">
+      <a href="./">계산기 홈</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="about.html#disclaimer">면책 고지</a>
+      <a href="https://blog.naver.com/gogomalee" target="_blank" rel="noopener">블로그 마리의 오늘</a>
+    </nav>
+    <div class="foot-legal">
+      <b>© 2026 마리의 오늘.</b> 이 사이트의 계산 결과는 참고용이며 공식 기관의 안내가 우선합니다.<br>
+      문의 <a href="mailto:gogomalee@naver.com">gogomalee@naver.com</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
