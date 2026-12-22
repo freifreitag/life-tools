@@ -411,10 +411,7 @@
 <!-- GA4-EVENTS v1 -->
 <!-- ================================================================
      Google Analytics 4 (GA4) 공통 스니펫 — 페이지마다 같은 블록이 들어 있습니다
-     ▶ 사용법: 아래 두 곳의 G-XXXXXXXXXX 를 실제 측정 ID로 바꿔 주세요.
-              (Google Analytics > 관리 > 데이터 스트림 > 웹 > 측정 ID)
-              ① gtag.js 주소의 ?id= 값
-              ② gtag('config', ...) 의 첫 번째 인자
+     ▶ 측정 ID: G-DRLNCB7F46 (GA4 life-tools 웹 스트림)
      ▶ 커스텀 이벤트
         tool_open       페이지를 연 순간 1회 (body 태그의 data-tool="슬러그")
         calculate_click 계산 실행 ([data-track-calc] 안의 클릭·변경)
@@ -425,13 +422,12 @@
      ▶ 확인: 주소 끝에 ?ga_debug=1 을 붙이면 콘솔에 이벤트가 찍힙니다.
         window.widgetTrackCheck() 로도 같은 목록을 볼 수 있습니다.
      ================================================================ -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DRLNCB7F46"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }
   gtag('js', new Date());
-  // ▼ ② 여기의 측정 ID도 ①과 같은 값으로 바꿔 주세요
-  gtag('config', 'G-XXXXXXXXXX');
+  gtag('config', 'G-DRLNCB7F46');
 </script>
 <script>
 /* 커스텀 이벤트 트래커 (ga4-events v1) — 측정 실패가 화면 동작을 막지 않습니다 */
